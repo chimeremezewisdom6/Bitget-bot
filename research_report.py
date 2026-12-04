@@ -400,13 +400,16 @@ def build_report(root=ROOT):
         "- No Demo or Live orders were placed.", "",
         "## Research files", "",
         "- market_observations.jsonl — timestamped ticker/order-book summaries.",
-        "- candles_1m.jsonl — de-duplicated one-minute candles.",
+        "- candles_1m.jsonl — de-duplicated one-minute candles (local runtime file, not committed).",
         "- trend_first_hour_backtest.jsonl — rolling 24-hour breakout trend starts and first-hour candle-colour counts.",
         "- trend_early_window_backtest.jsonl — separate 5/10/15/20/30/60-minute candle-window measurements and continuation outcomes.",
         "- trend_ignition.jsonl — per-cycle LONG/SHORT trend-development scores combining Bitget 1m candle structure, turnover acceleration and historical 5m open interest.",
         "- shadow_experiments.jsonl — signals, partial entry/exit records, book-walk outcomes and unavailable evaluations.",
         "- collection_errors.jsonl — Bitget API and processing failures.", ""
     ]
+    candle_records_total = session.get("candle_records_total")
+    if candle_records_total is None:
+        candle_records_total = len(read_jsonl(root / "candles_1m.jsonl"))
     status = {
         "schema_version": 1,
         "updated_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -425,7 +428,7 @@ def build_report(root=ROOT):
         "coverage": {
             "distinct_symbols_observed": len(symbols),
             "market_observation_rows": len(observations),
-            "one_minute_candle_records": len(read_jsonl(root / "candles_1m.jsonl")),
+            "one_minute_candle_records": candle_records_total,
             "long_trend_starts": len(trend_long),
             "short_trend_starts": len(trend_short),
             "early_window_trend_events": len(early_window_events),

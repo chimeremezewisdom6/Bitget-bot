@@ -71,6 +71,7 @@ def collect():
         start()
     print("Running one Bitget read-only research collection cycle.")
     run("daily_research.py", "collect")
+    run("daily_research.py", "prune")
     # Capture contemporaneous fills, depth, OI and liquidation context. This is
     # research-only; a microstructure API failure must not stop the core scanner.
     try:
