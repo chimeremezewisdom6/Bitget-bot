@@ -29,6 +29,20 @@ content, so its output is treated as a proposal, not a change.
 - Keep the workflow permissions at `contents: write` plus `pull-requests: write`.
   Do not add `actions`, `packages`, or `write-all`.
 
+## Research schedule watchdog
+
+`cloudflare/research-watchdog` is a Cloudflare Worker with a `*/5` cron that
+dispatches `daily-futures-research.yml` when the last run is older than nine
+minutes. It is deployed only by `deploy-cloudflare-watchdog.yml`.
+
+- Prefer a GitHub App installation token: set repository secrets
+  `GITHUB_APP_ID` and `GITHUB_APP_PRIVATE_KEY`. The Worker mints a one-hour
+  token from an RS256 JWT and refreshes it itself.
+- `GITHUB_DISPATCH_TOKEN` is the fallback: a fine-grained PAT limited to
+  Actions read/write on this repository.
+- Do not deploy the Worker from the Cloudflare dashboard; a second deployment
+  path causes the two to overwrite each other.
+
 ## Build and test
 
 ```bash
