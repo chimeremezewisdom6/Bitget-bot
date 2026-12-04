@@ -13,6 +13,11 @@ on:
     branches: [main]
     paths:
       - "cloudflare/research-watchdog/**"
+      - ".github/workflows/deploy-cloudflare-watchdog.yml"
+  # Retry daily so the Worker goes live on the first run after the GitHub
+  # credential secret is added, without anyone having to trigger it.
+  schedule:
+    - cron: "0 6 * * *"
 
 permissions:
   contents: read
