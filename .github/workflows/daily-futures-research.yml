@@ -1,8 +1,11 @@
 name: Bitget Unified Research Scanner
 
 on:
+  # Dispatch is driven by the Cloudflare watchdog every five minutes and by
+  # research-schedule-watchdog.yml as a backup. GitHub drops most five-minute
+  # cron events, so an hourly safety net is kept instead of a redundant */5.
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
     inputs:
       action:

@@ -1,7 +1,15 @@
 const OWNER = "chimeremezewisdom6";
 const REPO = "Bitget-bot";
 const WORKFLOW = "daily-futures-research.yml";
-const MAX_AGE_MS = 9 * 60 * 1000;
+
+// A collection every five minutes. The cron fires at :00, :05, :10 and so on,
+// so the elapsed time since the previous start is a whole multiple of the
+// interval; the slack absorbs scheduler jitter without doubling the rate.
+const TARGET_INTERVAL_MS = 5 * 60 * 1000;
+const SCHEDULE_SLACK_MS = 45 * 1000;
+// Never dispatch twice inside a minute, even if the cron fires irregularly.
+const MIN_GAP_MS = 60 * 1000;
+const ACTIVE_STATUSES = ["queued", "in_progress", "waiting", "requested", "pending"];
 const REFRESH_MARGIN_MS = 5 * 60 * 1000;
 
 // Installation tokens last one hour; keep one per isolate and refresh early.
@@ -101,49 +109,49 @@ async function github(path, env, options = {}) {
   return body ? JSON.parse(body) : {};
 }
 
+function startedAt(run) {
+  return Date.parse(run.run_started_at || run.created_at || run.updated_at);
+}
+
 async function watchdog(env, scheduledTime) {
   const data = await github(`actions/workflows/${WORKFLOW}/runs?per_page=20`, env);
   const runs = data.workflow_runs || [];
-  const active = runs.filter(run =>
-    ["queued", "in_progress", "waiting", "requested"].includes(run.status)
-  );
 
+  // An in-flight run means the collection is already happening; a second
+  // dispatch would only queue behind it and double the commit rate.
+  const active = runs.filter(run => ACTIVE_STATUSES.includes(run.status));
   if (active.length) {
     return { action: "skip_active_run", active_runs: active.length };
   }
 
-  const latestCompleted = runs
-    .filter(run => run.status === "completed")
-    .sort((a, b) => Date.parse(b.updated_at || b.run_started_at || b.created_at) -
-                    Date.parse(a.updated_at || a.run_started_at || a.created_at))[0];
+  const latest = runs.slice().sort((a, b) => startedAt(b) - startedAt(a))[0];
+  const elapsedMs = latest ? Date.now() - startedAt(latest) : Number.POSITIVE_INFINITY;
+  const elapsed = Number.isFinite(elapsedMs) ? Math.round(elapsedMs / 1000) : null;
 
-  const latestMs = latestCompleted
-    ? Date.parse(latestCompleted.updated_at || latestCompleted.run_started_at || latestCompleted.created_at)
-    : 0;
-  const ageMs = latestMs ? Date.now() - latestMs : Number.POSITIVE_INFINITY;
-  const latestSucceeded = latestCompleted && latestCompleted.conclusion === "success";
-
-  if (latestSucceeded && ageMs < MAX_AGE_MS) {
+  if (latest && latest.status === "completed" && latest.conclusion === "success" &&
+      elapsedMs < TARGET_INTERVAL_MS - SCHEDULE_SLACK_MS) {
     return {
       action: "healthy",
-      latest_success_utc: new Date(latestMs).toISOString(),
-      age_seconds: Math.round(ageMs / 1000)
+      latest_started_utc: new Date(startedAt(latest)).toISOString(),
+      elapsed_seconds: elapsed,
+      target_seconds: TARGET_INTERVAL_MS / 1000
     };
+  }
+
+  if (elapsedMs < MIN_GAP_MS) {
+    return { action: "skip_recent_run", elapsed_seconds: elapsed };
   }
 
   await github(`actions/workflows/${WORKFLOW}/dispatches`, env, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      ref: "main",
-      inputs: { action: "collect" }
-    })
+    body: JSON.stringify({ ref: "main", inputs: { action: "collect" } })
   });
 
   return {
-    action: "recovery_dispatched",
-    latest_success_utc: latestMs ? new Date(latestMs).toISOString() : null,
-    age_seconds: Number.isFinite(ageMs) ? Math.round(ageMs / 1000) : null,
+    action: latest ? "dispatched" : "dispatched_no_history",
+    latest_started_utc: latest ? new Date(startedAt(latest)).toISOString() : null,
+    elapsed_seconds: elapsed,
     scheduled_time: scheduledTime || null
   };
 }

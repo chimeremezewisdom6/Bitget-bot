@@ -31,9 +31,15 @@ content, so its output is treated as a proposal, not a change.
 
 ## Research schedule watchdog
 
-`cloudflare/research-watchdog` is a Cloudflare Worker with a `*/5` cron that
-dispatches `daily-futures-research.yml` when the last run is older than nine
-minutes. It is deployed only by `deploy-cloudflare-watchdog.yml`.
+`cloudflare/research-watchdog` is a Cloudflare Worker with a `*/5` cron and is
+the primary scheduler: it dispatches `daily-futures-research.yml` when the last
+run started more than four minutes fifteen seconds ago, and never while a run
+is queued or in flight. That yields one collection per five-minute slot with no
+duplicates. It is deployed only by `deploy-cloudflare-watchdog.yml`.
+
+`research-schedule-watchdog.yml` is the backup: it recovers when the committed
+heartbeat is older than eight minutes. The scanner's own GitHub cron is hourly
+only, because GitHub drops most five-minute schedule events.
 
 - Prefer a GitHub App installation token: set repository secrets
   `GITHUB_APP_ID` and `GITHUB_APP_PRIVATE_KEY`. The Worker mints a one-hour
