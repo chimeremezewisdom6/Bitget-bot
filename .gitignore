@@ -14,3 +14,9 @@ venv/
 ai_trader_decisions.json
 virtual_demo_balance.json
 live_trade_history.json
+
+# Raw per-minute candle archive. It grows past GitHub's 100 MB per-file limit,
+# which silently broke every scanner push. The running total is persisted in
+# session.json as candle_records_total instead.
+reports/daily_research/candles_1m.jsonl
+reports/daily_research/candles_1m.csv

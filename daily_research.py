@@ -64,6 +64,37 @@ def add(path, value):
         handle.write(json.dumps(value, ensure_ascii=False) + "\n")
 
 
+# Per-cycle logs are append-only and are committed on every run, so they must
+# stay far below GitHub's 100 MB per-file push limit.
+RETENTION_ROWS = {
+    "market_observations.jsonl": 20_000,
+    "shadow_experiments.jsonl": 30_000,
+    "candle_streak_checks.jsonl": 20_000,
+    "trend_first_hour_backtest.jsonl": 12_000,
+    "trend_early_window_backtest.jsonl": 6_000,
+    "trend_ignition.jsonl": 20_000,
+    "candles_1m.jsonl": 200_000,
+}
+
+
+def prune(path, keep):
+    """Trim an append-only log to its newest rows; returns the rows removed."""
+    if not path.exists():
+        return 0
+    with path.open(encoding="utf-8") as handle:
+        lines = handle.readlines()
+    if len(lines) <= keep:
+        return 0
+    with path.open("w", encoding="utf-8") as handle:
+        handle.writelines(lines[-keep:])
+    return len(lines) - keep
+
+
+def prune_reports():
+    removed = {name: prune(R / name, keep) for name, keep in RETENTION_ROWS.items()}
+    print(json.dumps({"pruned_rows": {k: v for k, v in removed.items() if v}}, indent=2))
+
+
 def _first_env(*names):
     """Return the first non-empty credential variable, supporting common secret names."""
     for name in names:
@@ -468,6 +499,7 @@ async def collect_symbol(session, symbol, ticker, instrument, fee_map, activity_
             new_candles.append(candle_id)
             seen.add(candle_id)
         state["candle_ids"] = list(seen)[-12000:]
+        state["candle_records_total"] = state.get("candle_records_total", 0) + len(new_candles)
 
         fills = fills_payload.get("data", []) or []
         buy_volume = sum(number(fill.get("size")) for fill in fills if fill.get("side") == "buy")
@@ -818,6 +850,7 @@ async def collect():
         "candle_streak_checks_this_cycle": state.get("candle_streak_checks_this_cycle", 0),
         "candle_streak_qualifications_this_cycle": state.get("candle_streak_qualifications_this_cycle", 0),
         "candle_streak_checks_total": state.get("candle_streak_checks_total", 0),
+        "candle_records_total": state.get("candle_records_total", 0),
         "trend_backtest_symbols_this_cycle": state.get("trend_backtest_symbols_this_cycle", 0),
         "trend_backtest_symbols_completed": len(state.get("trend_backtest_symbols_completed", [])),
         "trend_backtest_events_this_cycle": state.get("trend_backtest_events_this_cycle", 0),
@@ -832,7 +865,7 @@ async def collect():
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("action", choices=["start", "collect", "status", "stop"])
+    parser.add_argument("action", choices=["start", "collect", "status", "stop", "prune"])
     action = parser.parse_args().action
     if action == "start":
         R.mkdir(parents=True, exist_ok=True)
@@ -863,6 +896,8 @@ def main():
         state["stopped_at_utc"] = iso()
         S.write_text(json.dumps(state, indent=2), encoding="utf-8")
         print("Research collection stopped; existing records preserved.")
+    elif action == "prune":
+        prune_reports()
     else:
         print(json.dumps(read(S, {"active": False}), indent=2))
 
