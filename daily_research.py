@@ -73,6 +73,10 @@ RETENTION_ROWS = {
     "trend_first_hour_backtest.jsonl": 12_000,
     "trend_early_window_backtest.jsonl": 6_000,
     "trend_ignition.jsonl": 20_000,
+    # movement_mechanics.py keeps its own 3-day window, which reaches roughly
+    # 43k rows (~69 MB) at 50 symbols per cycle. Cap it below that so the
+    # per-file push limit can never be reached.
+    "movement_mechanics_snapshots.jsonl": 30_000,
     "candles_1m.jsonl": 200_000,
 }
 

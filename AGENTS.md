@@ -18,6 +18,17 @@ or position-mutation code.
 - `autonomous_research_agent.py` — optional LLM agent. It may only edit the
   paths in `EDITABLE_EXACT` and only after `pytest` passes.
 
+## Never let model output reach `main` directly
+
+`autonomous-chatgpt-agent.yml` runs on a schedule and reads untrusted web
+content, so its output is treated as a proposal, not a change.
+
+- The workflow pushes to `automation/agent-research` and opens a pull request.
+- It must never push to `main`; a human merge is the only path to the default
+  branch.
+- Keep the workflow permissions at `contents: write` plus `pull-requests: write`.
+  Do not add `actions`, `packages`, or `write-all`.
+
 ## Build and test
 
 ```bash
@@ -36,7 +47,8 @@ already broke the build once at 103.91 MB and stopped the scanner for eight
 days.
 
 - Add new high-volume logs to `RETENTION_ROWS` in `daily_research.py` so they
-  are trimmed each cycle.
+  are trimmed each cycle. `movement_mechanics_snapshots.jsonl` is capped there
+  because its own 3-day window can reach ~69 MB.
 - Never commit a raw per-minute archive. Keep a cumulative counter in
   `session.json` instead, the way `candle_records_total` works.
 - When a metric is derived from a trimmed log, label it as a retained-window
