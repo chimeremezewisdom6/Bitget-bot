@@ -10,6 +10,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -18,7 +19,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 REPORT_DIR = ROOT / "reports" / "daily_research" / "autonomous_agent"
 MODEL = os.getenv("POLLINATIONS_MODEL", "google/gemini-2.5-flash-lite:search")
-API_URL = "https://gen.pollinations.ai/v1/responses"
+MODEL_FALLBACKS = [
+    name.strip() for name in os.getenv("POLLINATIONS_MODEL_FALLBACKS", "").split(",") if name.strip()
+]
+API_URL = os.getenv("POLLINATIONS_API_URL", "https://gen.pollinations.ai/v1/responses")
+RETRY_STATUS = {429, 500, 502, 503, 504}
+MAX_ATTEMPTS = max(1, int(os.getenv("POLLINATIONS_MAX_ATTEMPTS", "4")))
 MAX_FILE_CHARS = 18000
 MAX_TOTAL_CHARS = 65000
 
@@ -84,6 +90,58 @@ def collect_context():
     return "".join(pieces)
 
 
+class ProviderError(RuntimeError):
+    """Provider failure carrying the HTTP status so callers can decide to fall back."""
+
+    def __init__(self, message, status=None):
+        super().__init__(message)
+        self.status = status
+
+
+def _post(payload, key):
+    request = urllib.request.Request(
+        API_URL,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"},
+        method="POST",
+    )
+    with urllib.request.urlopen(request, timeout=240) as response:
+        return json.loads(response.read().decode("utf-8"))
+
+
+def _retry_delay(attempt, error):
+    header = error.headers.get("Retry-After") if getattr(error, "headers", None) else None
+    if header:
+        try:
+            return max(0.0, min(float(header), 60.0))
+        except ValueError:
+            pass
+    return min(2 ** attempt, 30)
+
+
+def _post_with_retry(payload, key):
+    """Retry transient provider failures with backoff; fail fast on auth or config errors."""
+    for attempt in range(MAX_ATTEMPTS):
+        try:
+            return _post(payload, key)
+        except urllib.error.HTTPError as error:
+            detail = error.read().decode("utf-8", errors="replace")[:1200].replace(key, "[REDACTED]")
+            if error.code not in RETRY_STATUS or attempt == MAX_ATTEMPTS - 1:
+                raise ProviderError(
+                    f"Pollinations API HTTP {error.code}: {detail}", error.code
+                ) from error
+            delay = _retry_delay(attempt, error)
+            print(f"Pollinations HTTP {error.code}; retrying in {delay:.0f}s "
+                  f"(attempt {attempt + 1}/{MAX_ATTEMPTS}).")
+            time.sleep(delay)
+        except (urllib.error.URLError, TimeoutError, OSError) as error:
+            if attempt == MAX_ATTEMPTS - 1:
+                raise ProviderError(f"Pollinations request failed: {error}") from error
+            delay = min(2 ** attempt, 30)
+            print(f"Pollinations request error; retrying in {delay:.0f}s.")
+            time.sleep(delay)
+
+
 def call_model(context):
     key = os.getenv("POLLINATIONS_API_KEY")
     if not key:
@@ -145,30 +203,29 @@ specific and concise. Cite external claims with direct URLs and access date.
         "store": False,
         "text": {"format": {"type": "json_object"}}
     }
-    req = urllib.request.Request(
-        API_URL,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"},
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=240) as response:
-            result = json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")[:1200]
-        detail = detail.replace(key, "[REDACTED]")
-        raise RuntimeError(f"Pollinations API HTTP {exc.code}: {detail}") from exc
-    text_out = result.get("output_text")
-    if not text_out:
-        parts = []
-        for item in result.get("output", []):
-            for content in item.get("content", []):
-                if content.get("type") == "output_text":
-                    parts.append(content.get("text", ""))
-        text_out = "\\n".join(parts)
-    if not text_out:
-        raise RuntimeError("Pollinations response contained no output text.")
-    return json.loads(text_out)
+    models = [MODEL] + [name for name in MODEL_FALLBACKS if name != MODEL]
+    for index, model in enumerate(models):
+        payload["model"] = model
+        try:
+            result = _post_with_retry(payload, key)
+        except ProviderError as error:
+            if error.status is not None and error.status not in RETRY_STATUS:
+                raise
+            if index + 1 == len(models):
+                raise
+            print(f"Model {model} unavailable ({error}); falling back to {models[index + 1]}.")
+            continue
+        text_out = result.get("output_text")
+        if not text_out:
+            parts = []
+            for item in result.get("output", []):
+                for content in item.get("content", []):
+                    if content.get("type") == "output_text":
+                        parts.append(content.get("text", ""))
+            text_out = "\\n".join(parts)
+        if not text_out:
+            raise RuntimeError("Pollinations response contained no output text.")
+        return json.loads(text_out)
 
 
 def validate_and_apply(changes):
