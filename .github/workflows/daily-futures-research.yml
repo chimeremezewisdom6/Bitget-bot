@@ -1,11 +1,12 @@
 name: Bitget Unified Research Scanner
 
 on:
-  # Dispatch is driven by the Cloudflare watchdog every five minutes and by
-  # research-schedule-watchdog.yml as a backup. GitHub drops most five-minute
-  # cron events, so an hourly safety net is kept instead of a redundant */5.
+  # Dispatch is driven by the Cloudflare watchdog every five minutes. This cron
+  # is the safety net while that Worker is unavailable. GitHub drops most
+  # five-minute events, so the registration stays dense: a dropped event costs
+  # nothing, and the Worker skips any slot that already has a run.
   schedule:
-    - cron: "0 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       action:
