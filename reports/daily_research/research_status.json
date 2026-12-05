@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-05T04:01:13.232551+00:00",
+  "updated_at_utc": "2026-12-05T04:05:44.445991+00:00",
   "mode": "BITGET_ONLY_READ_ONLY",
   "data_source": "Bitget USDT-FUTURES",
   "trading_enabled": false,
@@ -8,21 +8,21 @@
     "active": true,
     "started_at_utc": "2026-12-04T22:30:52.537423+00:00",
     "ends_at_utc": "2026-12-05T22:30:52.537421+00:00",
-    "last_collection_utc": "2026-12-05T04:01:05.776304+00:00",
-    "cycles": 35,
+    "last_collection_utc": "2026-12-05T04:05:37.183588+00:00",
+    "cycles": 36,
     "symbols_last_cycle": 200,
     "bitget_auth_status": "KEY_PERMISSION_readonly"
   },
   "coverage": {
     "distinct_symbols_observed": 296,
-    "market_observation_rows": 12600,
-    "one_minute_candle_records": 453411,
+    "market_observation_rows": 12800,
+    "one_minute_candle_records": 465467,
     "long_trend_starts": 5820,
     "short_trend_starts": 8081,
     "early_window_trend_events": 13825,
     "trend_ignition_latest_symbols": 288,
-    "trend_ignition_candidates": 39,
-    "trend_ignition_records": 9800
+    "trend_ignition_candidates": 41,
+    "trend_ignition_records": 10000
   },
   "candle_streak_experiment": {
     "checks": 3585,
