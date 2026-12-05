@@ -10,6 +10,9 @@ const SCHEDULE_SLACK_MS = 45 * 1000;
 // Never dispatch twice inside a minute, even if the cron fires irregularly.
 const MIN_GAP_MS = 60 * 1000;
 const ACTIVE_STATUSES = ["queued", "in_progress", "waiting", "requested", "pending"];
+// The Workers runtime sends no User-Agent, and GitHub rejects requests without
+// one as "forbidden by administrative rules".
+const USER_AGENT = "bitget-research-watchdog/1.0";
 const REFRESH_MARGIN_MS = 5 * 60 * 1000;
 
 // Installation tokens last one hour; keep one per isolate and refresh early.
@@ -59,7 +62,8 @@ async function installationToken(env) {
   const headers = {
     Accept: "application/vnd.github+json",
     Authorization: `Bearer ${jwt}`,
-    "X-GitHub-Api-Version": "2022-11-28"
+    "X-GitHub-Api-Version": "2022-11-28",
+    "User-Agent": USER_AGENT
   };
   const listed = await fetch("https://api.github.com/app/installations", { headers });
   if (!listed.ok) {
@@ -111,6 +115,7 @@ async function github(path, env, options = {}) {
       "Accept": "application/vnd.github+json",
       "Authorization": `Bearer ${auth.token}`,
       "X-GitHub-Api-Version": "2022-11-28",
+      "User-Agent": USER_AGENT,
       ...(options.headers || {})
     }
   });
