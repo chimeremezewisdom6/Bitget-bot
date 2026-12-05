@@ -42,9 +42,17 @@ heartbeat is older than eight minutes. The scanner also keeps a `*/5` cron as a
 second safety net; GitHub drops most of those events, so it is dense on purpose
 and the Worker's active-run guard prevents duplicates.
 
+- Deployed at `https://bitget-research-watchdog.chimeremezewisdom6.workers.dev`;
+  `GET /health` runs one watchdog pass and reports `credential`, `action`,
+  `elapsed_seconds`, and `target_seconds`.
+- The Workers runtime sends no `User-Agent`, and GitHub rejects such requests
+  with `403 Request forbidden by administrative rules`. Node adds one
+  automatically, so this only fails after deployment. Keep the explicit
+  `USER_AGENT` header on every GitHub call.
 - Prefer a GitHub App installation token: set repository secrets
-  `GITHUB_APP_ID` and `GITHUB_APP_PRIVATE_KEY`. The Worker mints a one-hour
-  token from an RS256 JWT and refreshes it itself.
+  `APP_ID` and `APP_PRIVATE_KEY` (the `GITHUB_` prefixed names still resolve as
+  a fallback). The Worker mints a one-hour token from an RS256 JWT and
+  refreshes it itself.
 - `GITHUB_DISPATCH_TOKEN` is the fallback: a fine-grained PAT limited to
   Actions read/write on this repository.
 - Do not deploy the Worker from the Cloudflare dashboard; a second deployment
@@ -67,6 +75,15 @@ must stay far below GitHub's 100 MB per-file push limit. `candles_1m.jsonl`
 already broke the build once at 103.91 MB and stopped the scanner for eight
 days.
 
+- `prune_reports()` runs at the end of every `collect`. It used to be reachable
+  only through the explicit `prune` action, so the caps never applied and
+  `trend_ignition.jsonl` reached 98 MB, after which every push was rejected by
+  the pre-receive hook and every five-minute cycle failed (2026-12-05, 05:10).
+  If retention is ever refactored, keep the call inside the collect path.
+- Row caps are not enough on their own: a `trend_ignition.jsonl` row is ~5 KB,
+  so 20k rows is ~100 MB. `RETENTION_BYTES` sets the binding budget (12 MB for
+  `trend_ignition`, `MAX_LOG_BYTES` 32 MB for the rest) and row caps trim
+  within it.
 - Add new high-volume logs to `RETENTION_ROWS` in `daily_research.py` so they
   are trimmed each cycle. `movement_mechanics_snapshots.jsonl` is capped there
   because its own 3-day window can reach ~69 MB.
