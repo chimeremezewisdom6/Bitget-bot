@@ -65,7 +65,14 @@ def add(path, value):
 
 
 # Per-cycle logs are append-only and are committed on every run, so they must
-# stay far below GitHub's 100 MB per-file push limit.
+# stay far below GitHub's 100 MB per-file push limit. Row caps alone cannot
+# guarantee that: a row of trend_ignition.jsonl is about 5 KB, so 20k rows is
+# 100 MB. Byte budgets are the binding limit; row caps trim the tail further.
+MAX_LOG_BYTES = 32 * 1024 * 1024
+RETENTION_BYTES = {
+    # Fastest growing log: ~5 KB per symbol per cycle.
+    "trend_ignition.jsonl": 12 * 1024 * 1024,
+}
 RETENTION_ROWS = {
     "market_observations.jsonl": 20_000,
     "shadow_experiments.jsonl": 30_000,
@@ -81,21 +88,37 @@ RETENTION_ROWS = {
 }
 
 
-def prune(path, keep):
-    """Trim an append-only log to its newest rows; returns the rows removed."""
+def prune(path, keep=None, max_bytes=MAX_LOG_BYTES):
+    """Trim an append-only log to its newest rows and byte budget."""
     if not path.exists():
         return 0
     with path.open(encoding="utf-8") as handle:
         lines = handle.readlines()
-    if len(lines) <= keep:
+    original = len(lines)
+    if keep is not None and len(lines) > keep:
+        lines = lines[-keep:]
+
+    total = 0
+    kept = []
+    for line in reversed(lines):
+        total += len(line.encode("utf-8"))
+        if total > max_bytes:
+            break
+        kept.append(line)
+    kept.reverse()
+
+    if len(kept) == original:
         return 0
     with path.open("w", encoding="utf-8") as handle:
-        handle.writelines(lines[-keep:])
-    return len(lines) - keep
+        handle.writelines(kept)
+    return original - len(kept)
 
 
 def prune_reports():
-    removed = {name: prune(R / name, keep) for name, keep in RETENTION_ROWS.items()}
+    removed = {
+        name: prune(R / name, keep, RETENTION_BYTES.get(name, MAX_LOG_BYTES))
+        for name, keep in RETENTION_ROWS.items()
+    }
     print(json.dumps({"pruned_rows": {k: v for k, v in removed.items() if v}}, indent=2))
 
 
@@ -893,6 +916,10 @@ def main():
         print("Started 24-hour Bitget read-only research until " + state["ends_at_utc"])
     elif action == "collect":
         asyncio.run(collect())
+        # The logs are committed at the end of the run, so retention must run
+        # here; leaving it to the explicit "prune" action let a log grow past
+        # GitHub's 100 MB push limit and every commit after that failed.
+        prune_reports()
     elif action == "stop":
         R.mkdir(parents=True, exist_ok=True)
         state = read(S, {"active": False})
