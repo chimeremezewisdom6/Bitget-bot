@@ -38,8 +38,9 @@ is queued or in flight. That yields one collection per five-minute slot with no
 duplicates. It is deployed only by `deploy-cloudflare-watchdog.yml`.
 
 `research-schedule-watchdog.yml` is the backup: it recovers when the committed
-heartbeat is older than eight minutes. The scanner's own GitHub cron is hourly
-only, because GitHub drops most five-minute schedule events.
+heartbeat is older than eight minutes. The scanner also keeps a `*/5` cron as a
+second safety net; GitHub drops most of those events, so it is dense on purpose
+and the Worker's active-run guard prevents duplicates.
 
 - Prefer a GitHub App installation token: set repository secrets
   `GITHUB_APP_ID` and `GITHUB_APP_PRIVATE_KEY`. The Worker mints a one-hour
