@@ -62,17 +62,27 @@ async function installationToken(env) {
     "X-GitHub-Api-Version": "2022-11-28"
   };
   const listed = await fetch("https://api.github.com/app/installations", { headers });
-  if (!listed.ok) throw new Error(`GitHub App installations ${listed.status}`);
+  if (!listed.ok) {
+    const detail = (await listed.text()).slice(0, 300);
+    throw new Error(`GitHub App installations ${listed.status}: ${detail}`);
+  }
   const installations = await listed.json();
   const installation =
     installations.find(item => item.account && item.account.login === OWNER) || installations[0];
-  if (!installation) throw new Error("GitHub App is not installed on the repository owner");
+  if (!installation) {
+    throw new Error(
+      "GitHub App has no installations: install it on the repository owner and grant Actions read/write"
+    );
+  }
 
   const created = await fetch(
     `https://api.github.com/app/installations/${installation.id}/access_tokens`,
     { method: "POST", headers }
   );
-  if (!created.ok) throw new Error(`GitHub App token ${created.status}`);
+  if (!created.ok) {
+    const detail = (await created.text()).slice(0, 300);
+    throw new Error(`GitHub App token ${created.status}: ${detail}`);
+  }
   const body = await created.json();
   return { token: body.token, expiresAt: Date.parse(body.expires_at) };
 }
