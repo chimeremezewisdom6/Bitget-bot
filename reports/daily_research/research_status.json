@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T06:15:49.008910+00:00",
+  "updated_at_utc": "2026-12-17T06:21:21.981045+00:00",
   "mode": "BITGET_ONLY_READ_ONLY",
   "data_source": "Bitget USDT-FUTURES",
   "trading_enabled": false,
@@ -8,40 +8,40 @@
     "active": true,
     "started_at_utc": "2026-12-16T17:00:41.346633+00:00",
     "ends_at_utc": "2026-12-17T17:00:41.346631+00:00",
-    "last_collection_utc": "2026-12-17T06:15:40.844081+00:00",
-    "cycles": 160,
+    "last_collection_utc": "2026-12-17T06:21:14.101446+00:00",
+    "cycles": 161,
     "symbols_last_cycle": 200,
     "bitget_auth_status": "KEY_PERMISSION_readonly"
   },
   "coverage": {
     "distinct_symbols_observed": 213,
     "market_observation_rows": 20000,
-    "one_minute_candle_records": 1936499,
+    "one_minute_candle_records": 1947494,
     "long_trend_starts": 5997,
     "short_trend_starts": 6680,
     "early_window_trend_events": 12677,
     "trend_ignition_latest_symbols": 201,
-    "trend_ignition_candidates": 25,
-    "trend_ignition_records": 1311
+    "trend_ignition_candidates": 16,
+    "trend_ignition_records": 1310
   },
   "candle_streak_experiment": {
     "checks": 11503,
     "qualified_40_plus": 12
   },
   "shadow_execution": {
-    "scored_orderbook_outcomes": 23611,
-    "wins": 6136,
-    "losses": 17475,
+    "scored_orderbook_outcomes": 23628,
+    "wins": 6106,
+    "losses": 17522,
     "flat": 0,
-    "estimated_net_usdt": -35819.45170502,
-    "mean_net_bps": -26.6579
+    "estimated_net_usdt": -36092.82816275,
+    "mean_net_bps": -26.861
   },
   "health": {
-    "collection_error_records": 15,
+    "collection_error_records": 30,
     "latest_error": {
-      "at": "2026-12-17T06:00:56.307829+00:00",
-      "symbol": "PYTHUSDT",
-      "error": "GET /api/v3/market/fills failed after retries: 400, message='Bad Request', url='https://api.bitget.com/api/v3/market/fills?category=USDT-FUTURES&symbol=PYTHUSDT&limit=100'"
+      "at": "2026-12-17T06:20:53.230991+00:00",
+      "symbol": "RUNEUSDT",
+      "error": "GET /api/v3/market/fills failed after retries: 400, message='Bad Request', url='https://api.bitget.com/api/v3/market/fills?category=USDT-FUTURES&symbol=RUNEUSDT&limit=100'"
     },
     "status": "CHECK_ERRORS"
   },
