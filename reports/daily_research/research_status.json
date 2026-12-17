@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-17T05:55:57.681789+00:00",
+  "updated_at_utc": "2026-12-17T06:01:15.587764+00:00",
   "mode": "BITGET_ONLY_READ_ONLY",
   "data_source": "Bitget USDT-FUTURES",
   "trading_enabled": false,
@@ -8,38 +8,42 @@
     "active": true,
     "started_at_utc": "2026-12-16T17:00:41.346633+00:00",
     "ends_at_utc": "2026-12-17T17:00:41.346631+00:00",
-    "last_collection_utc": "2026-12-17T05:55:49.815291+00:00",
-    "cycles": 156,
+    "last_collection_utc": "2026-12-17T06:01:07.307520+00:00",
+    "cycles": 157,
     "symbols_last_cycle": 200,
     "bitget_auth_status": "KEY_PERMISSION_readonly"
   },
   "coverage": {
     "distinct_symbols_observed": 213,
     "market_observation_rows": 20000,
-    "one_minute_candle_records": 1889345,
+    "one_minute_candle_records": 1900314,
     "long_trend_starts": 5997,
     "short_trend_starts": 6680,
     "early_window_trend_events": 12677,
     "trend_ignition_latest_symbols": 201,
-    "trend_ignition_candidates": 22,
+    "trend_ignition_candidates": 25,
     "trend_ignition_records": 1312
   },
   "candle_streak_experiment": {
-    "checks": 11499,
+    "checks": 11500,
     "qualified_40_plus": 12
   },
   "shadow_execution": {
     "scored_orderbook_outcomes": 23638,
-    "wins": 6178,
-    "losses": 17460,
+    "wins": 6140,
+    "losses": 17498,
     "flat": 0,
-    "estimated_net_usdt": -35302.20479152,
-    "mean_net_bps": -26.2017
+    "estimated_net_usdt": -35687.95696276,
+    "mean_net_bps": -26.506
   },
   "health": {
-    "collection_error_records": 0,
-    "latest_error": null,
-    "status": "NO_RECORDED_ERRORS"
+    "collection_error_records": 15,
+    "latest_error": {
+      "at": "2026-12-17T06:00:56.307829+00:00",
+      "symbol": "PYTHUSDT",
+      "error": "GET /api/v3/market/fills failed after retries: 400, message='Bad Request', url='https://api.bitget.com/api/v3/market/fills?category=USDT-FUTURES&symbol=PYTHUSDT&limit=100'"
+    },
+    "status": "CHECK_ERRORS"
   },
   "report_file": "daily_research_summary.md"
 }
