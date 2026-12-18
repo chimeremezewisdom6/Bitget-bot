@@ -1,8 +1,8 @@
 # Bitget USDT Perpetual Activity Watchlist
 
-- Generated UTC: 2026-12-17T17:30:51.923729+00:00
-- Eligible online perpetual contracts: 422
-- Selected contracts: 118
+- Generated UTC: 2026-12-18T18:05:40.778646+00:00
+- Eligible online perpetual contracts: 403
+- Selected contracts: 120
 - Primary source: Bitget USDT-FUTURES instruments, tickers and order books
 - Grouping metric: Bitget 24-hour futures turnover (USDT), NOT market capitalisation
 
@@ -12,443 +12,424 @@ Bitget's futures market endpoints do not provide circulating market cap. No exte
 
 | Contract | Bitget name | 24h turnover USDT | Spread bps | 0.5% bid depth USDT | 0.5% ask depth USDT | Liquidity flag |
 |---|---|---:|---:|---:|---:|---|
-| EDGEUSDT | edgeX | 995181 | 10.7296 | 7736.1058 | 12983.8748 | INITIAL_SCREEN_ONLY |
-| MORPHOUSDT | Morpho | 983347 | 14.3575 | 33240.4523 | 39469.426 | INITIAL_SCREEN_ONLY |
-| CTUSDT | Concrete | 982373 | 9.6465 | 24140.6988 | 20210.1312 | INITIAL_SCREEN_ONLY |
-| MARSCOINUSDT | MARSCOIN | 979085 | 10.8992 | 6824.1804 | 7679.0562 | INITIAL_SCREEN_ONLY |
-| 1000BONKUSDT | 1000BONK | 971676 | 5.0723 | 90249.5466 | 98175.1493 | INITIAL_SCREEN_ONLY |
-| REDUSDT | RedStone | 916546 | 12.6823 | 17699.9543 | 17460.821 | INITIAL_SCREEN_ONLY |
-| GWEIUSDT | ETHGas | 910620 | 29.3686 | 5415.4705 | 14970.7946 | INITIAL_SCREEN_ONLY |
-| ZETAUSDT | ZetaChain | 894372 | 8.8456 | 6474.3376 | 6721.3365 | INITIAL_SCREEN_ONLY |
-| TAIKOUSDT | Taiko | 888828 | 12.0943 | 4806.8704 | 4742.7168 | SHALLOW_VISIBLE_DEPTH |
-| SHIBUSDT | Shiba Inu | 888505 | 6.1237 | 481445.0322 | 242415.5344 | INITIAL_SCREEN_ONLY |
-| VTHOUSDT | VeThor Token | 885078 | 10.9081 | 9100.4276 | 9524.6758 | INITIAL_SCREEN_ONLY |
-| CFGUSDT | Centrifuge | 876553 | 16.1594 | 19729.2964 | 15039.459 | INITIAL_SCREEN_ONLY |
-| PIUSDT | Pi Network | 871189 | 9.5356 | 15254.6632 | 17565.1682 | INITIAL_SCREEN_ONLY |
-| JASMYUSDT | JasmyCoin | 852283 | 14.1643 | 12236.1901 | 35247.1965 | INITIAL_SCREEN_ONLY |
-| SANDUSDT | The Sandbox | 845493 | 3.4501 | 84114.437 | 71208.9988 | INITIAL_SCREEN_ONLY |
-| BGBUSDT | Bitget Token | 835730 | 3.2968 | 19646.2224 | 31159.7729 | INITIAL_SCREEN_ONLY |
-| MIRAUSDT | Mira | 829830 | 11.4134 | 11002.0879 | 11875.4982 | INITIAL_SCREEN_ONLY |
-| LPTUSDT | Livepeer | 795549 | 25.5754 | 23331.1675 | 36811.1546 | INITIAL_SCREEN_ONLY |
-| OPUSDT | Optimism | 791631 | 14.9589 | 34020.8108 | 49421.7671 | INITIAL_SCREEN_ONLY |
-| GRASSUSDT | GRASS | 791168 | 25.447 | 17246.3211 | 14800.2488 | INITIAL_SCREEN_ONLY |
-| KASUSDT | Kaspa | 791001 | 13.1377 | 61743.8665 | 30749.9807 | INITIAL_SCREEN_ONLY |
-| STXUSDT | Stacks | 766449 | 11.0254 | 39865.1235 | 23857.8507 | INITIAL_SCREEN_ONLY |
-| MUBARAKUSDT | Mubarak | 762281 | 14.8533 | 25420.5469 | 24302.2354 | INITIAL_SCREEN_ONLY |
-| COOKIEUSDT | Cookie DAO | 759591 | 21.8359 | 10214.1331 | 14752.8705 | INITIAL_SCREEN_ONLY |
-| PENGUUSDT | Pudgy Penguins | 739268 | 5.94 | 139163.3994 | 145020.1748 | INITIAL_SCREEN_ONLY |
-| IOTXUSDT | IoTeX | 738074 | 12.4922 | 14778.926 | 16279.6574 | INITIAL_SCREEN_ONLY |
-| CKBUSDT | Nervos Network | 736213 | 15.2091 | 16279.7447 | 15287.829 | INITIAL_SCREEN_ONLY |
-| JTOUSDT | JITO | 731864 | 12.6024 | 31530.4288 | 16146.3753 | INITIAL_SCREEN_ONLY |
-| ELICEUSDT | ELICE | 720999 | 26.6324 | 6305.6367 | 6238.7337 | INITIAL_SCREEN_ONLY |
-| ARKUSDT | Ark | 717991 | 14.8699 | 33152.1674 | 19636.4559 | INITIAL_SCREEN_ONLY |
-| ZENUSDT | Horizen | 715124 | 5.9934 | 56626.9676 | 67377.1563 | INITIAL_SCREEN_ONLY |
-| 牛来USDT | 牛来 | 710035 | 26.6785 | 21219.129 | 9736.4792 | INITIAL_SCREEN_ONLY |
-| ALLOUSDT | Allora Network | 702350 | 10.13 | 12593.9449 | 5787.025 | INITIAL_SCREEN_ONLY |
-| PYTHUSDT | Pyth Network | 685297 | 9.3045 | 66630.415 | 33389.9234 | INITIAL_SCREEN_ONLY |
-| ELSAUSDT | HeyElsa | 678100 | 4.4273 | 3032.8992 | 7734.0566 | SHALLOW_VISIBLE_DEPTH |
-| MONUSDT | Monad | 677282 | 12.6183 | 52936.3861 | 29419.6815 | INITIAL_SCREEN_ONLY |
-| DEXEUSDT | DeXe | 673721 | 22.2965 | 7659.4596 | 13818.9207 | INITIAL_SCREEN_ONLY |
-| SOONUSDT | SOON | 658766 | 13.6024 | 9845.4003 | 4601.5647 | SHALLOW_VISIBLE_DEPTH |
-| OPGUSDT | OpenGradient | 654756 | 26.8097 | 7588.2463 | 7551.2895 | INITIAL_SCREEN_ONLY |
-| ASTERUSDT | Aster | 648997 | 4.9838 | 199525.7134 | 195702.4337 | INITIAL_SCREEN_ONLY |
-| VIRTUALUSDT | Virtual Protocol | 644912 | 7.1301 | 75376.3415 | 93355.2003 | INITIAL_SCREEN_ONLY |
-| ORDIUSDT | Ordinals | 644504 | 13.2304 | 71440.023 | 15234.8309 | INITIAL_SCREEN_ONLY |
-| IDOLUSDT | MEET48 Token | 631397 | 6.7628 | 5469.9239 | 3555.883 | SHALLOW_VISIBLE_DEPTH |
-| WOOUSDT | WOO | 625187 | 24.5801 | 12929.5799 | 11965.5118 | INITIAL_SCREEN_ONLY |
-| MUSDT | Memecore | 624649 | 18.8111 | 6490.3902 | 3227.595 | SHALLOW_VISIBLE_DEPTH |
-| RAYUSDT | Raydium | 618896 | 12.5109 | 17646.3333 | 23715.2044 | INITIAL_SCREEN_ONLY |
-| PROSUSDT | Pharos | 615575 | 11.5808 | 16338.0526 | 13005.8367 | INITIAL_SCREEN_ONLY |
-| MANTRAUSDT | MANTRA | 611843 | 15.8228 | 9477.0401 | 46820.5978 | INITIAL_SCREEN_ONLY |
-| MEMEUSDT | Memecoin | 605852 | 5.7356 | 36254.0036 | 28711.9034 | INITIAL_SCREEN_ONLY |
-| BATUSDT | Basic Attention Token | 605049 | 8.0302 | 18452.2101 | 24851.2879 | INITIAL_SCREEN_ONLY |
-| PROMUSDT | Prom | 590224 | 10.494 | n/a | n/a | not_checked |
-| ETHFIUSDT | ether.fi | 580907 | 7.8833 | n/a | n/a | not_checked |
-| ZESTUSDT | ZEST | 577569 | 17.7444 | n/a | n/a | not_checked |
-| PLUMEUSDT | Plume | 553346 | 12.1729 | n/a | n/a | not_checked |
-| 龙虾USDT | 龙虾 | 551618 | 19.0786 | n/a | n/a | not_checked |
-| EULUSDT | Euler | 536383 | 13.9373 | n/a | n/a | not_checked |
-| AEROUSDT | Aerodrome Finance | 531631 | 8.7171 | n/a | n/a | not_checked |
-| EIGENUSDT | Eigen | 527158 | 13.5044 | n/a | n/a | not_checked |
-| GIGGLEUSDT | Giggle Fund | 526507 | 11.0132 | n/a | n/a | not_checked |
-| XANUSDT | Anoma | 509606 | 19.1022 | n/a | n/a | not_checked |
-| DASHUSDT | Dash | 508860 | 10.495 | n/a | n/a | not_checked |
-| BILLUSDT | Billions Network | 476999 | 13.6893 | n/a | n/a | not_checked |
-| NIGHTUSDT | Midnight | 465770 | 14.3205 | n/a | n/a | not_checked |
-| IMXUSDT | Immutable | 465572 | 13.5777 | n/a | n/a | not_checked |
-| GALAUSDT | Gala | 461584 | 8.7146 | n/a | n/a | not_checked |
-| REUSDT | Re Protocol | 456293 | 19.5909 | n/a | n/a | not_checked |
-| UNITASUSDT | Unitas | 448949 | 49.14 | n/a | n/a | not_checked |
-| GENIUSUSDT | Genius | 444310 | 19.6989 | n/a | n/a | not_checked |
-| POLUSDT | Polygon Ecosystem Token | 443750 | 6.6017 | n/a | n/a | not_checked |
-| FOLKSUSDT | Folks Finance | 440221 | 23.6168 | n/a | n/a | not_checked |
-| WUSDT | Wormhole | 425635 | 14.0548 | n/a | n/a | not_checked |
-| ZKUSDT | ZKsync | 425149 | 33.389 | n/a | n/a | not_checked |
-| BSBUSDT | Block Street Token | 424488 | 16.8265 | n/a | n/a | not_checked |
-| SKYAIUSDT | SkyAI | 422092 | 18.2871 | n/a | n/a | not_checked |
-| ENSUSDT | Ethereum Name Service | 420364 | 13.4273 | n/a | n/a | not_checked |
-| BIOUSDT | BIO Protocol | 420145 | 15.8353 | n/a | n/a | not_checked |
-| HUSDT | Humanity | 417280 | 22.0022 | n/a | n/a | not_checked |
-| KAVAUSDT | KAVA | 414547 | 16.6459 | n/a | n/a | not_checked |
-| ROBOUSDT | Fabric Protocol | 406260 | 8.1833 | n/a | n/a | not_checked |
-| STONKUSDT | STONK | 400873 | 28.5259 | n/a | n/a | not_checked |
-| UBUSDT | Unibase | 399240 | 14.4352 | n/a | n/a | not_checked |
-| SHELLUSDT | MyShell | 396809 | 6.2972 | n/a | n/a | not_checked |
-| NTSKUSDT | Netskope, Inc. | 396554 | 13.2119 | n/a | n/a | not_checked |
-| BIRBUSDT | Moonbirds | 387491 | 17.4837 | n/a | n/a | not_checked |
-| AKTUSDT | Akash Network | 375288 | 20.3355 | n/a | n/a | not_checked |
-| ZAMAUSDT | Zama | 374432 | 18.1818 | n/a | n/a | not_checked |
-| CYSUSDT | Cysic | 358927 | 16.0729 | n/a | n/a | not_checked |
-| BOMEUSDT | BOOK OF MEME | 354838 | 11.2854 | n/a | n/a | not_checked |
-| JOEUSDT | JOE | 354209 | 13.0804 | n/a | n/a | not_checked |
-| MAGMAUSDT | Magma Finance | 353047 | 10.2222 | n/a | n/a | not_checked |
-| RUNEUSDT | THORChain | 347419 | 11.1495 | n/a | n/a | not_checked |
-| CLSUSDT | Celestica | 347370 | 0.4208 | n/a | n/a | not_checked |
-| METUSDT | Meteora | 345582 | 19.3736 | n/a | n/a | not_checked |
-| SKYUSDT | Sky | 344763 | 6.8501 | n/a | n/a | not_checked |
-| BEATUSDT | Audiera | 342999 | 14.3506 | n/a | n/a | not_checked |
-| PEOPLEUSDT | ConstitutionDAO | 333325 | 7.0696 | n/a | n/a | not_checked |
-| UAIUSDT | UnifAI Network | 329066 | 7.0621 | n/a | n/a | not_checked |
-| KBFGUSDT | KB Financial Group Inc. | 328591 | 8.8361 | n/a | n/a | not_checked |
-| CROUSDT | Cronos | 318788 | 16.479 | n/a | n/a | not_checked |
-| THETAUSDT | Theta Network | 310755 | 16.9492 | n/a | n/a | not_checked |
-| DOGSUSDT | DOGS | 310153 | 13.8728 | n/a | n/a | not_checked |
-| ARUSDT | Arweave | 307576 | 10.0351 | n/a | n/a | not_checked |
-| TRBUSDT | Tellor | 305343 | 11.5913 | n/a | n/a | not_checked |
-| SUSDT | Sonic | 304950 | 15.8416 | n/a | n/a | not_checked |
-| SPKUSDT | Spark | 293329 | 14.245 | n/a | n/a | not_checked |
-| TAGUSDT | Tagger | 291825 | 17.669 | n/a | n/a | not_checked |
-| ONEUSDT | Harmony | 288557 | 17.1969 | n/a | n/a | not_checked |
-| ARIAUSDT | AriaAI | 287947 | 11.4233 | n/a | n/a | not_checked |
-| THEUSDT | Thena | 283394 | 19.0386 | n/a | n/a | not_checked |
-| REZUSDT | Renzo | 282393 | 12.4352 | n/a | n/a | not_checked |
-| POWRUSDT | Powerledger | 282265 | 22.0561 | n/a | n/a | not_checked |
-| ACTUSDT | Act I: The AI Prophecy | 280975 | 17.8367 | n/a | n/a | not_checked |
-| APEUSDT | ApeCoin | 276231 | 38.9105 | n/a | n/a | not_checked |
-| MANTAUSDT | Manta Network | 275550 | 24.1338 | n/a | n/a | not_checked |
-| DYMUSDT | Dymension | 271234 | 26.1097 | n/a | n/a | not_checked |
-| VANAUSDT | Vana | 265411 | 11.2676 | n/a | n/a | not_checked |
-| SUSHIUSDT | SushiSwap | 264036 | 15.674 | n/a | n/a | not_checked |
-| BABYUSDT | Babylon | 263651 | 42.735 | n/a | n/a | not_checked |
-| MEUSDT | Magic Eden | 261366 | 13.5593 | n/a | n/a | not_checked |
-| 1000SATSUSDT | 1000SATS | 259543 | 16.2734 | n/a | n/a | not_checked |
-| SXTUSDT | Space and Time | 257156 | 20.2287 | n/a | n/a | not_checked |
-| KGENUSDT | KGeN | 253424 | 24.7341 | n/a | n/a | not_checked |
-| CTRUSDT | Citrea | 250780 | 18.5014 | n/a | n/a | not_checked |
-| JCTUSDT | Janction | 248014 | 12.3686 | n/a | n/a | not_checked |
-| CCUSDT | Canton Network | 247131 | 22.533 | n/a | n/a | not_checked |
-| RAVEUSDT | RaveDAO | 243929 | 15.1707 | n/a | n/a | not_checked |
-| FORMUSDT | Four | 241797 | 23.6873 | n/a | n/a | not_checked |
-| COMPUSDT | Compound | 236494 | 18.3824 | n/a | n/a | not_checked |
-| BERAUSDT | Berachain | 234413 | 15.3257 | n/a | n/a | not_checked |
-| DOSUSDT | DAPPOS | 234205 | 9.5374 | n/a | n/a | not_checked |
-| AMDLUSDT | GraniteShares 2x Long AMD Daily ETF | 229960 | 12.1528 | n/a | n/a | not_checked |
-| BICOUSDT | Biconomy | 227991 | 27.8164 | n/a | n/a | not_checked |
-| HOMEUSDT | Home | 225544 | 12.7186 | n/a | n/a | not_checked |
-| APRUSDT | aPriori | 222952 | 10.0959 | n/a | n/a | not_checked |
-| NEMUSDT | Newmont | 216894 | 19.1773 | n/a | n/a | not_checked |
-| SPXUSDT | SPX6900 | 216015 | 16.3867 | n/a | n/a | not_checked |
-| NAORISUSDT | Naoris Protocol | 211710 | 15.4999 | n/a | n/a | not_checked |
-| ERAUSDT | Caldera | 210366 | 8.3247 | n/a | n/a | not_checked |
-| 1MBABYDOGEUSDT | 1MBABYDOGE | 205640 | 18.3066 | n/a | n/a | not_checked |
-| ILVUSDT | Illuvium | 204223 | 35.0088 | n/a | n/a | not_checked |
-| INFYUSDT | Infosys Limited | 202053 | 44.5135 | n/a | n/a | not_checked |
-| AXSUSDT | Axie Infinity | 201291 | 18.4332 | n/a | n/a | not_checked |
-| BIGTIMEUSDT | Big Time | 201249 | 4.7337 | n/a | n/a | not_checked |
-| LUNCUSDT | Terra Classic | 201001 | 15.8983 | n/a | n/a | not_checked |
-| CPUSDT | Cluster Protocol | 199757 | 16.9553 | n/a | n/a | not_checked |
-| ORCAUSDT | Orca | 198225 | 20.4708 | n/a | n/a | not_checked |
-| UMAUSDT | UMA | 196460 | 9.4251 | n/a | n/a | not_checked |
-| MYXUSDT | MYX Finance | 196136 | 13.8793 | n/a | n/a | not_checked |
-| QUSDT | Quack AI | 195622 | 12.6969 | n/a | n/a | not_checked |
-| POPCATUSDT | Popcat | 194694 | 8.107 | n/a | n/a | not_checked |
-| VELVETUSDT | Velvet | 192422 | 13.5295 | n/a | n/a | not_checked |
-| AUSDT | Vaulta | 191578 | 8.4367 | n/a | n/a | not_checked |
-| CELOUSDT | Celo | 190628 | 16.4305 | n/a | n/a | not_checked |
-| COAIUSDT | ChainOpera AI | 190114 | 17.1576 | n/a | n/a | not_checked |
-| 1000000MOGUSDT | 1000000MOG | 189861 | 33.67 | n/a | n/a | not_checked |
-| LISTAUSDT | Lista | 189644 | 10.1701 | n/a | n/a | not_checked |
-| ESPUSDT | Espresso | 187868 | 13.1228 | n/a | n/a | not_checked |
-| SPACEUSDT | Spacecoin | 186896 | 28.3366 | n/a | n/a | not_checked |
-| SQDUSDT | Subsquid | 182297 | 30.8483 | n/a | n/a | not_checked |
-| AIXBTUSDT | aixbt by Virtuals | 181301 | 18.797 | n/a | n/a | not_checked |
-| RVNUSDT | Ravencoin | 181179 | 16.2999 | n/a | n/a | not_checked |
-| BEAMUSDT | Beam | 180266 | 14.2146 | n/a | n/a | not_checked |
-| FOGOUSDT | Fogo | 179998 | 17.094 | n/a | n/a | not_checked |
-| SSVUSDT | ssv.network | 177104 | 11.7509 | n/a | n/a | not_checked |
-| TOWNSUSDT | Towns Protocol | 176719 | 32.3625 | n/a | n/a | not_checked |
-| MEGAUSDT | MegaETH | 175444 | 10.4167 | n/a | n/a | not_checked |
-| CAKEUSDT | PancakeSwap | 175330 | 7.02 | n/a | n/a | not_checked |
-| METISUSDT | MetisDAO | 173620 | 23.4329 | n/a | n/a | not_checked |
-| IOTAUSDT | IOTA | 173206 | 7.6046 | n/a | n/a | not_checked |
-| AWEUSDT | AWE Network | 171091 | 20.0389 | n/a | n/a | not_checked |
-| FLUIDUSDT | Fluid | 168722 | 27.4098 | n/a | n/a | not_checked |
-| MOVEUSDT | Movement | 168719 | 13.3851 | n/a | n/a | not_checked |
-| BLURUSDT | Blur | 167516 | 34.188 | n/a | n/a | not_checked |
-| OPNUSDT | Opinion | 167057 | 8.1967 | n/a | n/a | not_checked |
-| USUSDT | Talus | 166372 | 9.1701 | n/a | n/a | not_checked |
-| ACHUSDT | Alchemy Pay | 166198 | 15.916 | n/a | n/a | not_checked |
-| IRYSUSDT | Irys | 163896 | 16.247 | n/a | n/a | not_checked |
-| SLXUSDT | Solstice | 163866 | 18.7003 | n/a | n/a | not_checked |
-| FCXUSDT | Freeport-McMoRan | 163783 | 11.8765 | n/a | n/a | not_checked |
-| MOODENGUSDT | Moo Deng | 163303 | 12.6342 | n/a | n/a | not_checked |
-| FLOCKUSDT | FLOCK | 163245 | 10.8558 | n/a | n/a | not_checked |
-| AGLDUSDT | Adventure Gold | 162860 | 19.4363 | n/a | n/a | not_checked |
-| TNSRUSDT | Tensor | 162273 | 13.9179 | n/a | n/a | not_checked |
-| BREVUSDT | Brevis | 161854 | 13.1567 | n/a | n/a | not_checked |
-| GPSUSDT | GoPlus | 159829 | 22.1615 | n/a | n/a | not_checked |
-| AXLUSDT | Axelar | 157870 | 11.2973 | n/a | n/a | not_checked |
-| GRIFFAINUSDT | GRIFFAIN | 157569 | 24.4499 | n/a | n/a | not_checked |
-| TRIAUSDT | Tria | 155438 | 29.4675 | n/a | n/a | not_checked |
-| XPINUSDT | XPIN Network | 154759 | 9.9087 | n/a | n/a | not_checked |
-| DOODUSDT | Doodles | 151794 | 9.1954 | n/a | n/a | not_checked |
-| CIBRUSDT | First Trust Cybersecurity ETF | 150867 | 14.3769 | n/a | n/a | not_checked |
-| ZILUSDT | Zilliqa | 147946 | 25.3807 | n/a | n/a | not_checked |
-| RECALLUSDT | Recall | 146943 | 20.1275 | n/a | n/a | not_checked |
-| INUSDT | INFINIT | 146531 | 18.9573 | n/a | n/a | not_checked |
-| MANAUSDT | Decentraland | 145895 | 12.9403 | n/a | n/a | not_checked |
-| WALUSDT | Walrus | 145319 | 15.4123 | n/a | n/a | not_checked |
-| MINAUSDT | Mina | 145194 | 10.6553 | n/a | n/a | not_checked |
-| AZTECUSDT | Aztec | 144775 | 24.7219 | n/a | n/a | not_checked |
-| USDBRLUSDT | USD/BRL | 144250 | 8.7442 | n/a | n/a | not_checked |
-| GRTUSDT | The Graph | 141859 | 27.6817 | n/a | n/a | not_checked |
-| CHILLGUYUSDT | Just a chill guy | 139555 | 28.0112 | n/a | n/a | not_checked |
-| JSTUSDT | JUST | 138856 | 6.1824 | n/a | n/a | not_checked |
-| PARTIUSDT | Particle Network | 138617 | 12.1803 | n/a | n/a | not_checked |
-| ACEUSDT | Fusionist | 138192 | 14.6735 | n/a | n/a | not_checked |
-| NEIROCTOUSDT | Neiro | 138090 | 17.9418 | n/a | n/a | not_checked |
-| ZBTUSDT | ZEROBASE | 136935 | 13.6599 | n/a | n/a | not_checked |
-| TLMUSDT | Alien Worlds | 136307 | 27.8552 | n/a | n/a | not_checked |
-| RAREUSDT | SuperRare | 136123 | 21.254 | n/a | n/a | not_checked |
-| SYRUPUSDT | Maple Finance | 136100 | 29.8507 | n/a | n/a | not_checked |
-| KUAISHOUUSDT | Kuaishou Technology | 133702 | 11.1711 | n/a | n/a | not_checked |
-| DATAUSDT | Data Network | 131735 | 17.0503 | n/a | n/a | not_checked |
-| 0GUSDT | Zero Gravity | 131252 | 26.3505 | n/a | n/a | not_checked |
-| NILUSDT | Nillion | 128723 | 5.6545 | n/a | n/a | not_checked |
-| AXISUSDT | Axis Robotics | 128187 | 22.5167 | n/a | n/a | not_checked |
-| KMNOUSDT | Kamino | 127610 | 17.138 | n/a | n/a | not_checked |
-| SOMIUSDT | Somnia | 126126 | 19.1877 | n/a | n/a | not_checked |
-| 2ZUSDT | DoubleZero | 125992 | 7.471 | n/a | n/a | not_checked |
-| NEOUSDT | Neo | 124214 | 21.7313 | n/a | n/a | not_checked |
-| USDJPYUSDT | USD/JPY | 123647 | 0.6193 | n/a | n/a | not_checked |
-| HUMAUSDT | Huma Finance | 122926 | 19.9005 | n/a | n/a | not_checked |
-| EURUSDUSDT | EUR/USD | 120011 | 2.7968 | n/a | n/a | not_checked |
-| GMXUSDT | GMX | 119651 | 13.464 | n/a | n/a | not_checked |
-| LINEAUSDT | Linea | 119289 | 23.5433 | n/a | n/a | not_checked |
-| ACUUSDT | Acurast | 117916 | 35.17 | n/a | n/a | not_checked |
-| ONGUSDT | Ontology Gas | 116719 | 6.1056 | n/a | n/a | not_checked |
-| CLANKERUSDT | tokenbot | 115735 | 22.3464 | n/a | n/a | not_checked |
-| XVGUSDT | Verge | 115404 | 18.0451 | n/a | n/a | not_checked |
-| ARCUSDT | AI Rig Complex | 114522 | 21.9378 | n/a | n/a | not_checked |
-| QTUMETFUSDT | Defiance Quantum ETF | 114109 | 0.7694 | n/a | n/a | not_checked |
-| DGAIUSDT | DGrid AI | 114043 | 22.0022 | n/a | n/a | not_checked |
-| SNXUSDT | Synthetix | 112897 | 17.1969 | n/a | n/a | not_checked |
-| BANUSDT | Comedian | 112479 | 17.3423 | n/a | n/a | not_checked |
-| TUTUSDT | Tutorial | 109866 | 39.8406 | n/a | n/a | not_checked |
-| XTZUSDT | Tezos | 109290 | 5.4039 | n/a | n/a | not_checked |
-| BRETTUSDT | Brett | 108791 | 19.2567 | n/a | n/a | not_checked |
-| IOSTUSDT | IOST | 108188 | 7.5372 | n/a | n/a | not_checked |
-| RESOLVUSDT | Resolv | 107892 | 10.2407 | n/a | n/a | not_checked |
-| AVNTUSDT | Avantis | 105877 | 10.7028 | n/a | n/a | not_checked |
-| WETUSDT | Humidifi | 105479 | 12.9199 | n/a | n/a | not_checked |
-| LAUSDT | Lagrange | 105461 | 9.5526 | n/a | n/a | not_checked |
-| AVAUSDT | Travala | 105416 | 26.9906 | n/a | n/a | not_checked |
-| CATIUSDT | Catizen | 103686 | 26.3659 | n/a | n/a | not_checked |
-| TCSUSDT | Tata Consultancy Services Limited | 103315 | 7.3932 | n/a | n/a | not_checked |
-| BANANAS31USDT | Banana For Scale | 101640 | 24.5723 | n/a | n/a | not_checked |
-| YBUSDT | YieldBasis | 101446 | 10.01 | n/a | n/a | not_checked |
-| KATUSDT | Katana | 101290 | 8.9445 | n/a | n/a | not_checked |
-| CCJUSDT | Cameco | 100821 | 20.9958 | n/a | n/a | not_checked |
-| SAHARAUSDT | Sahara AI | 100451 | 13.5044 | n/a | n/a | not_checked |
-| 1MCHEEMSUSDT | Cheems (cheems.pet) | 99094 | 11.7624 | n/a | n/a | not_checked |
-| BHPUSDT | BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares) | 99023 | 10.9529 | n/a | n/a | not_checked |
-| COWUSDT | CoW Protocol | 98640 | 23.2288 | n/a | n/a | not_checked |
-| ENJUSDT | Enjin Coin | 98497 | 24.7066 | n/a | n/a | not_checked |
-| 1000RATSUSDT | 1000RATS | 97566 | 19.084 | n/a | n/a | not_checked |
-| ENSOUSDT | Enso | 95621 | 9.3706 | n/a | n/a | not_checked |
-| POLYXUSDT | Polymesh | 95455 | 9.187 | n/a | n/a | not_checked |
-| SONICUSDT | Sonic SVM | 95344 | 23.4329 | n/a | n/a | not_checked |
-| PIPPINUSDT | pippin | 94419 | 20.2224 | n/a | n/a | not_checked |
-| VETUSDT | VeChain | 93639 | 12.5078 | n/a | n/a | not_checked |
-| AUCTIONUSDT | Bounce Governance Token | 90640 | 20.1511 | n/a | n/a | not_checked |
-| ATHUSDT | Aethir | 89054 | 28.6944 | n/a | n/a | not_checked |
-| USUALUSDT | Usual | 88779 | 18.9573 | n/a | n/a | not_checked |
-| MAGICUSDT | Treasure | 87878 | 8.3752 | n/a | n/a | not_checked |
-| IOUSDT | io.net | 87495 | 14.0351 | n/a | n/a | not_checked |
-| PROVEUSDT | Succinct | 87096 | 28.5036 | n/a | n/a | not_checked |
-| BPUSDT | BP PLC | 86750 | 6.0604 | n/a | n/a | not_checked |
-| SOPHUSDT | Sophon | 86618 | 16.1943 | n/a | n/a | not_checked |
-| GMTUSDT | STEPN | 84096 | 8.9686 | n/a | n/a | not_checked |
-| BSVUSDT | Bitcoin SV | 83416 | 20.957 | n/a | n/a | not_checked |
-| GUSDT | Gravity | 83259 | 8.8652 | n/a | n/a | not_checked |
-| SKRUSDT | Seeker | 83017 | 12.6284 | n/a | n/a | not_checked |
-| GBPUSDUSDT | GBP/USD | 83009 | 3.1319 | n/a | n/a | not_checked |
-| ITUBUSDT | Itaú Unibanco Holding S.A. | 82859 | 22.28 | n/a | n/a | not_checked |
-| ARKMUSDT | Arkham | 81671 | 16.5975 | n/a | n/a | not_checked |
-| DYDXUSDT | dYdX | 81550 | 17.9372 | n/a | n/a | not_checked |
-| RSRUSDT | Reserve Rights | 78789 | 29.2255 | n/a | n/a | not_checked |
-| CHZUSDT | Chiliz | 76237 | 14.7601 | n/a | n/a | not_checked |
-| AEVOUSDT | Aevo | 75709 | 27.4914 | n/a | n/a | not_checked |
-| FUSDT | SynFutures | 75578 | 21.966 | n/a | n/a | not_checked |
-| MELANIAUSDT | Melania Meme | 73394 | 17.7384 | n/a | n/a | not_checked |
-| BROCCOLIUSDT | CZ'S DOG | 72989 | 37.0714 | n/a | n/a | not_checked |
-| HONUSDT | Honeywell | 72010 | 12.6898 | n/a | n/a | not_checked |
-| FIDAUSDT | Bonfida | 71260 | 18.1324 | n/a | n/a | not_checked |
-| CGPTUSDT | ChainGPT | 70596 | 19.0476 | n/a | n/a | not_checked |
-| ALTUSDT | Altlayer | 70504 | 10.7585 | n/a | n/a | not_checked |
-| BUSDT | BUILDon | 69612 | 24.6002 | n/a | n/a | not_checked |
-| CYBERUSDT | CyberConnect | 69582 | 12.3839 | n/a | n/a | not_checked |
-| HIVEUSDT | Hive | 69537 | 24.1171 | n/a | n/a | not_checked |
-| HAEDALUSDT | Haedal Protocol | 69249 | 13.4318 | n/a | n/a | not_checked |
-| MERLUSDT | Merlin Chain | 68786 | 19.2345 | n/a | n/a | not_checked |
-| CARVUSDT | CARV | 68160 | 23.175 | n/a | n/a | not_checked |
-| STABLEUSDT | Stable | 67987 | 8.1268 | n/a | n/a | not_checked |
-| RIOUSDT | Rio Tinto plc | 66691 | 9.1593 | n/a | n/a | not_checked |
-| MAUSDT | Mastercard | 66380 | 0.6221 | n/a | n/a | not_checked |
-| ONTUSDT | Ontology | 66379 | 19.2308 | n/a | n/a | not_checked |
-| CSTOCKUSDT | Citigroup | 65669 | 9.1996 | n/a | n/a | not_checked |
-| BBUSDT | BounceBit | 64991 | 12.9483 | n/a | n/a | not_checked |
-| SIGNUSDT | Sign | 64687 | 19.0703 | n/a | n/a | not_checked |
-| VALEUSDT | Vale SA | 64558 | 17.5502 | n/a | n/a | not_checked |
-| LQTYUSDT | Liquity | 64395 | 26.0304 | n/a | n/a | not_checked |
-| VLOUSDT | Valero Energy | 64284 | 15.0267 | n/a | n/a | not_checked |
-| SAFEUSDT | Safe | 63984 | 17.5593 | n/a | n/a | not_checked |
-| ZKPUSDT | zkPass | 63940 | 22.2568 | n/a | n/a | not_checked |
-| HOLOUSDT | Holoworld AI | 63255 | 20.9612 | n/a | n/a | not_checked |
-| NXPCUSDT | NEXPACE | 62731 | 29.1971 | n/a | n/a | not_checked |
-| TREEUSDT | Treehouse | 62697 | 26.9542 | n/a | n/a | not_checked |
-| QTUMUSDT | Qtum | 62082 | 12.2969 | n/a | n/a | not_checked |
-| PRLUSDT | Perle | 60456 | 36.7647 | n/a | n/a | not_checked |
-| CROSSUSDT | ONEchain | 59306 | 21.1104 | n/a | n/a | not_checked |
-| PIXELUSDT | Pixels | 59287 | 21.182 | n/a | n/a | not_checked |
-| DEEPUSDT | DeepBook Protocol | 58489 | 30.349 | n/a | n/a | not_checked |
-| COTIUSDT | COTI | 57171 | 34.4828 | n/a | n/a | not_checked |
-| HYPERUSDT | Hyperlane | 55735 | 18.5931 | n/a | n/a | not_checked |
-| INXUSDT | Infinex | 54939 | 20.0 | n/a | n/a | not_checked |
-| FLUXUSDT | Flux | 54035 | 35.6325 | n/a | n/a | not_checked |
-| PHAUSDT | Phala Network | 53884 | 12.5971 | n/a | n/a | not_checked |
-| IDUSDT | SPACE ID | 52558 | 16.1943 | n/a | n/a | not_checked |
-| DASHSTOCKUSDT | Doordash | 52536 | 22.5332 | n/a | n/a | not_checked |
-| ZKCUSDT | Boundless | 52151 | 11.4286 | n/a | n/a | not_checked |
-| KSMUSDT | Kusama | 52107 | 18.7705 | n/a | n/a | not_checked |
-| OPENUSDT | OpenLedger | 51356 | 28.0505 | n/a | n/a | not_checked |
-| MEWUSDT | Cat in a dogs world | 51123 | 7.6046 | n/a | n/a | not_checked |
-| ZRXUSDT | 0x | 50658 | 30.1205 | n/a | n/a | not_checked |
-| NUUSDT | Nu Holdings | 50047 | 17.1969 | n/a | n/a | not_checked |
+| MARSCOINUSDT | MARSCOIN | 998813 | 22.3242 | 4629.1017 | 10100.5053 | SHALLOW_VISIBLE_DEPTH |
+| SEIUSDT | SEI | 952489 | 6.5168 | 173057.7057 | 123796.557 | INITIAL_SCREEN_ONLY |
+| BEATUSDT | Audiera | 946204 | 8.9027 | 14246.959 | 16797.4567 | INITIAL_SCREEN_ONLY |
+| LDOUSDT | Lido DAO | 939435 | 9.4742 | 67471.0732 | 53333.8251 | INITIAL_SCREEN_ONLY |
+| ORDIUSDT | Ordinals | 926239 | 13.1839 | 109965.5349 | 102833.2175 | INITIAL_SCREEN_ONLY |
+| CHIPUSDT | USD.AI | 925331 | 16.6991 | 19960.3042 | 16473.6395 | INITIAL_SCREEN_ONLY |
+| ATOMUSDT | Cosmos | 912098 | 10.6146 | 66012.2808 | 91836.8346 | INITIAL_SCREEN_ONLY |
+| XPLUSDT | XPL | 911973 | 3.907 | 28316.1739 | 53377.3161 | INITIAL_SCREEN_ONLY |
+| AXISUSDT | Axis Robotics | 904301 | 12.4902 | 4237.5346 | 6230.5969 | SHALLOW_VISIBLE_DEPTH |
+| BEAMUSDT | Beam | 889041 | 19.2705 | 22874.2519 | 29550.9701 | INITIAL_SCREEN_ONLY |
+| LITUSDT | Lighter | 880706 | 4.0169 | 10083.457 | 13799.377 | INITIAL_SCREEN_ONLY |
+| ZETAUSDT | ZetaChain | 877160 | 8.7989 | 7138.1961 | 6887.7077 | INITIAL_SCREEN_ONLY |
+| OPUSDT | Optimism | 872273 | 15.3728 | 49384.0592 | 33121.2003 | INITIAL_SCREEN_ONLY |
+| ENSUSDT | Ethereum Name Service | 871369 | 9.9983 | 59294.3051 | 43076.6219 | INITIAL_SCREEN_ONLY |
+| CKBUSDT | Nervos Network | 858516 | 15.0943 | 22235.5556 | 18647.3367 | INITIAL_SCREEN_ONLY |
+| SYNUSDT | Synapse | 849816 | 12.5779 | 5017.5199 | 9222.1985 | INITIAL_SCREEN_ONLY |
+| POLUSDT | Polygon Ecosystem Token | 848571 | 6.7058 | 90702.1107 | 102359.9025 | INITIAL_SCREEN_ONLY |
+| NAORISUSDT | Naoris Protocol | 838554 | 23.1214 | 1465.4999 | 535.3618 | SHALLOW_VISIBLE_DEPTH |
+| KASUSDT | Kaspa | 817083 | 13.6333 | 62578.9952 | 59107.4513 | INITIAL_SCREEN_ONLY |
+| SANDUSDT | The Sandbox | 816816 | 3.4217 | 74134.5242 | 75755.9144 | INITIAL_SCREEN_ONLY |
+| RENDERUSDT | Render Network | 805019 | 6.6203 | 50269.1315 | 36821.4812 | INITIAL_SCREEN_ONLY |
+| CRVUSDT | Curve DAO Token | 772472 | 7.6017 | 161255.911 | 188812.8942 | INITIAL_SCREEN_ONLY |
+| 牛来USDT | 牛来 | 736584 | 14.8699 | 12963.2226 | 6726.1434 | INITIAL_SCREEN_ONLY |
+| APRUSDT | aPriori | 718373 | 5.463 | 3695.035 | 7853.7236 | SHALLOW_VISIBLE_DEPTH |
+| GRVTUSDT | Grvt | 707436 | 14.085 | 8746.2371 | 7417.4284 | INITIAL_SCREEN_ONLY |
+| ETCUSDT | Ethereum Classic | 693309 | 4.1815 | 235207.538 | 275340.203 | INITIAL_SCREEN_ONLY |
+| BRUSDT | Bedrock Token | 687270 | 8.3933 | 8784.1694 | 5799.1632 | INITIAL_SCREEN_ONLY |
+| ATUSDT | APRO | 670259 | 19.7044 | 10801.4099 | 12669.3207 | INITIAL_SCREEN_ONLY |
+| JTOUSDT | JITO | 653637 | 6.4662 | 36001.9022 | 33506.6561 | INITIAL_SCREEN_ONLY |
+| PENGUUSDT | Pudgy Penguins | 652163 | 3.0216 | 57935.2089 | 132500.5815 | INITIAL_SCREEN_ONLY |
+| LSKUSDT | Lisk | 630673 | 7.9968 | 22963.9912 | 11448.7149 | INITIAL_SCREEN_ONLY |
+| PENDLEUSDT | Pendle | 627415 | 7.7722 | 61760.7218 | 72549.2299 | INITIAL_SCREEN_ONLY |
+| CFGUSDT | Centrifuge | 604781 | 7.6336 | 29028.2858 | 25881.8224 | INITIAL_SCREEN_ONLY |
+| IOTAUSDT | IOTA | 600525 | 8.1433 | 4033.3122 | 3590.4072 | SHALLOW_VISIBLE_DEPTH |
+| KAIAUSDT | Kaia | 585506 | 10.8873 | 36021.6938 | 35252.0538 | INITIAL_SCREEN_ONLY |
+| JUPUSDT | Jupiter | 583599 | 5.0188 | 147206.8079 | 86236.6618 | INITIAL_SCREEN_ONLY |
+| ETHFIUSDT | ether.fi | 582946 | 5.2701 | 76819.8477 | 73316.72 | INITIAL_SCREEN_ONLY |
+| BARDUSDT | Lombard | 580616 | 13.1666 | 10336.5356 | 26547.6051 | INITIAL_SCREEN_ONLY |
+| CVCUSDT | Civic | 574901 | 18.4502 | 9485.2142 | 7423.6171 | INITIAL_SCREEN_ONLY |
+| USDJPYUSDT | USD/JPY | 574061 | 2.474 | 381825.7873 | 399174.3068 | INITIAL_SCREEN_ONLY |
+| SAPIENUSDT | Sapien | 563919 | 20.0781 | 8758.7873 | 5635.6274 | INITIAL_SCREEN_ONLY |
+| IDOLUSDT | MEET48 Token | 556610 | 2.6532 | 3982.8225 | 5850.4264 | SHALLOW_VISIBLE_DEPTH |
+| NEMUSDT | Newmont | 549418 | 6.5577 | 14669.4692 | 39556.6083 | INITIAL_SCREEN_ONLY |
+| DYMUSDT | Dymension | 548364 | 24.9066 | 8283.6146 | 9132.3705 | INITIAL_SCREEN_ONLY |
+| TIAUSDT | Celestia | 535710 | 4.0072 | 63992.9726 | 67547.2697 | INITIAL_SCREEN_ONLY |
+| IOTXUSDT | IoTeX | 529344 | 9.0868 | 22736.08 | 25695.2403 | INITIAL_SCREEN_ONLY |
+| LUMIAUSDT | Lumia | 524861 | 11.6482 | 16432.1931 | 17518.7139 | INITIAL_SCREEN_ONLY |
+| RAYUSDT | Raydium | 518311 | 7.9158 | 42448.1048 | 52138.4511 | INITIAL_SCREEN_ONLY |
+| MEMEUSDT | Memecoin | 509346 | 5.7372 | 40163.0936 | 26739.6385 | INITIAL_SCREEN_ONLY |
+| SKYAIUSDT | SkyAI | 505709 | 14.917 | 9659.9486 | 12721.2318 | INITIAL_SCREEN_ONLY |
+| GWEIUSDT | ETHGas | 504507 | 19.1205 | n/a | n/a | not_checked |
+| VIRTUALUSDT | Virtual Protocol | 504369 | 3.5008 | n/a | n/a | not_checked |
+| SENTUSDT | Sentient | 498449 | 11.0762 | n/a | n/a | not_checked |
+| KAVAUSDT | KAVA | 498415 | 15.1918 | n/a | n/a | not_checked |
+| KITEUSDT | Kite AI | 496865 | 10.867 | n/a | n/a | not_checked |
+| GENIUSUSDT | Genius | 496109 | 19.6589 | n/a | n/a | not_checked |
+| PARTIUSDT | Particle Network | 488446 | 13.4635 | n/a | n/a | not_checked |
+| ARKUSDT | Ark | 488400 | 15.4799 | n/a | n/a | not_checked |
+| EDGEUSDT | edgeX | 486940 | 20.8117 | n/a | n/a | not_checked |
+| B2USDT | BSquared Network | 486781 | 13.1694 | n/a | n/a | not_checked |
+| MANTRAUSDT | MANTRA | 484651 | 15.1286 | n/a | n/a | not_checked |
+| 1000BONKUSDT | 1000BONK | 482015 | 5.1348 | n/a | n/a | not_checked |
+| BIRBUSDT | Moonbirds | 480128 | 16.0535 | n/a | n/a | not_checked |
+| WOOUSDT | WOO | 470130 | 25.1783 | n/a | n/a | not_checked |
+| CTUSDT | Concrete | 467688 | 10.2114 | n/a | n/a | not_checked |
+| RUNEUSDT | THORChain | 456572 | 11.2095 | n/a | n/a | not_checked |
+| XPINUSDT | XPIN Network | 450265 | 16.6852 | n/a | n/a | not_checked |
+| KAITOUSDT | Kaito | 448887 | 17.8571 | n/a | n/a | not_checked |
+| ASTERUSDT | Aster | 445037 | 4.9913 | n/a | n/a | not_checked |
+| BGBUSDT | Bitget Token | 441933 | 0.8247 | n/a | n/a | not_checked |
+| COMPUSDT | Compound | 434781 | 19.4742 | n/a | n/a | not_checked |
+| WUSDT | Wormhole | 434085 | 14.3575 | n/a | n/a | not_checked |
+| UNITASUSDT | Unitas | 426349 | 57.971 | n/a | n/a | not_checked |
+| UAIUSDT | UnifAI Network | 414230 | 7.0572 | n/a | n/a | not_checked |
+| NIGHTUSDT | Midnight | 413560 | 8.8744 | n/a | n/a | not_checked |
+| ZKUSDT | ZKsync | 397156 | 16.4609 | n/a | n/a | not_checked |
+| DEXEUSDT | DeXe | 388240 | 22.0022 | n/a | n/a | not_checked |
+| NTSKUSDT | Netskope, Inc. | 387083 | 7.9529 | n/a | n/a | not_checked |
+| PLUMEUSDT | Plume | 386014 | 24.0096 | n/a | n/a | not_checked |
+| MORPHOUSDT | Morpho | 376865 | 8.8097 | n/a | n/a | not_checked |
+| SHELLUSDT | MyShell | 369929 | 12.8949 | n/a | n/a | not_checked |
+| TRUSTUSDT | Intuition | 367398 | 13.4922 | n/a | n/a | not_checked |
+| METUSDT | Meteora | 367083 | 12.4533 | n/a | n/a | not_checked |
+| ZENUSDT | Horizen | 365020 | 9.201 | n/a | n/a | not_checked |
+| REDUSDT | RedStone | 361599 | 12.6342 | n/a | n/a | not_checked |
+| ALLOUSDT | Allora Network | 360015 | 11.4152 | n/a | n/a | not_checked |
+| MUBARAKUSDT | Mubarak | 352583 | 14.9142 | n/a | n/a | not_checked |
+| GRASSUSDT | GRASS | 350513 | 17.9175 | n/a | n/a | not_checked |
+| OPGUSDT | OpenGradient | 349541 | 27.1555 | n/a | n/a | not_checked |
+| GRIFFAINUSDT | GRIFFAIN | 348496 | 34.662 | n/a | n/a | not_checked |
+| GALAUSDT | Gala | 347073 | 8.8456 | n/a | n/a | not_checked |
+| ONEUSDT | Harmony | 346422 | 13.8173 | n/a | n/a | not_checked |
+| CROUSDT | Cronos | 344717 | 16.9875 | n/a | n/a | not_checked |
+| JASMYUSDT | JasmyCoin | 339892 | 17.7841 | n/a | n/a | not_checked |
+| ARIAUSDT | AriaAI | 318592 | 5.7654 | n/a | n/a | not_checked |
+| UBUSDT | Unibase | 315516 | 7.4156 | n/a | n/a | not_checked |
+| SOMIUSDT | Somnia | 314882 | 25.0784 | n/a | n/a | not_checked |
+| AWEUSDT | AWE Network | 314134 | 18.9197 | n/a | n/a | not_checked |
+| TAIKOUSDT | Taiko | 312525 | 6.2441 | n/a | n/a | not_checked |
+| TAGUSDT | Tagger | 311242 | 12.6645 | n/a | n/a | not_checked |
+| XANUSDT | Anoma | 308211 | 21.3397 | n/a | n/a | not_checked |
+| AVNTUSDT | Avantis | 307029 | 5.3018 | n/a | n/a | not_checked |
+| SOONUSDT | SOON | 301833 | 8.9127 | n/a | n/a | not_checked |
+| 龙虾USDT | 龙虾 | 301510 | 16.8454 | n/a | n/a | not_checked |
+| ZAMAUSDT | Zama | 292349 | 14.4991 | n/a | n/a | not_checked |
+| DASHUSDT | Dash | 291100 | 10.5393 | n/a | n/a | not_checked |
+| BIOUSDT | BIO Protocol | 290941 | 15.6372 | n/a | n/a | not_checked |
+| MIRAUSDT | Mira | 288636 | 7.4878 | n/a | n/a | not_checked |
+| IOUSDT | io.net | 286828 | 13.6893 | n/a | n/a | not_checked |
+| BSBUSDT | Block Street Token | 284957 | 18.0165 | n/a | n/a | not_checked |
+| BSVUSDT | Bitcoin SV | 284729 | 21.6372 | n/a | n/a | not_checked |
+| PYTHUSDT | Pyth Network | 281898 | 9.5306 | n/a | n/a | not_checked |
+| SKRUSDT | Seeker | 279242 | 15.0247 | n/a | n/a | not_checked |
+| BILLUSDT | Billions Network | 273699 | 16.2514 | n/a | n/a | not_checked |
+| COOKIEUSDT | Cookie DAO | 273067 | 19.4679 | n/a | n/a | not_checked |
+| ELSAUSDT | HeyElsa | 272775 | 7.5736 | n/a | n/a | not_checked |
+| 1000000MOGUSDT | 1000000MOG | 267287 | 16.7645 | n/a | n/a | not_checked |
+| VANAUSDT | Vana | 264854 | 11.1332 | n/a | n/a | not_checked |
+| SPKUSDT | Spark | 260678 | 7.0299 | n/a | n/a | not_checked |
+| SONICUSDT | Sonic SVM | 260287 | 26.7881 | n/a | n/a | not_checked |
+| VTHOUSDT | VeThor Token | 257357 | 11.1545 | n/a | n/a | not_checked |
+| ZESTUSDT | ZEST | 255309 | 21.6567 | n/a | n/a | not_checked |
+| RAVEUSDT | RaveDAO | 254807 | 17.9197 | n/a | n/a | not_checked |
+| WCTUSDT | WalletConnect | 254572 | 16.9563 | n/a | n/a | not_checked |
+| BOMEUSDT | BOOK OF MEME | 252190 | 11.2347 | n/a | n/a | not_checked |
+| TNSRUSDT | Tensor | 251344 | 13.6426 | n/a | n/a | not_checked |
+| 1000SATSUSDT | 1000SATS | 248923 | 16.4069 | n/a | n/a | not_checked |
+| BERAUSDT | Berachain | 245073 | 15.186 | n/a | n/a | not_checked |
+| MUSDT | Memecore | 244575 | 13.8744 | n/a | n/a | not_checked |
+| JCTUSDT | Janction | 242420 | 12.2026 | n/a | n/a | not_checked |
+| ROBOUSDT | Fabric Protocol | 240806 | 16.3733 | n/a | n/a | not_checked |
+| BATUSDT | Basic Attention Token | 240594 | 15.7332 | n/a | n/a | not_checked |
+| QUSDT | Quack AI | 234857 | 14.2081 | n/a | n/a | not_checked |
+| MAGMAUSDT | Magma Finance | 231437 | 9.3502 | n/a | n/a | not_checked |
+| MAUSDT | Mastercard | 229783 | 5.9303 | n/a | n/a | not_checked |
+| MEGAUSDT | MegaETH | 228222 | 7.8668 | n/a | n/a | not_checked |
+| COAIUSDT | ChainOpera AI | 225332 | 16.2558 | n/a | n/a | not_checked |
+| MANTAUSDT | Manta Network | 224480 | 20.2703 | n/a | n/a | not_checked |
+| POWRUSDT | Powerledger | 223458 | 23.6351 | n/a | n/a | not_checked |
+| VETUSDT | VeChain | 219268 | 14.9663 | n/a | n/a | not_checked |
+| ACTUSDT | Act I: The AI Prophecy | 218723 | 9.9441 | n/a | n/a | not_checked |
+| STONKUSDT | STONK | 218715 | 21.2575 | n/a | n/a | not_checked |
+| OGUSDT | OG Fan Token | 218455 | 12.3893 | n/a | n/a | not_checked |
+| AMDLUSDT | GraniteShares 2x Long AMD Daily ETF | 217125 | 13.1483 | n/a | n/a | not_checked |
+| SPACEUSDT | Spacecoin | 216432 | 25.0313 | n/a | n/a | not_checked |
+| AXSUSDT | Axie Infinity | 213599 | 18.5014 | n/a | n/a | not_checked |
+| ARUSDT | Arweave | 213046 | 10.3359 | n/a | n/a | not_checked |
+| BIGTIMEUSDT | Big Time | 211135 | 19.347 | n/a | n/a | not_checked |
+| TRBUSDT | Tellor | 210947 | 7.4841 | n/a | n/a | not_checked |
+| BICOUSDT | Biconomy | 209456 | 25.8732 | n/a | n/a | not_checked |
+| GIGGLEUSDT | Giggle Fund | 209373 | 10.846 | n/a | n/a | not_checked |
+| GUNUSDT | GUNZ | 209294 | 18.2482 | n/a | n/a | not_checked |
+| APEUSDT | ApeCoin | 208138 | 19.3611 | n/a | n/a | not_checked |
+| JSTUSDT | JUST | 201438 | 4.9533 | n/a | n/a | not_checked |
+| XTZUSDT | Tezos | 201418 | 5.3894 | n/a | n/a | not_checked |
+| CLSUSDT | Celestica | 194809 | 0.4114 | n/a | n/a | not_checked |
+| HUSDT | Humanity | 194708 | 21.8579 | n/a | n/a | not_checked |
+| ACUUSDT | Acurast | 193628 | 28.1889 | n/a | n/a | not_checked |
+| VELVETUSDT | Velvet | 191182 | 11.8534 | n/a | n/a | not_checked |
+| SUSHIUSDT | SushiSwap | 190211 | 15.8856 | n/a | n/a | not_checked |
+| MOODENGUSDT | Moo Deng | 189900 | 12.2224 | n/a | n/a | not_checked |
+| FORMUSDT | Four | 189498 | 15.9744 | n/a | n/a | not_checked |
+| GPSUSDT | GoPlus | 189315 | 24.7687 | n/a | n/a | not_checked |
+| PEOPLEUSDT | ConstitutionDAO | 188053 | 11.8133 | n/a | n/a | not_checked |
+| CTRUSDT | Citrea | 187482 | 25.7732 | n/a | n/a | not_checked |
+| DOSUSDT | DAPPOS | 186740 | 9.5265 | n/a | n/a | not_checked |
+| UMAUSDT | UMA | 183714 | 9.1075 | n/a | n/a | not_checked |
+| POPCATUSDT | Popcat | 183565 | 8.1599 | n/a | n/a | not_checked |
+| CYSUSDT | Cysic | 182577 | 13.1978 | n/a | n/a | not_checked |
+| SQDUSDT | Subsquid | 181133 | 19.9203 | n/a | n/a | not_checked |
+| 1MBABYDOGEUSDT | 1MBABYDOGE | 179084 | 13.7899 | n/a | n/a | not_checked |
+| ONGUSDT | Ontology Gas | 178739 | 4.0486 | n/a | n/a | not_checked |
+| ORCAUSDT | Orca | 178097 | 20.2634 | n/a | n/a | not_checked |
+| LUNCUSDT | Terra Classic | 176260 | 7.9418 | n/a | n/a | not_checked |
+| DOODUSDT | Doodles | 173568 | 9.0457 | n/a | n/a | not_checked |
+| OPNUSDT | Opinion | 171362 | 12.4095 | n/a | n/a | not_checked |
+| USUSDT | Talus | 169264 | 13.6271 | n/a | n/a | not_checked |
+| IMXUSDT | Immutable | 169247 | 13.5593 | n/a | n/a | not_checked |
+| MYXUSDT | MYX Finance | 166384 | 13.9421 | n/a | n/a | not_checked |
+| CCUSDT | Canton Network | 165354 | 17.1651 | n/a | n/a | not_checked |
+| KGENUSDT | KGeN | 162891 | 20.9627 | n/a | n/a | not_checked |
+| FLUIDUSDT | Fluid | 162854 | 25.3058 | n/a | n/a | not_checked |
+| REZUSDT | Renzo | 162743 | 15.9936 | n/a | n/a | not_checked |
+| HOMEUSDT | Home | 162620 | 15.9464 | n/a | n/a | not_checked |
+| LINEAUSDT | Linea | 162136 | 29.5072 | n/a | n/a | not_checked |
+| JOEUSDT | JOE | 161688 | 17.3461 | n/a | n/a | not_checked |
+| ZBTUSDT | ZEROBASE | 160078 | 15.6372 | n/a | n/a | not_checked |
+| ESPUSDT | Espresso | 158484 | 16.8665 | n/a | n/a | not_checked |
+| KERNELUSDT | KernelDAO | 157536 | 24.5673 | n/a | n/a | not_checked |
+| NILUSDT | Nillion | 156812 | 8.5118 | n/a | n/a | not_checked |
+| ERAUSDT | Caldera | 155869 | 10.3918 | n/a | n/a | not_checked |
+| EULUSDT | Euler | 153291 | 13.86 | n/a | n/a | not_checked |
+| FOGOUSDT | Fogo | 152527 | 16.4609 | n/a | n/a | not_checked |
+| IRYSUSDT | Irys | 151793 | 8.1136 | n/a | n/a | not_checked |
+| MEUSDT | Magic Eden | 150354 | 10.1574 | n/a | n/a | not_checked |
+| AUSDT | Vaulta | 149428 | 8.9023 | n/a | n/a | not_checked |
+| MOVEUSDT | Movement | 148345 | 10.8372 | n/a | n/a | not_checked |
+| THETAUSDT | Theta Network | 147334 | 17.1233 | n/a | n/a | not_checked |
+| MINAUSDT | Mina | 147291 | 10.7672 | n/a | n/a | not_checked |
+| TRIAUSDT | Tria | 143940 | 45.1467 | n/a | n/a | not_checked |
+| HAEDALUSDT | Haedal Protocol | 143533 | 13.3067 | n/a | n/a | not_checked |
+| AXLUSDT | Axelar | 142276 | 7.5529 | n/a | n/a | not_checked |
+| AKTUSDT | Akash Network | 141538 | 13.4246 | n/a | n/a | not_checked |
+| FOLKSUSDT | Folks Finance | 137634 | 4.1778 | n/a | n/a | not_checked |
+| METISUSDT | MetisDAO | 137511 | 23.2153 | n/a | n/a | not_checked |
+| DATAUSDT | Data Network | 137190 | 33.9559 | n/a | n/a | not_checked |
+| DGAIUSDT | DGrid AI | 137024 | 23.012 | n/a | n/a | not_checked |
+| RESOLVUSDT | Resolv | 135550 | 10.3788 | n/a | n/a | not_checked |
+| PROVEUSDT | Succinct | 134734 | 18.2482 | n/a | n/a | not_checked |
+| XVGUSDT | Verge | 132862 | 12.6103 | n/a | n/a | not_checked |
+| KMNOUSDT | Kamino | 132552 | 17.5182 | n/a | n/a | not_checked |
+| EURUSDUSDT | EUR/USD | 132078 | 3.738 | n/a | n/a | not_checked |
+| SYRUPUSDT | Maple Finance | 130301 | 30.1205 | n/a | n/a | not_checked |
+| PIPPINUSDT | pippin | 129572 | 10.3252 | n/a | n/a | not_checked |
+| THEUSDT | Thena | 126494 | 9.2593 | n/a | n/a | not_checked |
+| MAGICUSDT | Treasure | 125211 | 8.2395 | n/a | n/a | not_checked |
+| BABYUSDT | Babylon | 125049 | 20.9864 | n/a | n/a | not_checked |
+| AIXBTUSDT | aixbt by Virtuals | 124278 | 18.5185 | n/a | n/a | not_checked |
+| GUSDT | Gravity | 124191 | 8.8261 | n/a | n/a | not_checked |
+| RVNUSDT | Ravencoin | 123552 | 33.389 | n/a | n/a | not_checked |
+| SNXUSDT | Synthetix | 122696 | 17.452 | n/a | n/a | not_checked |
+| COWUSDT | CoW Protocol | 121196 | 32.1371 | n/a | n/a | not_checked |
+| DOGSUSDT | DOGS | 119298 | 13.8217 | n/a | n/a | not_checked |
+| RPLUSDT | Rocket Pool | 119190 | 27.4348 | n/a | n/a | not_checked |
+| 1000RATSUSDT | 1000RATS | 117055 | 28.86 | n/a | n/a | not_checked |
+| DEEPUSDT | DeepBook Protocol | 115774 | 39.3314 | n/a | n/a | not_checked |
+| PRLUSDT | Perle | 115134 | 17.8731 | n/a | n/a | not_checked |
+| CHZUSDT | Chiliz | 113719 | 14.8699 | n/a | n/a | not_checked |
+| SAHARAUSDT | Sahara AI | 113605 | 10.846 | n/a | n/a | not_checked |
+| SPXUSDT | SPX6900 | 113041 | 12.1976 | n/a | n/a | not_checked |
+| 0GUSDT | Zero Gravity | 112097 | 13.9567 | n/a | n/a | not_checked |
+| WETUSDT | Humidifi | 112001 | 15.7754 | n/a | n/a | not_checked |
+| FUSDT | SynFutures | 111877 | 15.894 | n/a | n/a | not_checked |
+| BRETTUSDT | Brett | 110870 | 23.175 | n/a | n/a | not_checked |
+| LPTUSDT | Livepeer | 110357 | 26.0078 | n/a | n/a | not_checked |
+| CAKEUSDT | PancakeSwap | 110084 | 7.7511 | n/a | n/a | not_checked |
+| CLANKERUSDT | tokenbot | 110016 | 23.2288 | n/a | n/a | not_checked |
+| SXTUSDT | Space and Time | 107340 | 17.2752 | n/a | n/a | not_checked |
+| BLURUSDT | Blur | 104708 | 33.7268 | n/a | n/a | not_checked |
+| NEOUSDT | Neo | 104656 | 21.842 | n/a | n/a | not_checked |
+| BREVUSDT | Brevis | 102621 | 14.9365 | n/a | n/a | not_checked |
+| CIBRUSDT | First Trust Cybersecurity ETF | 100633 | 3.451 | n/a | n/a | not_checked |
+| BBUSDT | BounceBit | 100549 | 17.1842 | n/a | n/a | not_checked |
+| RECALLUSDT | Recall | 100264 | 13.459 | n/a | n/a | not_checked |
+| RAREUSDT | SuperRare | 98331 | 21.2766 | n/a | n/a | not_checked |
+| RSRUSDT | Reserve Rights | 98207 | 19.9203 | n/a | n/a | not_checked |
+| TLMUSDT | Alien Worlds | 98145 | 27.972 | n/a | n/a | not_checked |
+| LAUSDT | Lagrange | 95860 | 12.8866 | n/a | n/a | not_checked |
+| ZKCUSDT | Boundless | 95564 | 17.4064 | n/a | n/a | not_checked |
+| BROCCOLIUSDT | CZ'S DOG | 94046 | 27.7649 | n/a | n/a | not_checked |
+| GRTUSDT | The Graph | 93966 | 21.179 | n/a | n/a | not_checked |
+| KATUSDT | Katana | 93903 | 13.7583 | n/a | n/a | not_checked |
+| IOSTUSDT | IOST | 93373 | 7.5259 | n/a | n/a | not_checked |
+| FCXUSDT | Freeport-McMoRan | 92865 | 11.7855 | n/a | n/a | not_checked |
+| USDBRLUSDT | USD/BRL | 91502 | 2.2919 | n/a | n/a | not_checked |
+| KUAISHOUUSDT | Kuaishou Technology | 91044 | 7.2807 | n/a | n/a | not_checked |
+| DRIFTUSDT | Drift protocol | 91006 | 15.2091 | n/a | n/a | not_checked |
+| 1MCHEEMSUSDT | Cheems (cheems.pet) | 90900 | 8.1004 | n/a | n/a | not_checked |
+| CGPTUSDT | ChainGPT | 90355 | 18.3318 | n/a | n/a | not_checked |
+| CHILLGUYUSDT | Just a chill guy | 89319 | 28.6944 | n/a | n/a | not_checked |
+| SPELLUSDT | Spell Token | 87465 | 43.0276 | n/a | n/a | not_checked |
+| SUSDT | Sonic | 87024 | 15.4083 | n/a | n/a | not_checked |
+| NEIROCTOUSDT | Neiro | 86669 | 12.7178 | n/a | n/a | not_checked |
+| CYBERUSDT | CyberConnect | 86225 | 6.0223 | n/a | n/a | not_checked |
+| ALTUSDT | Altlayer | 85709 | 7.9692 | n/a | n/a | not_checked |
+| HIVEUSDT | Hive | 85352 | 33.2889 | n/a | n/a | not_checked |
+| ACEUSDT | Fusionist | 85039 | 14.6951 | n/a | n/a | not_checked |
+| INUSDT | INFINIT | 82997 | 18.7793 | n/a | n/a | not_checked |
+| BPUSDT | BP PLC | 82039 | 0.2391 | n/a | n/a | not_checked |
+| ATHUSDT | Aethir | 81347 | 18.5151 | n/a | n/a | not_checked |
+| CROSSUSDT | ONEchain | 80628 | 10.6 | n/a | n/a | not_checked |
+| SOPHUSDT | Sophon | 80533 | 32.3102 | n/a | n/a | not_checked |
+| WALUSDT | Walrus | 79869 | 15.2168 | n/a | n/a | not_checked |
+| ACHUSDT | Alchemy Pay | 79130 | 16.3052 | n/a | n/a | not_checked |
+| AVAUSDT | Travala | 77554 | 21.9058 | n/a | n/a | not_checked |
+| ONTUSDT | Ontology | 75825 | 12.4069 | n/a | n/a | not_checked |
+| LQTYUSDT | Liquity | 74656 | 17.2563 | n/a | n/a | not_checked |
+| PBRUSDT | Brazilian Petroleum | 74436 | 5.5885 | n/a | n/a | not_checked |
+| HONUSDT | Honeywell | 71467 | 11.0198 | n/a | n/a | not_checked |
+| TREEUSDT | Treehouse | 71308 | 22.477 | n/a | n/a | not_checked |
+| SLXUSDT | Solstice | 71107 | 13.6519 | n/a | n/a | not_checked |
+| STOUSDT | StakeStone | 69928 | 29.7708 | n/a | n/a | not_checked |
+| HUMAUSDT | Huma Finance | 69838 | 19.5886 | n/a | n/a | not_checked |
+| MASKUSDT | Mask Network | 69742 | 16.9276 | n/a | n/a | not_checked |
+| BANANAS31USDT | Banana For Scale | 68621 | 23.0459 | n/a | n/a | not_checked |
+| CCJUSDT | Cameco | 68112 | 17.66 | n/a | n/a | not_checked |
+| ARCUSDT | AI Rig Complex | 68011 | 15.1458 | n/a | n/a | not_checked |
+| GMXUSDT | GMX | 67991 | 14.5117 | n/a | n/a | not_checked |
+| SSVUSDT | ssv.network | 67484 | 17.5798 | n/a | n/a | not_checked |
+| INFYUSDT | Infosys Limited | 66266 | 55.8031 | n/a | n/a | not_checked |
+| ZKPUSDT | zkPass | 64820 | 22.0507 | n/a | n/a | not_checked |
+| MERLUSDT | Merlin Chain | 64069 | 23.2108 | n/a | n/a | not_checked |
+| AZTECUSDT | Aztec | 63217 | 12.4611 | n/a | n/a | not_checked |
+| DYDXUSDT | dYdX | 63138 | 18.0018 | n/a | n/a | not_checked |
+| USUALUSDT | Usual | 62740 | 18.6047 | n/a | n/a | not_checked |
+| POLYXUSDT | Polymesh | 62704 | 13.3185 | n/a | n/a | not_checked |
+| HOLOUSDT | Holoworld AI | 61581 | 23.8379 | n/a | n/a | not_checked |
+| PHAUSDT | Phala Network | 59370 | 12.693 | n/a | n/a | not_checked |
+| KNCUSDT | Kyber Network Crystal v2 | 59251 | 24.7219 | n/a | n/a | not_checked |
+| CELOUSDT | Celo | 58523 | 18.5433 | n/a | n/a | not_checked |
+| AIOUSDT | OLAXBT | 58518 | 27.4348 | n/a | n/a | not_checked |
+| DASHSTOCKUSDT | Doordash | 58498 | 12.1891 | n/a | n/a | not_checked |
+| KSMUSDT | Kusama | 57509 | 23.7248 | n/a | n/a | not_checked |
+| STABLEUSDT | Stable | 57147 | 16.9924 | n/a | n/a | not_checked |
+| BUSDT | BUILDon | 56875 | 24.2131 | n/a | n/a | not_checked |
+| BHARTIARTLUSDT | Bharti Airtel Limited | 56842 | 1.3737 | n/a | n/a | not_checked |
+| CATIUSDT | Catizen | 56730 | 36.4912 | n/a | n/a | not_checked |
+| ENSOUSDT | Enso | 56669 | 12.6743 | n/a | n/a | not_checked |
+| SUNUSDT | Sun | 56280 | 6.1321 | n/a | n/a | not_checked |
+| 1INCHUSDT | 1inch Network | 55896 | 10.1451 | n/a | n/a | not_checked |
+| ANKRUSDT | Ankr | 53600 | 27.095 | n/a | n/a | not_checked |
+| OPENUSDT | OpenLedger | 53049 | 13.0293 | n/a | n/a | not_checked |
+| FLOCKUSDT | FLOCK | 52891 | 18.1521 | n/a | n/a | not_checked |
+| KMBUSDT | Kimberly-Clark Corp. | 52779 | 5.8123 | n/a | n/a | not_checked |
+| TUTUSDT | Tutorial | 50954 | 19.4932 | n/a | n/a | not_checked |
+| ORDERUSDT | Orderly Network | 50084 | 18.9753 | n/a | n/a | not_checked |
+| CARVUSDT | CARV | 50014 | 18.7266 | n/a | n/a | not_checked |
 
 ## $1m–$10m 24h futures turnover
 
 | Contract | Bitget name | 24h turnover USDT | Spread bps | 0.5% bid depth USDT | 0.5% ask depth USDT | Liquidity flag |
 |---|---|---:|---:|---:|---:|---|
-| FIGHTUSDT | FIGHT | 9763350 | 8.2329 | 27147.7522 | 36468.6436 | INITIAL_SCREEN_ONLY |
-| FARTCOINUSDT | Fartcoin | 9498615 | 10.1134 | 167585.2277 | 42544.8685 | INITIAL_SCREEN_ONLY |
-| BTWUSDT | Bitway | 9445361 | 0.0577 | 5729.9687 | 3662.2737 | SHALLOW_VISIBLE_DEPTH |
-| BASEDUSDT | Based | 9362185 | 12.4146 | 14555.28 | 20213.9714 | INITIAL_SCREEN_ONLY |
-| LINKUSDT | Chainlink | 8553071 | 1.3117 | 1133970.484 | 853378.622 | INITIAL_SCREEN_ONLY |
-| RIVERUSDT | River | 8453475 | 9.9157 | 30000.44 | 28201.664 | INITIAL_SCREEN_ONLY |
-| AAVEUSDT | Aave | 8448226 | 1.0633 | 411241.581 | 269774.357 | INITIAL_SCREEN_ONLY |
-| CAPUSDT | CAP | 7908571 | 9.9813 | 12457.4018 | 14995.8512 | INITIAL_SCREEN_ONLY |
-| LTCUSDT | Litecoin | 7619230 | 2.4047 | 675345.339 | 462063.928 | INITIAL_SCREEN_ONLY |
-| TAOUSDT | Bittensor | 6896020 | 3.0604 | 517153.6213 | 791258.2838 | INITIAL_SCREEN_ONLY |
-| PIEVERSEUSDT | Pieverse | 6850305 | 7.8433 | 36084.3741 | 28673.4823 | INITIAL_SCREEN_ONLY |
-| STRKUSDT | Starknet | 6839629 | 3.9206 | 22303.0993 | 36665.6706 | INITIAL_SCREEN_ONLY |
-| FILUSDT | Filecoin | 5977977 | 2.1247 | 103930.1358 | 106114.4325 | INITIAL_SCREEN_ONLY |
-| TRUMPUSDT | OFFICIAL TRUMP | 5977789 | 3.678 | 178187.174 | 192485.178 | INITIAL_SCREEN_ONLY |
-| GRVTUSDT | Grvt | 5941020 | 21.6953 | 16435.4866 | 5137.2885 | INITIAL_SCREEN_ONLY |
-| BNBUSDT | BNB | 5433365 | 0.2246 | 1312934.2653 | 362368.7462 | INITIAL_SCREEN_ONLY |
-| PUMPUSDT | pump.fun | 5394711 | 3.8812 | 132388.0815 | 134501.0624 | INITIAL_SCREEN_ONLY |
-| AEONUSDT | AEON | 5391301 | 24.4051 | 7522.9543 | 3105.7379 | SHALLOW_VISIBLE_DEPTH |
-| EGLDUSDT | MultiversX | 5319682 | 13.4258 | 32411.8117 | 41521.4081 | INITIAL_SCREEN_ONLY |
-| ARBUSDT | Arbitrum | 5144235 | 2.8083 | 242126.1604 | 197268.9899 | INITIAL_SCREEN_ONLY |
-| ALGOUSDT | Algorand | 4579697 | 6.8867 | 203187.9247 | 217346.0603 | INITIAL_SCREEN_ONLY |
-| APTUSDT | Aptos | 4338909 | 2.8205 | 189425.5495 | 44016.2859 | INITIAL_SCREEN_ONLY |
-| ONDOUSDT | Ondo | 4261768 | 4.6328 | 302743.8748 | 226064.2376 | INITIAL_SCREEN_ONLY |
-| FFUSDT | Falcon Finance | 4008757 | 10.9854 | 25489.4384 | 20667.3417 | INITIAL_SCREEN_ONLY |
-| XLMUSDT | Stellar | 3824813 | 0.8284 | 123715.1388 | 379117.6743 | INITIAL_SCREEN_ONLY |
-| EVAAUSDT | EVAA Protocol | 3814507 | 7.7595 | 15469.7234 | 13463.3628 | INITIAL_SCREEN_ONLY |
-| UNIUSDT | Uniswap | 3650240 | 2.4053 | 554718.149 | 258018.686 | INITIAL_SCREEN_ONLY |
-| AVAXUSDT | Avalanche | 3529532 | 1.653 | 845770.1987 | 369583.9917 | INITIAL_SCREEN_ONLY |
-| SIRENUSDT | SIREN | 3370713 | 36.0036 | 0 | 13179.0181 | WIDE_SPREAD |
-| BCHUSDT | Bitcoin Cash | 3321809 | 1.6172 | 751812.9512 | 199783.6782 | INITIAL_SCREEN_ONLY |
-| BANKUSDT | Lorenzo Protocol | 3019140 | 17.316 | 18830.235 | 18060.9853 | INITIAL_SCREEN_ONLY |
-| BRUSDT | Bedrock Token | 2877488 | 4.965 | 7340.524 | 13527.9207 | INITIAL_SCREEN_ONLY |
-| GRAMUSDT | Gram (prev. Toncoin) | 2734180 | 6.51 | 229022.0945 | 227736.3413 | INITIAL_SCREEN_ONLY |
-| WIFUSDT | Dogwifhat | 2686822 | 8.5143 | 129188.496 | 90174.2791 | INITIAL_SCREEN_ONLY |
-| VVVUSDT | Venice Token | 2666980 | 6.1517 | 111090.837 | 90319.9011 | INITIAL_SCREEN_ONLY |
-| ICNTUSDT | Impossible Cloud Network Token | 2644465 | 2.252 | 10871.6579 | 10369.4247 | INITIAL_SCREEN_ONLY |
-| B2USDT | BSquared Network | 2264354 | 15.2788 | 15846.1533 | 12295.3932 | INITIAL_SCREEN_ONLY |
-| DOTUSDT | Polkadot | 2226505 | 17.0213 | 163140.417 | 109583.02 | INITIAL_SCREEN_ONLY |
-| PONSUSDT | PONS | 2220665 | 6.9099 | 49139.8619 | 44587.1282 | INITIAL_SCREEN_ONLY |
-| ICPUSDT | Internet Computer | 2189373 | 13.3779 | 134143.9576 | 99736.552 | INITIAL_SCREEN_ONLY |
-| FETUSDT | Artificial Superintelligence Alliance | 2177622 | 10.8992 | 49152.1657 | 64885.6783 | INITIAL_SCREEN_ONLY |
-| SAPIENUSDT | Sapien | 2125822 | 14.2113 | 17834.8075 | 25664.1804 | INITIAL_SCREEN_ONLY |
-| BLESSUSDT | Bless | 2080271 | 9.3277 | 16713.2663 | 16714.1832 | INITIAL_SCREEN_ONLY |
-| INJUSDT | Injective | 2049329 | 1.9773 | 156906.3617 | 114914.3606 | INITIAL_SCREEN_ONLY |
-| CFXUSDT | Conflux | 1963090 | 12.1065 | 35947.8563 | 30596.2988 | INITIAL_SCREEN_ONLY |
-| MMTUSDT | Momentum | 1863878 | 7.9968 | 39629.8632 | 10139.3147 | INITIAL_SCREEN_ONLY |
-| HBARUSDT | Hedera | 1817726 | 2.0949 | 335607.8061 | 303021.8618 | INITIAL_SCREEN_ONLY |
-| BARDUSDT | Lombard | 1755604 | 13.1492 | 14858.5771 | 24476.0926 | INITIAL_SCREEN_ONLY |
-| SENTUSDT | Sentient | 1733537 | 10.644 | 18593.1878 | 20204.6563 | INITIAL_SCREEN_ONLY |
-| ARXUSDT | Arcium | 1718921 | 12.9488 | 2547.0117 | 7580.2025 | SHALLOW_VISIBLE_DEPTH |
-| XPLUSDT | XPL | 1697063 | 7.7519 | n/a | n/a | not_checked |
-| CHIPUSDT | USD.AI | 1622842 | 11.2931 | n/a | n/a | not_checked |
-| USELESSUSDT | Useless Coin | 1585940 | 3.29 | n/a | n/a | not_checked |
-| JUPUSDT | Jupiter | 1538980 | 9.901 | n/a | n/a | not_checked |
-| SEIUSDT | SEI | 1531140 | 3.2326 | n/a | n/a | not_checked |
-| FLOKIUSDT | FLOKI | 1521198 | 6.5985 | n/a | n/a | not_checked |
-| TRXUSDT | TRON | 1515384 | 2.4876 | n/a | n/a | not_checked |
-| LUMIAUSDT | Lumia | 1481655 | 14.3988 | n/a | n/a | not_checked |
-| TRUSTUSDT | Intuition | 1480654 | 16.88 | n/a | n/a | not_checked |
-| ATOMUSDT | Cosmos | 1474633 | 7.3711 | n/a | n/a | not_checked |
-| XMRUSDT | XMR | 1465043 | 5.9316 | n/a | n/a | not_checked |
-| WLFIUSDT | WLFI | 1434690 | 15.0716 | n/a | n/a | not_checked |
-| TIAUSDT | Celestia | 1431523 | 3.927 | n/a | n/a | not_checked |
-| ZROUSDT | Layerzero | 1408006 | 7.1649 | n/a | n/a | not_checked |
-| LITUSDT | Lighter | 1379021 | 3.9628 | n/a | n/a | not_checked |
-| CRVUSDT | Curve DAO Token | 1272269 | 14.7601 | n/a | n/a | not_checked |
-| LDOUSDT | Lido DAO | 1257740 | 9.4742 | n/a | n/a | not_checked |
-| ETCUSDT | Ethereum Classic | 1209948 | 2.0827 | n/a | n/a | not_checked |
-| LABUSDT | LAB | 1198787 | 14.5033 | n/a | n/a | not_checked |
-| AKEUSDT | AKEDO | 1167532 | 8.507 | n/a | n/a | not_checked |
-| LSKUSDT | Lisk | 1136108 | 7.6658 | n/a | n/a | not_checked |
-| RENDERUSDT | Render Network | 1128101 | 6.5811 | n/a | n/a | not_checked |
-| NMRUSDT | Numeraire | 1123724 | 12.4259 | n/a | n/a | not_checked |
-| ATUSDT | APRO | 1102137 | 19.4742 | n/a | n/a | not_checked |
-| PENDLEUSDT | Pendle | 1079293 | 6.5175 | n/a | n/a | not_checked |
-| OGUSDT | OG Fan Token | 1068903 | 21.4565 | n/a | n/a | not_checked |
-| QNTUSDT | Quant | 1059003 | 3.3858 | n/a | n/a | not_checked |
-| KAITOUSDT | Kaito | 1046523 | 26.584 | n/a | n/a | not_checked |
-| KITEUSDT | Kite AI | 1044081 | 11.4165 | n/a | n/a | not_checked |
-| SYNUSDT | Synapse | 1034437 | 11.5481 | n/a | n/a | not_checked |
-| KAIAUSDT | Kaia | 1004039 | 10.6477 | n/a | n/a | not_checked |
+| SUIUSDT | Sui | 8744365 | 1.7125 | 937045.6986 | 1174426.5837 | INITIAL_SCREEN_ONLY |
+| ADAUSDT | Cardano | 7658699 | 7.725 | 349106.6132 | 646744.6375 | INITIAL_SCREEN_ONLY |
+| POWERUSDT | Power Protocol | 7591608 | 6.5514 | 0 | 45776.5097 | SHALLOW_VISIBLE_DEPTH |
+| MMTUSDT | Momentum | 7178248 | 6.1444 | 28001.6681 | 38499.4753 | INITIAL_SCREEN_ONLY |
+| FLOKIUSDT | FLOKI | 7048403 | 12.945 | 48460.7492 | 73690.7508 | INITIAL_SCREEN_ONLY |
+| ICNTUSDT | Impossible Cloud Network Token | 6970284 | 3.8752 | 48198.8354 | 9150.8007 | INITIAL_SCREEN_ONLY |
+| LINKUSDT | Chainlink | 6544207 | 1.2929 | 818978.643 | 1330267.203 | INITIAL_SCREEN_ONLY |
+| TAOUSDT | Bittensor | 6464459 | 1.8301 | 461678.5359 | 943857.7066 | INITIAL_SCREEN_ONLY |
+| FIGHTUSDT | FIGHT | 6409574 | 6.2784 | 26115.9543 | 25318.4648 | INITIAL_SCREEN_ONLY |
+| BTWUSDT | Bitway | 5886551 | 1.9687 | 6186.1266 | 7873.4243 | INITIAL_SCREEN_ONLY |
+| BNBUSDT | BNB | 5635097 | 0.2256 | 1119529.1818 | 2634819.7677 | INITIAL_SCREEN_ONLY |
+| ONDOUSDT | Ondo | 5342289 | 4.6544 | 238919.121 | 236933.8876 | INITIAL_SCREEN_ONLY |
+| AKEUSDT | AKEDO | 4887106 | 5.1586 | 3146.7639 | 4999.4513 | SHALLOW_VISIBLE_DEPTH |
+| SIRENUSDT | SIREN | 4795435 | 17.331 | 10365.6862 | 8182.329 | INITIAL_SCREEN_ONLY |
+| ALGOUSDT | Algorand | 4588543 | 1.8909 | 208136.2058 | 294531.8993 | INITIAL_SCREEN_ONLY |
+| ARXUSDT | Arcium | 4395244 | 17.6987 | 8792.2138 | 8722.6805 | INITIAL_SCREEN_ONLY |
+| PUMPUSDT | pump.fun | 4265005 | 3.6853 | 236111.6189 | 143005.2499 | INITIAL_SCREEN_ONLY |
+| UNIUSDT | Uniswap | 4251450 | 2.4175 | 287860.804 | 354411.847 | INITIAL_SCREEN_ONLY |
+| STRKUSDT | Starknet | 4119536 | 2.3217 | 29882.3229 | 25456.5475 | INITIAL_SCREEN_ONLY |
+| LTCUSDT | Litecoin | 4096866 | 2.4328 | 620703.153 | 711286.013 | INITIAL_SCREEN_ONLY |
+| PIEVERSEUSDT | Pieverse | 4094822 | 3.8397 | 55121.8475 | 31375.2976 | INITIAL_SCREEN_ONLY |
+| FILUSDT | Filecoin | 3657384 | 2.2782 | 393180.6849 | 265713.5234 | INITIAL_SCREEN_ONLY |
+| VVVUSDT | Venice Token | 3614465 | 7.1999 | 171050.7359 | 79143.7755 | INITIAL_SCREEN_ONLY |
+| AVAXUSDT | Avalanche | 3405512 | 1.6632 | 372849.8574 | 759971.5402 | INITIAL_SCREEN_ONLY |
+| APTUSDT | Aptos | 3365506 | 2.7913 | 122704.6932 | 171138.7363 | INITIAL_SCREEN_ONLY |
+| EVAAUSDT | EVAA Protocol | 3353448 | 7.0621 | 13470.4601 | 18977.3917 | INITIAL_SCREEN_ONLY |
+| TRUMPUSDT | OFFICIAL TRUMP | 3305801 | 2.6323 | 242918.1899 | 223222.4531 | INITIAL_SCREEN_ONLY |
+| AAVEUSDT | Aave | 3279811 | 1.0465 | 387903.971 | 303985.397 | INITIAL_SCREEN_ONLY |
+| ARBUSDT | Arbitrum | 3250265 | 3.713 | 400655.6725 | 266010.2106 | INITIAL_SCREEN_ONLY |
+| ZILUSDT | Zilliqa | 2958587 | 22.1976 | 7712.4726 | 11885.3756 | INITIAL_SCREEN_ONLY |
+| XLMUSDT | Stellar | 2859993 | 0.8537 | 292285.9637 | 345268.6421 | INITIAL_SCREEN_ONLY |
+| PROMUSDT | Prom | 2791583 | 8.2949 | 11741.0029 | 15462.9382 | INITIAL_SCREEN_ONLY |
+| HBARUSDT | Hedera | 2728192 | 2.1189 | 341299.645 | 290152.4159 | INITIAL_SCREEN_ONLY |
+| FARTCOINUSDT | Fartcoin | 2641016 | 8.5592 | 244579.1176 | 185382.3277 | INITIAL_SCREEN_ONLY |
+| FETUSDT | Artificial Superintelligence Alliance | 2614029 | 11.1545 | 45715.7547 | 55049.3444 | INITIAL_SCREEN_ONLY |
+| BANUSDT | Comedian | 2267823 | 19.5465 | 9805.3999 | 9082.3034 | INITIAL_SCREEN_ONLY |
+| BCHUSDT | Bitcoin Cash | 2176759 | 2.2389 | 852643.1582 | 487617.0722 | INITIAL_SCREEN_ONLY |
+| PIUSDT | Pi Network | 2119767 | 11.4635 | 21635.3925 | 12823.3986 | INITIAL_SCREEN_ONLY |
+| INJUSDT | Injective | 2109225 | 4.0733 | 112027.8236 | 219514.9977 | INITIAL_SCREEN_ONLY |
+| BANKUSDT | Lorenzo Protocol | 2068232 | 16.9205 | 26240.241 | 24687.3395 | INITIAL_SCREEN_ONLY |
+| PONSUSDT | PONS | 1933080 | 4.8559 | 37778.3201 | 38971.6529 | INITIAL_SCREEN_ONLY |
+| NMRUSDT | Numeraire | 1903205 | 5.3686 | 29144.2306 | 30663.5533 | INITIAL_SCREEN_ONLY |
+| ICPUSDT | Internet Computer | 1880227 | 6.7774 | 108677.805 | 116927.9917 | INITIAL_SCREEN_ONLY |
+| LABUSDT | LAB | 1844595 | 14.5808 | 10524.0752 | 9026.8172 | INITIAL_SCREEN_ONLY |
+| CPUSDT | Cluster Protocol | 1669769 | 19.7001 | 7322.1474 | 6526.1149 | INITIAL_SCREEN_ONLY |
+| CFXUSDT | Conflux | 1656581 | 6.4309 | 26878.4509 | 31812.9871 | INITIAL_SCREEN_ONLY |
+| TRXUSDT | TRON | 1597716 | 2.8485 | 1181948.2521 | 978561.4634 | INITIAL_SCREEN_ONLY |
+| BASEDUSDT | Based | 1586821 | 8.7359 | 21377.185 | 19951.7798 | INITIAL_SCREEN_ONLY |
+| FFUSDT | Falcon Finance | 1582599 | 13.7134 | 13175.1135 | 16084.496 | INITIAL_SCREEN_ONLY |
+| USELESSUSDT | Useless Coin | 1566368 | 1.1136 | 33572.4766 | 17914.504 | INITIAL_SCREEN_ONLY |
+| MONUSDT | Monad | 1557714 | 11.4351 | n/a | n/a | not_checked |
+| PROSUSDT | Pharos | 1539364 | 20.0456 | n/a | n/a | not_checked |
+| QNTUSDT | Quant | 1482224 | 2.4943 | n/a | n/a | not_checked |
+| AEROUSDT | Aerodrome Finance | 1408332 | 8.2497 | n/a | n/a | not_checked |
+| DOTUSDT | Polkadot | 1361986 | 17.138 | n/a | n/a | not_checked |
+| AEONUSDT | AEON | 1340250 | 30.6843 | n/a | n/a | not_checked |
+| EIGENUSDT | Eigen | 1308409 | 13.0124 | n/a | n/a | not_checked |
+| WLFIUSDT | WLFI | 1258992 | 14.9365 | n/a | n/a | not_checked |
+| SKYUSDT | Sky | 1154361 | 8.6468 | n/a | n/a | not_checked |
+| XMRUSDT | XMR | 1128887 | 0.2743 | n/a | n/a | not_checked |
+| GRAMUSDT | Gram (prev. Toncoin) | 1084461 | 5.3015 | n/a | n/a | not_checked |
+| STXUSDT | Stacks | 1078438 | 5.1854 | n/a | n/a | not_checked |
+| SHIBUSDT | Shiba Inu | 1077722 | 6.2228 | n/a | n/a | not_checked |
+| ZROUSDT | Layerzero | 1075910 | 7.4644 | n/a | n/a | not_checked |
+| REUSDT | Re Protocol | 1030961 | 19.7471 | n/a | n/a | not_checked |
+| WIFUSDT | Dogwifhat | 1016511 | 8.7604 | n/a | n/a | not_checked |
 
 ## $10m–$100m 24h futures turnover
 
 | Contract | Bitget name | 24h turnover USDT | Spread bps | 0.5% bid depth USDT | 0.5% ask depth USDT | Liquidity flag |
 |---|---|---:|---:|---:|---:|---|
-| XRPUSDT | XRP | 86035569 | 1.2874 | 4865773.0155 | 4866509.4996 | INITIAL_SCREEN_ONLY |
-| ZECUSDT | Zcash | 74280790 | 0.5992 | 676295.1066 | 1367007.6423 | INITIAL_SCREEN_ONLY |
-| HYPEUSDT | Hyperliquid | 47790911 | 0.15 | 168299.5355 | 494493.4959 | INITIAL_SCREEN_ONLY |
-| NOTUSDT | Notcoin | 45376595 | 6.2054 | 32249.8901 | 59328.0737 | INITIAL_SCREEN_ONLY |
-| FRAXUSDT | Frax | 32969724 | 3.6368 | 26928.5391 | 16783.6813 | INITIAL_SCREEN_ONLY |
-| POWERUSDT | Power Protocol | 32832806 | 5.3724 | 9445.3651 | 17133.0128 | INITIAL_SCREEN_ONLY |
-| OUSDT | o1.exchange | 32781297 | 16.1762 | 13151.3906 | 17988.5668 | INITIAL_SCREEN_ONLY |
-| INITUSDT | Initia | 24494186 | 3.03 | 6510.2166 | 7294.3637 | INITIAL_SCREEN_ONLY |
-| ENAUSDT | Ethena | 22457941 | 0.8446 | 133114.8374 | 269476.3424 | INITIAL_SCREEN_ONLY |
-| PEPEUSDT | Pepe | 21491751 | 2.0763 | 767284.9732 | 565877.1265 | INITIAL_SCREEN_ONLY |
-| WLDUSDT | Worldcoin | 20381321 | 4.3659 | 158341.2983 | 281922.1747 | INITIAL_SCREEN_ONLY |
-| DOGEUSDT | Dogecoin | 15811531 | 2.0962 | 2696841.8778 | 2594358.4789 | INITIAL_SCREEN_ONLY |
-| NEARUSDT | NEAR Protocol | 15445874 | 0.4242 | 297754.3443 | 677305.4495 | INITIAL_SCREEN_ONLY |
-| ADAUSDT | Cardano | 12500638 | 7.6599 | 757906.101 | 576877.2556 | INITIAL_SCREEN_ONLY |
-| SUIUSDT | Sui | 11123740 | 1.7327 | 1182704.3167 | 936343.8551 | INITIAL_SCREEN_ONLY |
+| XRPUSDT | XRP | 91275156 | 1.3057 | 4712166.3287 | 4971462.1851 | INITIAL_SCREEN_ONLY |
+| ZECUSDT | Zcash | 65341581 | 0.8993 | 267378.3841 | 1012462.0523 | INITIAL_SCREEN_ONLY |
+| HYPEUSDT | Hyperliquid | 55658169 | 0.1531 | 297779.374 | 2033093.0708 | INITIAL_SCREEN_ONLY |
+| OUSDT | o1.exchange | 38983132 | 6.3617 | 16276.6392 | 15734.9435 | INITIAL_SCREEN_ONLY |
+| INITUSDT | Initia | 29288415 | 6.1354 | 12091.5877 | 9296.2469 | INITIAL_SCREEN_ONLY |
+| LISTAUSDT | Lista | 24704115 | 9.8409 | 17389.2454 | 14683.5683 | INITIAL_SCREEN_ONLY |
+| ENAUSDT | Ethena | 23895363 | 0.8678 | 448878.0301 | 850768.7621 | INITIAL_SCREEN_ONLY |
+| PEPEUSDT | Pepe | 19227954 | 1.3081 | 753163.0264 | 534139.7477 | INITIAL_SCREEN_ONLY |
+| BLESSUSDT | Bless | 18989535 | 7.4109 | 23270.7909 | 29537.2388 | INITIAL_SCREEN_ONLY |
+| FRAXUSDT | Frax | 18327507 | 7.056 | 19429.5485 | 19651.4197 | INITIAL_SCREEN_ONLY |
+| NEARUSDT | NEAR Protocol | 16518077 | 0.4271 | 566272.405 | 907378.0058 | INITIAL_SCREEN_ONLY |
+| RIVERUSDT | River | 15385620 | 8.617 | 31587.821 | 32254.262 | INITIAL_SCREEN_ONLY |
+| DOGEUSDT | Dogecoin | 13856416 | 2.1189 | 1986508.175 | 2626454.0446 | INITIAL_SCREEN_ONLY |
+| EGLDUSDT | MultiversX | 12514391 | 8.0873 | 32660.9037 | 26667.7864 | INITIAL_SCREEN_ONLY |
+| WLDUSDT | Worldcoin | 11528743 | 4.4101 | 413042.3174 | 324707.1508 | INITIAL_SCREEN_ONLY |
+| NOTUSDT | Notcoin | 10934286 | 3.4194 | 34136.5809 | 31994.7302 | INITIAL_SCREEN_ONLY |
+| CAPUSDT | CAP | 10018607 | 6.5717 | 27945.1901 | 22773.4109 | INITIAL_SCREEN_ONLY |
 
 ## $100m+ 24h futures turnover
 
 | Contract | Bitget name | 24h turnover USDT | Spread bps | 0.5% bid depth USDT | 0.5% ask depth USDT | Liquidity flag |
 |---|---|---:|---:|---:|---:|---|
-| BTCUSDT | Bitcoin | 3127888120 | 0.0216 | 2996363.3256 | 3149713.4965 | INITIAL_SCREEN_ONLY |
-| ETHUSDT | Ethereum | 1429139299 | 0.0667 | 3616358.6163 | 3000580.1027 | INITIAL_SCREEN_ONLY |
-| SOLUSDT | Solana | 133987965 | 0.1718 | 1144025.902 | 1284818.9958 | INITIAL_SCREEN_ONLY |
+| BTCUSDT | Bitcoin | 3219028756 | 0.0218 | 3521287.4623 | 4142342.7206 | INITIAL_SCREEN_ONLY |
+| ETHUSDT | Ethereum | 1222253882 | 0.0666 | 3335868.6361 | 8104770.5211 | INITIAL_SCREEN_ONLY |
+| SOLUSDT | Solana | 127718678 | 0.174 | 1013963.1063 | 840201.9186 | INITIAL_SCREEN_ONLY |
 
 ## Interpretation
 
