@@ -4752,24 +4752,6 @@
     "horizon_min": 30
   },
   {
-    "id": "DIAUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "DIAUSDT:ema_volume:1798058100000",
-    "symbol": "DIAUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 531.0674455655868,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.1883,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.18825,
-    "entry_spread_bps": 5.312084993359309,
-    "funding_rate_at_entry": -0.009882,
-    "due": 1798059046.053564,
-    "horizon_min": 15
-  },
-  {
     "id": "DIAUSDT:ema_volume:1798058100000:100:30",
     "signal_id": "DIAUSDT:ema_volume:1798058100000",
     "symbol": "DIAUSDT",
@@ -4786,24 +4768,6 @@
     "funding_rate_at_entry": -0.009882,
     "due": 1798059946.053567,
     "horizon_min": 30
-  },
-  {
-    "id": "DIAUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "DIAUSDT:ema_volume:1798058100000",
-    "symbol": "DIAUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 2655.3372278279344,
-    "entry_quote": 500.00000000000006,
-    "entry_vwap": 0.1883,
-    "entry_fee_usdt": 0.3,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.18825,
-    "entry_spread_bps": 5.312084993359309,
-    "funding_rate_at_entry": -0.009882,
-    "due": 1798059046.053578,
-    "horizon_min": 15
   },
   {
     "id": "DIAUSDT:ema_volume:1798058100000:500:30",
@@ -4824,24 +4788,6 @@
     "horizon_min": 30
   },
   {
-    "id": "DIAUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "DIAUSDT:ema_volume:1798058100000",
-    "symbol": "DIAUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 5309.349787685775,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.18834698032503852,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.18825,
-    "entry_spread_bps": 5.312084993359309,
-    "funding_rate_at_entry": -0.009882,
-    "due": 1798059046.053592,
-    "horizon_min": 15
-  },
-  {
     "id": "DIAUSDT:ema_volume:1798058100000:1000:30",
     "signal_id": "DIAUSDT:ema_volume:1798058100000",
     "symbol": "DIAUSDT",
@@ -4858,24 +4804,6 @@
     "funding_rate_at_entry": -0.009882,
     "due": 1798059946.053597,
     "horizon_min": 30
-  },
-  {
-    "id": "OUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "OUSDT:ema_volume:1798058100000",
-    "symbol": "OUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 100,
-    "entry_base": 574.052812858783,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.1742,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.17425000000000002,
-    "entry_spread_bps": 5.738880918221907,
-    "funding_rate_at_entry": -0.000305,
-    "due": 1798059046.071512,
-    "horizon_min": 15
   },
   {
     "id": "OUSDT:ema_volume:1798058100000:100:30",
@@ -4896,24 +4824,6 @@
     "horizon_min": 30
   },
   {
-    "id": "OUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "OUSDT:ema_volume:1798058100000",
-    "symbol": "OUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 500,
-    "entry_base": 2871.338311315336,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.1741348269653931,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.17425000000000002,
-    "entry_spread_bps": 5.738880918221907,
-    "funding_rate_at_entry": -0.000305,
-    "due": 1798059046.071526,
-    "horizon_min": 15
-  },
-  {
     "id": "OUSDT:ema_volume:1798058100000:500:30",
     "signal_id": "OUSDT:ema_volume:1798058100000",
     "symbol": "OUSDT",
@@ -4930,24 +4840,6 @@
     "funding_rate_at_entry": -0.000305,
     "due": 1798059946.071528,
     "horizon_min": 30
-  },
-  {
-    "id": "OUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "OUSDT:ema_volume:1798058100000",
-    "symbol": "OUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 1000,
-    "entry_base": 5744.668390804598,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.1740744516429677,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.17425000000000002,
-    "entry_spread_bps": 5.738880918221907,
-    "funding_rate_at_entry": -0.000305,
-    "due": 1798059046.071542,
-    "horizon_min": 15
   },
   {
     "id": "OUSDT:ema_volume:1798058100000:1000:30",
@@ -4968,24 +4860,6 @@
     "horizon_min": 30
   },
   {
-    "id": "TAOUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "TAOUSDT:ema_volume:1798058100000",
-    "symbol": "TAOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 0.5966943135031924,
-    "entry_quote": 100.00000000000001,
-    "entry_vwap": 167.59,
-    "entry_fee_usdt": 0.06,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 167.565,
-    "entry_spread_bps": 4.1774833646640515,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.089049,
-    "horizon_min": 15
-  },
-  {
     "id": "TAOUSDT:ema_volume:1798058100000:100:30",
     "signal_id": "TAOUSDT:ema_volume:1798058100000",
     "symbol": "TAOUSDT",
@@ -5002,24 +4876,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.089051,
     "horizon_min": 30
-  },
-  {
-    "id": "TAOUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "TAOUSDT:ema_volume:1798058100000",
-    "symbol": "TAOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 2.983306067657061,
-    "entry_quote": 500.0,
-    "entry_vwap": 167.59929710888662,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 167.565,
-    "entry_spread_bps": 4.1774833646640515,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.089062,
-    "horizon_min": 15
   },
   {
     "id": "TAOUSDT:ema_volume:1798058100000:500:30",
@@ -5040,24 +4896,6 @@
     "horizon_min": 30
   },
   {
-    "id": "TAOUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "TAOUSDT:ema_volume:1798058100000",
-    "symbol": "TAOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 5.966359124261767,
-    "entry_quote": 1000.0,
-    "entry_vwap": 167.60640437039274,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 167.565,
-    "entry_spread_bps": 4.1774833646640515,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.089075,
-    "horizon_min": 15
-  },
-  {
     "id": "TAOUSDT:ema_volume:1798058100000:1000:30",
     "signal_id": "TAOUSDT:ema_volume:1798058100000",
     "symbol": "TAOUSDT",
@@ -5074,24 +4912,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.089077,
     "horizon_min": 30
-  },
-  {
-    "id": "TAOUSDT:breakout:1798058100000:100:15",
-    "signal_id": "TAOUSDT:breakout:1798058100000",
-    "symbol": "TAOUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 0.5966943135031924,
-    "entry_quote": 100.00000000000001,
-    "entry_vwap": 167.59,
-    "entry_fee_usdt": 0.06,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 167.565,
-    "entry_spread_bps": 4.1774833646640515,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.10599,
-    "horizon_min": 15
   },
   {
     "id": "TAOUSDT:breakout:1798058100000:100:30",
@@ -5112,24 +4932,6 @@
     "horizon_min": 30
   },
   {
-    "id": "TAOUSDT:breakout:1798058100000:500:15",
-    "signal_id": "TAOUSDT:breakout:1798058100000",
-    "symbol": "TAOUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 2.983306067657061,
-    "entry_quote": 500.0,
-    "entry_vwap": 167.59929710888662,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 167.565,
-    "entry_spread_bps": 4.1774833646640515,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.106003,
-    "horizon_min": 15
-  },
-  {
     "id": "TAOUSDT:breakout:1798058100000:500:30",
     "signal_id": "TAOUSDT:breakout:1798058100000",
     "symbol": "TAOUSDT",
@@ -5146,24 +4948,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.106005,
     "horizon_min": 30
-  },
-  {
-    "id": "TAOUSDT:breakout:1798058100000:1000:15",
-    "signal_id": "TAOUSDT:breakout:1798058100000",
-    "symbol": "TAOUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 5.966359124261767,
-    "entry_quote": 1000.0,
-    "entry_vwap": 167.60640437039274,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 167.565,
-    "entry_spread_bps": 4.1774833646640515,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.106015,
-    "horizon_min": 15
   },
   {
     "id": "TAOUSDT:breakout:1798058100000:1000:30",
@@ -5184,24 +4968,6 @@
     "horizon_min": 30
   },
   {
-    "id": "ADAUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "ADAUSDT:ema_volume:1798058100000",
-    "symbol": "ADAUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 786.8575924468922,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.12708779957124117,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.12695,
-    "entry_spread_bps": 7.877116975186214,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.122931,
-    "horizon_min": 15
-  },
-  {
     "id": "ADAUSDT:ema_volume:1798058100000:100:30",
     "signal_id": "ADAUSDT:ema_volume:1798058100000",
     "symbol": "ADAUSDT",
@@ -5218,24 +4984,6 @@
     "funding_rate_at_entry": 0.0001,
     "due": 1798059946.122934,
     "horizon_min": 30
-  },
-  {
-    "id": "ADAUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "ADAUSDT:ema_volume:1798058100000",
-    "symbol": "ADAUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 3933.9858379228954,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.12709755972685324,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.12695,
-    "entry_spread_bps": 7.877116975186214,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.122944,
-    "horizon_min": 15
   },
   {
     "id": "ADAUSDT:ema_volume:1798058100000:500:30",
@@ -5256,24 +5004,6 @@
     "horizon_min": 30
   },
   {
-    "id": "ADAUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "ADAUSDT:ema_volume:1798058100000",
-    "symbol": "ADAUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 7867.896144767899,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.12709877985171342,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.12695,
-    "entry_spread_bps": 7.877116975186214,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.122954,
-    "horizon_min": 15
-  },
-  {
     "id": "ADAUSDT:ema_volume:1798058100000:1000:30",
     "signal_id": "ADAUSDT:ema_volume:1798058100000",
     "symbol": "ADAUSDT",
@@ -5290,24 +5020,6 @@
     "funding_rate_at_entry": 0.0001,
     "due": 1798059946.122956,
     "horizon_min": 30
-  },
-  {
-    "id": "ADAUSDT:breakout:1798058100000:100:15",
-    "signal_id": "ADAUSDT:breakout:1798058100000",
-    "symbol": "ADAUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 786.8575924468922,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.12708779957124117,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.12695,
-    "entry_spread_bps": 7.877116975186214,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.139426,
-    "horizon_min": 15
   },
   {
     "id": "ADAUSDT:breakout:1798058100000:100:30",
@@ -5328,24 +5040,6 @@
     "horizon_min": 30
   },
   {
-    "id": "ADAUSDT:breakout:1798058100000:500:15",
-    "signal_id": "ADAUSDT:breakout:1798058100000",
-    "symbol": "ADAUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 3933.9858379228954,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.12709755972685324,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.12695,
-    "entry_spread_bps": 7.877116975186214,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.139438,
-    "horizon_min": 15
-  },
-  {
     "id": "ADAUSDT:breakout:1798058100000:500:30",
     "signal_id": "ADAUSDT:breakout:1798058100000",
     "symbol": "ADAUSDT",
@@ -5362,24 +5056,6 @@
     "funding_rate_at_entry": 0.0001,
     "due": 1798059946.13944,
     "horizon_min": 30
-  },
-  {
-    "id": "ADAUSDT:breakout:1798058100000:1000:15",
-    "signal_id": "ADAUSDT:breakout:1798058100000",
-    "symbol": "ADAUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 7867.896144767899,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.12709877985171342,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.12695,
-    "entry_spread_bps": 7.877116975186214,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.139447,
-    "horizon_min": 15
   },
   {
     "id": "ADAUSDT:breakout:1798058100000:1000:30",
@@ -5400,24 +5076,6 @@
     "horizon_min": 30
   },
   {
-    "id": "VVVUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "VVVUSDT:ema_volume:1798058100000",
-    "symbol": "VVVUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 3.17047652262135,
-    "entry_quote": 100.0,
-    "entry_vwap": 31.541,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 31.5235,
-    "entry_spread_bps": 7.930591463512026,
-    "funding_rate_at_entry": 0.000116,
-    "due": 1798059046.15825,
-    "horizon_min": 15
-  },
-  {
     "id": "VVVUSDT:ema_volume:1798058100000:100:30",
     "signal_id": "VVVUSDT:ema_volume:1798058100000",
     "symbol": "VVVUSDT",
@@ -5434,24 +5092,6 @@
     "funding_rate_at_entry": 0.000116,
     "due": 1798059946.158252,
     "horizon_min": 30
-  },
-  {
-    "id": "VVVUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "VVVUSDT:ema_volume:1798058100000",
-    "symbol": "VVVUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 15.850517908082407,
-    "entry_quote": 499.99999999999994,
-    "entry_vwap": 31.544710582929454,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 31.5235,
-    "entry_spread_bps": 7.930591463512026,
-    "funding_rate_at_entry": 0.000116,
-    "due": 1798059046.158264,
-    "horizon_min": 15
   },
   {
     "id": "VVVUSDT:ema_volume:1798058100000:500:30",
@@ -5472,24 +5112,6 @@
     "horizon_min": 30
   },
   {
-    "id": "VVVUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "VVVUSDT:ema_volume:1798058100000",
-    "symbol": "VVVUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 31.697376394523328,
-    "entry_quote": 1000.0,
-    "entry_vwap": 31.54835237949788,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 31.5235,
-    "entry_spread_bps": 7.930591463512026,
-    "funding_rate_at_entry": 0.000116,
-    "due": 1798059046.158276,
-    "horizon_min": 15
-  },
-  {
     "id": "VVVUSDT:ema_volume:1798058100000:1000:30",
     "signal_id": "VVVUSDT:ema_volume:1798058100000",
     "symbol": "VVVUSDT",
@@ -5506,24 +5128,6 @@
     "funding_rate_at_entry": 0.000116,
     "due": 1798059946.158278,
     "horizon_min": 30
-  },
-  {
-    "id": "QUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "QUSDT:ema_volume:1798058100000",
-    "symbol": "QUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 2932.5181079733734,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.034100386193048525,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.0340275,
-    "entry_spread_bps": 16.163397252222317,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.177263,
-    "horizon_min": 15
   },
   {
     "id": "QUSDT:ema_volume:1798058100000:100:30",
@@ -5544,24 +5148,6 @@
     "horizon_min": 30
   },
   {
-    "id": "QUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "QUSDT:ema_volume:1798058100000",
-    "symbol": "QUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 14659.36855065666,
-    "entry_quote": 500.00000000000006,
-    "entry_vwap": 0.03410788113227447,
-    "entry_fee_usdt": 0.3,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.0340275,
-    "entry_spread_bps": 16.163397252222317,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.177279,
-    "horizon_min": 15
-  },
-  {
     "id": "QUSDT:ema_volume:1798058100000:500:30",
     "signal_id": "QUSDT:ema_volume:1798058100000",
     "symbol": "QUSDT",
@@ -5578,24 +5164,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.177281,
     "horizon_min": 30
-  },
-  {
-    "id": "QUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "QUSDT:ema_volume:1798058100000",
-    "symbol": "QUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 29316.78911883684,
-    "entry_quote": 1000.0000000000001,
-    "entry_vwap": 0.03411014746350489,
-    "entry_fee_usdt": 0.6,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.0340275,
-    "entry_spread_bps": 16.163397252222317,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.177292,
-    "horizon_min": 15
   },
   {
     "id": "QUSDT:ema_volume:1798058100000:1000:30",
@@ -5616,24 +5184,6 @@
     "horizon_min": 30
   },
   {
-    "id": "JTOUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "JTOUSDT:ema_volume:1798058100000",
-    "symbol": "JTOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 631.0776025236593,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.15845911754767272,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.15815,
-    "entry_spread_bps": 6.3231109705985915,
-    "funding_rate_at_entry": -0.000193,
-    "due": 1798059046.19477,
-    "horizon_min": 15
-  },
-  {
     "id": "JTOUSDT:ema_volume:1798058100000:100:30",
     "signal_id": "JTOUSDT:ema_volume:1798058100000",
     "symbol": "JTOUSDT",
@@ -5650,24 +5200,6 @@
     "funding_rate_at_entry": -0.000193,
     "due": 1798059946.194773,
     "horizon_min": 30
-  },
-  {
-    "id": "JTOUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "JTOUSDT:ema_volume:1798058100000",
-    "symbol": "JTOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 3154.73690851735,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.158491821821994,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.15815,
-    "entry_spread_bps": 6.3231109705985915,
-    "funding_rate_at_entry": -0.000193,
-    "due": 1798059046.194782,
-    "horizon_min": 15
   },
   {
     "id": "JTOUSDT:ema_volume:1798058100000:500:30",
@@ -5688,24 +5220,6 @@
     "horizon_min": 30
   },
   {
-    "id": "JTOUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "JTOUSDT:ema_volume:1798058100000",
-    "symbol": "JTOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 6309.311041009463,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.15849591080550124,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.15815,
-    "entry_spread_bps": 6.3231109705985915,
-    "funding_rate_at_entry": -0.000193,
-    "due": 1798059046.194793,
-    "horizon_min": 15
-  },
-  {
     "id": "JTOUSDT:ema_volume:1798058100000:1000:30",
     "signal_id": "JTOUSDT:ema_volume:1798058100000",
     "symbol": "JTOUSDT",
@@ -5722,24 +5236,6 @@
     "funding_rate_at_entry": -0.000193,
     "due": 1798059946.194794,
     "horizon_min": 30
-  },
-  {
-    "id": "LDOUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "LDOUSDT:ema_volume:1798058100000",
-    "symbol": "LDOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 472.150283286119,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.21179697130331035,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.21155000000000002,
-    "entry_spread_bps": 14.18104467029046,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.213765,
-    "horizon_min": 15
   },
   {
     "id": "LDOUSDT:ema_volume:1798058100000:100:30",
@@ -5760,24 +5256,6 @@
     "horizon_min": 30
   },
   {
-    "id": "LDOUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "LDOUSDT:ema_volume:1798058100000",
-    "symbol": "LDOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 2360.7244098205856,
-    "entry_quote": 499.99999999999994,
-    "entry_vwap": 0.2117993942537324,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.21155000000000002,
-    "entry_spread_bps": 14.18104467029046,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.213777,
-    "horizon_min": 15
-  },
-  {
     "id": "LDOUSDT:ema_volume:1798058100000:500:30",
     "signal_id": "LDOUSDT:ema_volume:1798058100000",
     "symbol": "LDOUSDT",
@@ -5794,24 +5272,6 @@
     "funding_rate_at_entry": 0.0001,
     "due": 1798059946.213779,
     "horizon_min": 30
-  },
-  {
-    "id": "LDOUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "LDOUSDT:ema_volume:1798058100000",
-    "symbol": "LDOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 4721.442067988669,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.2117996971264331,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.21155000000000002,
-    "entry_spread_bps": 14.18104467029046,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.213786,
-    "horizon_min": 15
   },
   {
     "id": "LDOUSDT:ema_volume:1798058100000:1000:30",
@@ -5832,24 +5292,6 @@
     "horizon_min": 30
   },
   {
-    "id": "LDOUSDT:breakout:1798058100000:100:15",
-    "signal_id": "LDOUSDT:breakout:1798058100000",
-    "symbol": "LDOUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 472.150283286119,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.21179697130331035,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.21155000000000002,
-    "entry_spread_bps": 14.18104467029046,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.23141,
-    "horizon_min": 15
-  },
-  {
     "id": "LDOUSDT:breakout:1798058100000:100:30",
     "signal_id": "LDOUSDT:breakout:1798058100000",
     "symbol": "LDOUSDT",
@@ -5866,24 +5308,6 @@
     "funding_rate_at_entry": 0.0001,
     "due": 1798059946.231413,
     "horizon_min": 30
-  },
-  {
-    "id": "LDOUSDT:breakout:1798058100000:500:15",
-    "signal_id": "LDOUSDT:breakout:1798058100000",
-    "symbol": "LDOUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 2360.7244098205856,
-    "entry_quote": 499.99999999999994,
-    "entry_vwap": 0.2117993942537324,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.21155000000000002,
-    "entry_spread_bps": 14.18104467029046,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.231423,
-    "horizon_min": 15
   },
   {
     "id": "LDOUSDT:breakout:1798058100000:500:30",
@@ -5904,24 +5328,6 @@
     "horizon_min": 30
   },
   {
-    "id": "LDOUSDT:breakout:1798058100000:1000:15",
-    "signal_id": "LDOUSDT:breakout:1798058100000",
-    "symbol": "LDOUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 4721.442067988669,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.2117996971264331,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.21155000000000002,
-    "entry_spread_bps": 14.18104467029046,
-    "funding_rate_at_entry": 0.0001,
-    "due": 1798059046.231432,
-    "horizon_min": 15
-  },
-  {
     "id": "LDOUSDT:breakout:1798058100000:1000:30",
     "signal_id": "LDOUSDT:breakout:1798058100000",
     "symbol": "LDOUSDT",
@@ -5938,24 +5344,6 @@
     "funding_rate_at_entry": 0.0001,
     "due": 1798059946.231434,
     "horizon_min": 30
-  },
-  {
-    "id": "BANKUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "BANKUSDT:ema_volume:1798058100000",
-    "symbol": "BANKUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 100,
-    "entry_base": 7936.507936507936,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.0126,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.01261,
-    "entry_spread_bps": 15.860428231561606,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.249581,
-    "horizon_min": 15
   },
   {
     "id": "BANKUSDT:ema_volume:1798058100000:100:30",
@@ -5976,24 +5364,6 @@
     "horizon_min": 30
   },
   {
-    "id": "BANKUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "BANKUSDT:ema_volume:1798058100000",
-    "symbol": "BANKUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 500,
-    "entry_base": 39682.53968253968,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.0126,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.01261,
-    "entry_spread_bps": 15.860428231561606,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.249593,
-    "horizon_min": 15
-  },
-  {
     "id": "BANKUSDT:ema_volume:1798058100000:500:30",
     "signal_id": "BANKUSDT:ema_volume:1798058100000",
     "symbol": "BANKUSDT",
@@ -6010,24 +5380,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.249594,
     "horizon_min": 30
-  },
-  {
-    "id": "BANKUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "BANKUSDT:ema_volume:1798058100000",
-    "symbol": "BANKUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 1000,
-    "entry_base": 79365.07936507936,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.0126,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.01261,
-    "entry_spread_bps": 15.860428231561606,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.249602,
-    "horizon_min": 15
   },
   {
     "id": "BANKUSDT:ema_volume:1798058100000:1000:30",
@@ -6048,24 +5400,6 @@
     "horizon_min": 30
   },
   {
-    "id": "BANKUSDT:breakdown:1798058100000:100:15",
-    "signal_id": "BANKUSDT:breakdown:1798058100000",
-    "symbol": "BANKUSDT",
-    "strategy": "breakdown",
-    "direction": "SHORT",
-    "notional_usdt": 100,
-    "entry_base": 7936.507936507936,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.0126,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.01261,
-    "entry_spread_bps": 15.860428231561606,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.267016,
-    "horizon_min": 15
-  },
-  {
     "id": "BANKUSDT:breakdown:1798058100000:100:30",
     "signal_id": "BANKUSDT:breakdown:1798058100000",
     "symbol": "BANKUSDT",
@@ -6082,24 +5416,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.267018,
     "horizon_min": 30
-  },
-  {
-    "id": "BANKUSDT:breakdown:1798058100000:500:15",
-    "signal_id": "BANKUSDT:breakdown:1798058100000",
-    "symbol": "BANKUSDT",
-    "strategy": "breakdown",
-    "direction": "SHORT",
-    "notional_usdt": 500,
-    "entry_base": 39682.53968253968,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.0126,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.01261,
-    "entry_spread_bps": 15.860428231561606,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.267026,
-    "horizon_min": 15
   },
   {
     "id": "BANKUSDT:breakdown:1798058100000:500:30",
@@ -6120,24 +5436,6 @@
     "horizon_min": 30
   },
   {
-    "id": "BANKUSDT:breakdown:1798058100000:1000:15",
-    "signal_id": "BANKUSDT:breakdown:1798058100000",
-    "symbol": "BANKUSDT",
-    "strategy": "breakdown",
-    "direction": "SHORT",
-    "notional_usdt": 1000,
-    "entry_base": 79365.07936507936,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.0126,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.01261,
-    "entry_spread_bps": 15.860428231561606,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.267034,
-    "horizon_min": 15
-  },
-  {
     "id": "BANKUSDT:breakdown:1798058100000:1000:30",
     "signal_id": "BANKUSDT:breakdown:1798058100000",
     "symbol": "BANKUSDT",
@@ -6154,24 +5452,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.267036,
     "horizon_min": 30
-  },
-  {
-    "id": "TRXUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "TRXUSDT:ema_volume:1798058100000",
-    "symbol": "TRXUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 352.3734099157828,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.28378985810507096,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.28371999999999997,
-    "entry_spread_bps": 1.4098406880017094,
-    "funding_rate_at_entry": 5.7e-05,
-    "due": 1798059046.285152,
-    "horizon_min": 15
   },
   {
     "id": "TRXUSDT:ema_volume:1798058100000:100:30",
@@ -6192,24 +5472,6 @@
     "horizon_min": 30
   },
   {
-    "id": "TRXUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "TRXUSDT:ema_volume:1798058100000",
-    "symbol": "TRXUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 1761.8167019027485,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.28379796800654905,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.28371999999999997,
-    "entry_spread_bps": 1.4098406880017094,
-    "funding_rate_at_entry": 5.7e-05,
-    "due": 1798059046.285165,
-    "horizon_min": 15
-  },
-  {
     "id": "TRXUSDT:ema_volume:1798058100000:500:30",
     "signal_id": "TRXUSDT:ema_volume:1798058100000",
     "symbol": "TRXUSDT",
@@ -6226,24 +5488,6 @@
     "funding_rate_at_entry": 5.7e-05,
     "due": 1798059946.285167,
     "horizon_min": 30
-  },
-  {
-    "id": "TRXUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "TRXUSDT:ema_volume:1798058100000",
-    "symbol": "TRXUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 3523.620789288231,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.28379898399963727,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.28371999999999997,
-    "entry_spread_bps": 1.4098406880017094,
-    "funding_rate_at_entry": 5.7e-05,
-    "due": 1798059046.285176,
-    "horizon_min": 15
   },
   {
     "id": "TRXUSDT:ema_volume:1798058100000:1000:30",
@@ -6264,24 +5508,6 @@
     "horizon_min": 30
   },
   {
-    "id": "TRXUSDT:breakout:1798058100000:100:15",
-    "signal_id": "TRXUSDT:breakout:1798058100000",
-    "symbol": "TRXUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 352.3734099157828,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.28378985810507096,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.28371999999999997,
-    "entry_spread_bps": 1.4098406880017094,
-    "funding_rate_at_entry": 5.7e-05,
-    "due": 1798059046.303374,
-    "horizon_min": 15
-  },
-  {
     "id": "TRXUSDT:breakout:1798058100000:100:30",
     "signal_id": "TRXUSDT:breakout:1798058100000",
     "symbol": "TRXUSDT",
@@ -6298,24 +5524,6 @@
     "funding_rate_at_entry": 5.7e-05,
     "due": 1798059946.303376,
     "horizon_min": 30
-  },
-  {
-    "id": "TRXUSDT:breakout:1798058100000:500:15",
-    "signal_id": "TRXUSDT:breakout:1798058100000",
-    "symbol": "TRXUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 1761.8167019027485,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.28379796800654905,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.28371999999999997,
-    "entry_spread_bps": 1.4098406880017094,
-    "funding_rate_at_entry": 5.7e-05,
-    "due": 1798059046.303386,
-    "horizon_min": 15
   },
   {
     "id": "TRXUSDT:breakout:1798058100000:500:30",
@@ -6336,24 +5544,6 @@
     "horizon_min": 30
   },
   {
-    "id": "TRXUSDT:breakout:1798058100000:1000:15",
-    "signal_id": "TRXUSDT:breakout:1798058100000",
-    "symbol": "TRXUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 3523.620789288231,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.28379898399963727,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.28371999999999997,
-    "entry_spread_bps": 1.4098406880017094,
-    "funding_rate_at_entry": 5.7e-05,
-    "due": 1798059046.303397,
-    "horizon_min": 15
-  },
-  {
     "id": "TRXUSDT:breakout:1798058100000:1000:30",
     "signal_id": "TRXUSDT:breakout:1798058100000",
     "symbol": "TRXUSDT",
@@ -6370,24 +5560,6 @@
     "funding_rate_at_entry": 5.7e-05,
     "due": 1798059946.303398,
     "horizon_min": 30
-  },
-  {
-    "id": "PIUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "PIUSDT:ema_volume:1798058100000",
-    "symbol": "PIUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 1893.9732954545455,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.052799054896917344,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.052790000000000004,
-    "entry_spread_bps": 7.577192650124135,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.328754,
-    "horizon_min": 15
   },
   {
     "id": "PIUSDT:ema_volume:1798058100000:100:30",
@@ -6408,24 +5580,6 @@
     "horizon_min": 30
   },
   {
-    "id": "PIUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "PIUSDT:ema_volume:1798058100000",
-    "symbol": "PIUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 9469.05264154516,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.052803592812048196,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.052790000000000004,
-    "entry_spread_bps": 7.577192650124135,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.328767,
-    "horizon_min": 15
-  },
-  {
     "id": "PIUSDT:ema_volume:1798058100000:500:30",
     "signal_id": "PIUSDT:ema_volume:1798058100000",
     "symbol": "PIUSDT",
@@ -6442,24 +5596,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.328769,
     "horizon_min": 30
-  },
-  {
-    "id": "PIUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "PIUSDT:ema_volume:1798058100000",
-    "symbol": "PIUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 18935.346394094264,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.05281128632069226,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.052790000000000004,
-    "entry_spread_bps": 7.577192650124135,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.328779,
-    "horizon_min": 15
   },
   {
     "id": "PIUSDT:ema_volume:1798058100000:1000:30",
@@ -6480,24 +5616,6 @@
     "horizon_min": 30
   },
   {
-    "id": "TRUSTUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "TRUSTUSDT:ema_volume:1798058100000",
-    "symbol": "TRUSTUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 1272.9124236252544,
-    "entry_quote": 99.99999999999999,
-    "entry_vwap": 0.07856,
-    "entry_fee_usdt": 0.05999999999999998,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.0785,
-    "entry_spread_bps": 15.2866242038228,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.349286,
-    "horizon_min": 15
-  },
-  {
     "id": "TRUSTUSDT:ema_volume:1798058100000:100:30",
     "signal_id": "TRUSTUSDT:ema_volume:1798058100000",
     "symbol": "TRUSTUSDT",
@@ -6514,24 +5632,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.349288,
     "horizon_min": 30
-  },
-  {
-    "id": "TRUSTUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "TRUSTUSDT:ema_volume:1798058100000",
-    "symbol": "TRUSTUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 6363.989055739374,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.07856707414496167,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.0785,
-    "entry_spread_bps": 15.2866242038228,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.3493,
-    "horizon_min": 15
   },
   {
     "id": "TRUSTUSDT:ema_volume:1798058100000:500:30",
@@ -6552,24 +5652,6 @@
     "horizon_min": 30
   },
   {
-    "id": "TRUSTUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "TRUSTUSDT:ema_volume:1798058100000",
-    "symbol": "TRUSTUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 12725.909183413889,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.07857984726964216,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.0785,
-    "entry_spread_bps": 15.2866242038228,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.349312,
-    "horizon_min": 15
-  },
-  {
     "id": "TRUSTUSDT:ema_volume:1798058100000:1000:30",
     "signal_id": "TRUSTUSDT:ema_volume:1798058100000",
     "symbol": "TRUSTUSDT",
@@ -6586,24 +5668,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.349314,
     "horizon_min": 30
-  },
-  {
-    "id": "PHAUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "PHAUSDT:ema_volume:1798058100000",
-    "symbol": "PHAUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 100,
-    "entry_base": 3541.243358129649,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.028238669271466343,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.02826,
-    "entry_spread_bps": 14.15428167020466,
-    "funding_rate_at_entry": -0.000159,
-    "due": 1798059046.372316,
-    "horizon_min": 15
   },
   {
     "id": "PHAUSDT:ema_volume:1798058100000:100:30",
@@ -6624,24 +5688,6 @@
     "horizon_min": 30
   },
   {
-    "id": "PHAUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "PHAUSDT:ema_volume:1798058100000",
-    "symbol": "PHAUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 500,
-    "entry_base": 17716.29847571783,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.02822259969740891,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.02826,
-    "entry_spread_bps": 14.15428167020466,
-    "funding_rate_at_entry": -0.000159,
-    "due": 1798059046.37233,
-    "horizon_min": 15
-  },
-  {
     "id": "PHAUSDT:ema_volume:1798058100000:500:30",
     "signal_id": "PHAUSDT:ema_volume:1798058100000",
     "symbol": "PHAUSDT",
@@ -6658,24 +5704,6 @@
     "funding_rate_at_entry": -0.000159,
     "due": 1798059946.372331,
     "horizon_min": 30
-  },
-  {
-    "id": "PHAUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "PHAUSDT:ema_volume:1798058100000",
-    "symbol": "PHAUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 1000,
-    "entry_base": 35443.014184397165,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.028214304652458794,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.02826,
-    "entry_spread_bps": 14.15428167020466,
-    "funding_rate_at_entry": -0.000159,
-    "due": 1798059046.372341,
-    "horizon_min": 15
   },
   {
     "id": "PHAUSDT:ema_volume:1798058100000:1000:30",
@@ -6696,24 +5724,6 @@
     "horizon_min": 30
   },
   {
-    "id": "MORPHOUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "MORPHOUSDT:ema_volume:1798058100000",
-    "symbol": "MORPHOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 62.460961898813245,
-    "entry_quote": 100.0,
-    "entry_vwap": 1.601,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.6004,
-    "entry_spread_bps": 6.24843789052668,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.392488,
-    "horizon_min": 15
-  },
-  {
     "id": "MORPHOUSDT:ema_volume:1798058100000:100:30",
     "signal_id": "MORPHOUSDT:ema_volume:1798058100000",
     "symbol": "MORPHOUSDT",
@@ -6730,24 +5740,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.39249,
     "horizon_min": 30
-  },
-  {
-    "id": "MORPHOUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "MORPHOUSDT:ema_volume:1798058100000",
-    "symbol": "MORPHOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 312.18689138576775,
-    "entry_quote": 499.99999999999994,
-    "entry_vwap": 1.6016047239541282,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.6004,
-    "entry_spread_bps": 6.24843789052668,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.392502,
-    "horizon_min": 15
   },
   {
     "id": "MORPHOUSDT:ema_volume:1798058100000:500:30",
@@ -6768,24 +5760,6 @@
     "horizon_min": 30
   },
   {
-    "id": "MORPHOUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "MORPHOUSDT:ema_volume:1798058100000",
-    "symbol": "MORPHOUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 624.2643075578856,
-    "entry_quote": 1000.0000000000001,
-    "entry_vwap": 1.6018855921972988,
-    "entry_fee_usdt": 0.6,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.6004,
-    "entry_spread_bps": 6.24843789052668,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.392515,
-    "horizon_min": 15
-  },
-  {
     "id": "MORPHOUSDT:ema_volume:1798058100000:1000:30",
     "signal_id": "MORPHOUSDT:ema_volume:1798058100000",
     "symbol": "MORPHOUSDT",
@@ -6802,24 +5776,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.392517,
     "horizon_min": 30
-  },
-  {
-    "id": "MORPHOUSDT:breakout:1798058100000:100:15",
-    "signal_id": "MORPHOUSDT:breakout:1798058100000",
-    "symbol": "MORPHOUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 62.460961898813245,
-    "entry_quote": 100.0,
-    "entry_vwap": 1.601,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.6004,
-    "entry_spread_bps": 6.24843789052668,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.412619,
-    "horizon_min": 15
   },
   {
     "id": "MORPHOUSDT:breakout:1798058100000:100:30",
@@ -6840,24 +5796,6 @@
     "horizon_min": 30
   },
   {
-    "id": "MORPHOUSDT:breakout:1798058100000:500:15",
-    "signal_id": "MORPHOUSDT:breakout:1798058100000",
-    "symbol": "MORPHOUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 312.18689138576775,
-    "entry_quote": 499.99999999999994,
-    "entry_vwap": 1.6016047239541282,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.6004,
-    "entry_spread_bps": 6.24843789052668,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.412632,
-    "horizon_min": 15
-  },
-  {
     "id": "MORPHOUSDT:breakout:1798058100000:500:30",
     "signal_id": "MORPHOUSDT:breakout:1798058100000",
     "symbol": "MORPHOUSDT",
@@ -6874,24 +5812,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.412634,
     "horizon_min": 30
-  },
-  {
-    "id": "MORPHOUSDT:breakout:1798058100000:1000:15",
-    "signal_id": "MORPHOUSDT:breakout:1798058100000",
-    "symbol": "MORPHOUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 624.2643075578856,
-    "entry_quote": 1000.0000000000001,
-    "entry_vwap": 1.6018855921972988,
-    "entry_fee_usdt": 0.6,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.6004,
-    "entry_spread_bps": 6.24843789052668,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.412645,
-    "horizon_min": 15
   },
   {
     "id": "MORPHOUSDT:breakout:1798058100000:1000:30",
@@ -6912,24 +5832,6 @@
     "horizon_min": 30
   },
   {
-    "id": "GWEIUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "GWEIUSDT:ema_volume:1798058100000",
-    "symbol": "GWEIUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 100,
-    "entry_base": 7874.0157480314965,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.0127,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.012709999999999999,
-    "entry_spread_bps": 15.73564122738074,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.432795,
-    "horizon_min": 15
-  },
-  {
     "id": "GWEIUSDT:ema_volume:1798058100000:100:30",
     "signal_id": "GWEIUSDT:ema_volume:1798058100000",
     "symbol": "GWEIUSDT",
@@ -6946,24 +5848,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.432798,
     "horizon_min": 30
-  },
-  {
-    "id": "GWEIUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "GWEIUSDT:ema_volume:1798058100000",
-    "symbol": "GWEIUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 500,
-    "entry_base": 39376.66193853428,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.01269787674690364,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.012709999999999999,
-    "entry_spread_bps": 15.73564122738074,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.432808,
-    "horizon_min": 15
   },
   {
     "id": "GWEIUSDT:ema_volume:1798058100000:500:30",
@@ -6984,24 +5868,6 @@
     "horizon_min": 30
   },
   {
-    "id": "GWEIUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "GWEIUSDT:ema_volume:1798058100000",
-    "symbol": "GWEIUSDT",
-    "strategy": "ema_volume",
-    "direction": "SHORT",
-    "notional_usdt": 1000,
-    "entry_base": 78777.76516942475,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.012693937151546923,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.012709999999999999,
-    "entry_spread_bps": 15.73564122738074,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.432842,
-    "horizon_min": 15
-  },
-  {
     "id": "GWEIUSDT:ema_volume:1798058100000:1000:30",
     "signal_id": "GWEIUSDT:ema_volume:1798058100000",
     "symbol": "GWEIUSDT",
@@ -7018,24 +5884,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.432844,
     "horizon_min": 30
-  },
-  {
-    "id": "GWEIUSDT:breakdown:1798058100000:100:15",
-    "signal_id": "GWEIUSDT:breakdown:1798058100000",
-    "symbol": "GWEIUSDT",
-    "strategy": "breakdown",
-    "direction": "SHORT",
-    "notional_usdt": 100,
-    "entry_base": 7874.0157480314965,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.0127,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.012709999999999999,
-    "entry_spread_bps": 15.73564122738074,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.452307,
-    "horizon_min": 15
   },
   {
     "id": "GWEIUSDT:breakdown:1798058100000:100:30",
@@ -7056,24 +5904,6 @@
     "horizon_min": 30
   },
   {
-    "id": "GWEIUSDT:breakdown:1798058100000:500:15",
-    "signal_id": "GWEIUSDT:breakdown:1798058100000",
-    "symbol": "GWEIUSDT",
-    "strategy": "breakdown",
-    "direction": "SHORT",
-    "notional_usdt": 500,
-    "entry_base": 39376.66193853428,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.01269787674690364,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.012709999999999999,
-    "entry_spread_bps": 15.73564122738074,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.452318,
-    "horizon_min": 15
-  },
-  {
     "id": "GWEIUSDT:breakdown:1798058100000:500:30",
     "signal_id": "GWEIUSDT:breakdown:1798058100000",
     "symbol": "GWEIUSDT",
@@ -7090,24 +5920,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.45232,
     "horizon_min": 30
-  },
-  {
-    "id": "GWEIUSDT:breakdown:1798058100000:1000:15",
-    "signal_id": "GWEIUSDT:breakdown:1798058100000",
-    "symbol": "GWEIUSDT",
-    "strategy": "breakdown",
-    "direction": "SHORT",
-    "notional_usdt": 1000,
-    "entry_base": 78777.76516942475,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.012693937151546923,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.012709999999999999,
-    "entry_spread_bps": 15.73564122738074,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.452327,
-    "horizon_min": 15
   },
   {
     "id": "GWEIUSDT:breakdown:1798058100000:1000:30",
@@ -7128,24 +5940,6 @@
     "horizon_min": 30
   },
   {
-    "id": "CAKEUSDT:ema_volume:1798058100000:100:15",
-    "signal_id": "CAKEUSDT:ema_volume:1798058100000",
-    "symbol": "CAKEUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 68.77129400440043,
-    "entry_quote": 100.0,
-    "entry_vwap": 1.454095076262508,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.4536,
-    "entry_spread_bps": 2.751788662630407,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.476263,
-    "horizon_min": 15
-  },
-  {
     "id": "CAKEUSDT:ema_volume:1798058100000:100:30",
     "signal_id": "CAKEUSDT:ema_volume:1798058100000",
     "symbol": "CAKEUSDT",
@@ -7162,24 +5956,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.476265,
     "horizon_min": 30
-  },
-  {
-    "id": "CAKEUSDT:ema_volume:1798058100000:500:15",
-    "signal_id": "CAKEUSDT:ema_volume:1798058100000",
-    "symbol": "CAKEUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 343.7654591696453,
-    "entry_quote": 499.99999999999994,
-    "entry_vwap": 1.4544800434800351,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.4536,
-    "entry_spread_bps": 2.751788662630407,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.476281,
-    "horizon_min": 15
   },
   {
     "id": "CAKEUSDT:ema_volume:1798058100000:500:30",
@@ -7200,24 +5976,6 @@
     "horizon_min": 30
   },
   {
-    "id": "CAKEUSDT:ema_volume:1798058100000:1000:15",
-    "signal_id": "CAKEUSDT:ema_volume:1798058100000",
-    "symbol": "CAKEUSDT",
-    "strategy": "ema_volume",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 687.420467353952,
-    "entry_quote": 1000.0,
-    "entry_vwap": 1.4547137414299613,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.4536,
-    "entry_spread_bps": 2.751788662630407,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.476295,
-    "horizon_min": 15
-  },
-  {
     "id": "CAKEUSDT:ema_volume:1798058100000:1000:30",
     "signal_id": "CAKEUSDT:ema_volume:1798058100000",
     "symbol": "CAKEUSDT",
@@ -7234,24 +5992,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.476297,
     "horizon_min": 30
-  },
-  {
-    "id": "CAKEUSDT:breakout:1798058100000:100:15",
-    "signal_id": "CAKEUSDT:breakout:1798058100000",
-    "symbol": "CAKEUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 68.77129400440043,
-    "entry_quote": 100.0,
-    "entry_vwap": 1.454095076262508,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.4536,
-    "entry_spread_bps": 2.751788662630407,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.496066,
-    "horizon_min": 15
   },
   {
     "id": "CAKEUSDT:breakout:1798058100000:100:30",
@@ -7272,24 +6012,6 @@
     "horizon_min": 30
   },
   {
-    "id": "CAKEUSDT:breakout:1798058100000:500:15",
-    "signal_id": "CAKEUSDT:breakout:1798058100000",
-    "symbol": "CAKEUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 343.7654591696453,
-    "entry_quote": 499.99999999999994,
-    "entry_vwap": 1.4544800434800351,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.4536,
-    "entry_spread_bps": 2.751788662630407,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.496081,
-    "horizon_min": 15
-  },
-  {
     "id": "CAKEUSDT:breakout:1798058100000:500:30",
     "signal_id": "CAKEUSDT:breakout:1798058100000",
     "symbol": "CAKEUSDT",
@@ -7306,24 +6028,6 @@
     "funding_rate_at_entry": 5e-05,
     "due": 1798059946.496083,
     "horizon_min": 30
-  },
-  {
-    "id": "CAKEUSDT:breakout:1798058100000:1000:15",
-    "signal_id": "CAKEUSDT:breakout:1798058100000",
-    "symbol": "CAKEUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 687.420467353952,
-    "entry_quote": 1000.0,
-    "entry_vwap": 1.4547137414299613,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 1.4536,
-    "entry_spread_bps": 2.751788662630407,
-    "funding_rate_at_entry": 5e-05,
-    "due": 1798059046.496095,
-    "horizon_min": 15
   },
   {
     "id": "CAKEUSDT:breakout:1798058100000:1000:30",
@@ -7344,24 +6048,6 @@
     "horizon_min": 30
   },
   {
-    "id": "KAIAUSDT:breakout:1798058100000:100:15",
-    "signal_id": "KAIAUSDT:breakout:1798058100000",
-    "symbol": "KAIAUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 100,
-    "entry_base": 3821.1692777990065,
-    "entry_quote": 100.0,
-    "entry_vwap": 0.02617,
-    "entry_fee_usdt": 0.05999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.026154999999999998,
-    "entry_spread_bps": 11.470082202255318,
-    "funding_rate_at_entry": 3e-06,
-    "due": 1798059046.518363,
-    "horizon_min": 15
-  },
-  {
     "id": "KAIAUSDT:breakout:1798058100000:100:30",
     "signal_id": "KAIAUSDT:breakout:1798058100000",
     "symbol": "KAIAUSDT",
@@ -7380,24 +6066,6 @@
     "horizon_min": 30
   },
   {
-    "id": "KAIAUSDT:breakout:1798058100000:500:15",
-    "signal_id": "KAIAUSDT:breakout:1798058100000",
-    "symbol": "KAIAUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 500,
-    "entry_base": 19105.846388995033,
-    "entry_quote": 500.0,
-    "entry_vwap": 0.02617,
-    "entry_fee_usdt": 0.29999999999999993,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.026154999999999998,
-    "entry_spread_bps": 11.470082202255318,
-    "funding_rate_at_entry": 3e-06,
-    "due": 1798059046.518374,
-    "horizon_min": 15
-  },
-  {
     "id": "KAIAUSDT:breakout:1798058100000:500:30",
     "signal_id": "KAIAUSDT:breakout:1798058100000",
     "symbol": "KAIAUSDT",
@@ -7414,24 +6082,6 @@
     "funding_rate_at_entry": 3e-06,
     "due": 1798059946.518376,
     "horizon_min": 30
-  },
-  {
-    "id": "KAIAUSDT:breakout:1798058100000:1000:15",
-    "signal_id": "KAIAUSDT:breakout:1798058100000",
-    "symbol": "KAIAUSDT",
-    "strategy": "breakout",
-    "direction": "LONG",
-    "notional_usdt": 1000,
-    "entry_base": 38206.12322383499,
-    "entry_quote": 1000.0,
-    "entry_vwap": 0.026173814970479586,
-    "entry_fee_usdt": 0.5999999999999999,
-    "fee_bps": 5.999999999999999,
-    "entry_mid": 0.026154999999999998,
-    "entry_spread_bps": 11.470082202255318,
-    "funding_rate_at_entry": 3e-06,
-    "due": 1798059046.518384,
-    "horizon_min": 15
   },
   {
     "id": "KAIAUSDT:breakout:1798058100000:1000:30",
