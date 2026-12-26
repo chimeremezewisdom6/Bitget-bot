@@ -2,13 +2,13 @@
 
 - Session started UTC: 2026-12-26T22:55:38.857734+00:00
 - Session ended UTC: not recorded
-- Collector cycles: 4
-- Distinct symbols observed: 218
+- Collector cycles: 5
+- Distinct symbols observed: 217
 - Current Bitget turnover-watchlist contracts: 114
 - Market observation rows: 20000
-- Candidate signals eligible for entry evaluation: 2329
-- Watch-only RSI conditions (no entry): 6015
-- Two-snapshot order-book shadow outcomes: 21656
+- Candidate signals eligible for entry evaluation: 2354
+- Watch-only RSI conditions (no entry): 6088
+- Two-snapshot order-book shadow outcomes: 21558
 - Legacy ticker-reference outcomes: 0
 - Outcomes unavailable: 0
 - Collection error records: 40
@@ -43,51 +43,51 @@ For each detected trend, this compares the first 5, 10, 15, 20, 30 and 60 candle
 ## Current trend-ignition radar (latest Bitget scan per coin)
 
 - Coins with usable candle/OI analysis: 202
-- LONG/SHORT ignition candidates (score at least 4/7): 16
+- LONG/SHORT ignition candidates (score at least 4/7): 9
 - This radar ranks developing movement using 1m price/candle structure and volume, plus Bitget 5m historical aggregate open interest. OI is not long/short-specific.
 
 | Coin | Side | Score / 7 | Stage | Price 5m | Price 15m | OI 15m | Volume x | 5m candle colour | Positioning context |
 |---|---|---:|---|---:|---:|---:|---:|---|---|
-| RVNUSDT | LONG | 6 / 7 | IGNITION_CANDIDATE | 0.3534% | 1.0676% | 0.5947% | 3.72x | 1/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| ZETAUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.2261% | 0.2261% | 0.0891% | 307.484x | 1/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| RESOLVUSDT | SHORT | 5 / 7 | IGNITION_CANDIDATE | -0.6494% | -0.6494% | -0.3787% | 714.345x | 0/1 | NO_CLEAR_OI_CONFIRMATION |
-| CATIUSDT | SHORT | 5 / 7 | IGNITION_CANDIDATE | -1.2029% | -1.6493% | 0.091% | 1.133x | 1/4 | NEW_POSITION_BUILDING_AGGREGATE |
-| IDUSDT | SHORT | 5 / 7 | IGNITION_CANDIDATE | -0.1029% | -0.5126% | 0.3909% | 7.291x | 2/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| RECALLUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.1916% | 0.6414% | 0.397% | 3.177x | 2/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| SYNUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.3546% | 0.3546% | 0.6876% | 22.54x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| UNITASUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -1.108% | -0.8333% | 1.3697% | 2.025x | 1/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| AKEUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.672% | -0.6977% | -0.3171% | 4.028x | 0/3 | NO_CLEAR_OI_CONFIRMATION |
-| AXISUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -1.3515% | -1.3515% | -0.8926% | 0.019x | 0/4 | NO_CLEAR_OI_CONFIRMATION |
-| AEVOUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.3322% | 0.3322% | unavailable | 1.905x | 1/0 | OI_HISTORY_UNAVAILABLE |
-| GRTUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.1427% | -1.0601% | 0.3618% | 8.143x | 0/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| BTWUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -11.4268% | -13.4828% | -15.3415% | 29.279x | 2/3 | NO_CLEAR_OI_CONFIRMATION |
-| POWERUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | -1.325% | -1.226% | 2.1979% | 86.263x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| EVAAUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.7429% | -1.1305% | -1.2061% | 3.532x | 2/2 | NO_CLEAR_OI_CONFIRMATION |
-| FRAXUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.246% | -0.1696% | -0.1609% | 2.591x | 2/2 | NO_CLEAR_OI_CONFIRMATION |
-| XPLUSDT | LONG | 3 / 7 | EARLY_PRESSURE | -0.4108% | 0.4975% | 0.6864% | 0.741x | 1/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| ORCAUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.5623% | -0.282% | -0.382% | 6.0x | 0/1 | NO_CLEAR_OI_CONFIRMATION |
-| SUPERUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.6883% | -0.4926% | 0.1281% | 2.249x | 0/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| PROMUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.3531% | -0.2594% | -0.2523% | 52.029x | 0/3 | NO_CLEAR_OI_CONFIRMATION |
-| WIFUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.0887% | 0.446% | 0.5407% | 9.523x | 0/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| MAGMAUSDT | LONG | 3 / 7 | EARLY_PRESSURE | -0.0843% | 0.3784% | unavailable | 59.858x | 2/2 | OI_HISTORY_UNAVAILABLE |
-| PENDLEUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.2926% | 0.421% | 0.2718% | 2.159x | 1/3 | NEW_POSITION_BUILDING_AGGREGATE |
-| ATOMUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | 0.0107% | 0.3741% | 0.2577% | 2.17x | 1/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| JOEUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.2525% | -0.5664% | -0.9505% | 163.761x | 0/1 | NO_CLEAR_OI_CONFIRMATION |
-| UAIUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.0347% | -0.0347% | 0.3133% | 8.466x | 0/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| BTCUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.0616% | 0.1953% | 0.3044% | 0.898x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| SKYAIUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 1.5694% | 0.7831% | 1.6698% | 1.05x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| INITUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.5034% | 1.237% | -3.6446% | 0.802x | 3/2 | POSSIBLE_POSITION_CLOSING_OR_SHORT_COVERING |
-| ENAUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.0617% | 0.2166% | 0.097% | 5.704x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| GWEIUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.4896% | 1.0462% | 0.7123% | 1.487x | 2/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| IDOLUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.8692% | 1.2814% | 1.3024% | 1.82x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| PIEVERSEUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.6125% | -0.7217% | -0.7618% | 9.995x | 3/2 | NO_CLEAR_OI_CONFIRMATION |
-| RIVERUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.4467% | -0.199% | -0.2658% | 2.451x | 2/2 | NO_CLEAR_OI_CONFIRMATION |
-| LINKUSDT | LONG | 3 / 7 | EARLY_PRESSURE | -0.0128% | 0.2824% | 0.2341% | 0.81x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| AAVEUSDT | LONG | 3 / 7 | EARLY_PRESSURE | -0.0633% | 0.3391% | 0.5117% | 0.269x | 1/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| INJUSDT | LONG | 3 / 7 | EARLY_PRESSURE | -0.1736% | 0.1548% | 0.2878% | 1.946x | 1/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| USELESSUSDT | LONG | 3 / 7 | EARLY_PRESSURE | -0.3512% | -0.04% | 0.3698% | 2.602x | 2/3 | NEW_POSITION_BUILDING_AGGREGATE |
-| BLESSUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.1096% | -0.5257% | -0.4051% | 1.504x | 2/3 | NO_CLEAR_OI_CONFIRMATION |
-| COWUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.177% | -0.177% | 1.0045% | 0.617x | 0/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| RIVERUSDT | SHORT | 5 / 7 | IGNITION_CANDIDATE | -0.8807% | -1.5433% | -1.7455% | 4.376x | 1/4 | NO_CLEAR_OI_CONFIRMATION |
+| VETUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.2318% | -0.1855% | -1.6444% | 0.943x | 1/1 | NO_CLEAR_OI_CONFIRMATION |
+| AEROUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.4146% | -0.2199% | 0.1409% | 16.687x | 0/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| CTUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.0834% | -0.2497% | -0.2042% | 3.283x | 1/4 | NO_CLEAR_OI_CONFIRMATION |
+| LISTAUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.6041% | -0.0573% | -0.6381% | 8.341x | 0/2 | NO_CLEAR_OI_CONFIRMATION |
+| EIDOUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.1443% | 0.1732% | 0.0007% | 1.174x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| MEUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.3766% | 0.3137% | 1.1528% | 1.064x | 4/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| ENAUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.2238% | 0.4176% | 0.3347% | 0.93x | 4/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| XMRUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.1385% | -0.1539% | -0.1775% | 5.45x | 1/3 | NO_CLEAR_OI_CONFIRMATION |
+| SUPERUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.297% | -0.7882% | -0.3653% | 16.048x | 1/3 | NO_CLEAR_OI_CONFIRMATION |
+| SYNUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.101% | 0.4559% | unavailable | 119.272x | 2/1 | OI_HISTORY_UNAVAILABLE |
+| 2ZUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.2254% | 0.0754% | 0.2796% | 9.6x | 0/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| PRLUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.1792% | -0.1792% | -0.6295% | 11.643x | 0/1 | NO_CLEAR_OI_CONFIRMATION |
+| WUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.1894% | -0.2209% | -0.4545% | 2.418x | 2/3 | NO_CLEAR_OI_CONFIRMATION |
+| BEAMUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.1787% | -0.3271% | -0.1798% | 3.532x | 0/1 | NO_CLEAR_OI_CONFIRMATION |
+| GUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.1991% | -0.1594% | -0.1593% | 3.285x | 1/3 | NO_CLEAR_OI_CONFIRMATION |
+| BANKUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.1546% | 0.6993% | -0.0113% | 0.759x | 1/1 | POSSIBLE_POSITION_CLOSING_OR_SHORT_COVERING |
+| AEVOUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.9272% | -0.598% | 0.0181% | 380.645x | 0/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| BASEDUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.1358% | 0.4255% | 0.4354% | 0.116x | 2/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| BTCUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.2539% | -0.0461% | 0.011% | 1.59x | 0/5 | NEW_POSITION_BUILDING_AGGREGATE |
+| ETHUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.177% | -0.0997% | -0.0673% | 2.081x | 0/5 | NO_CLEAR_OI_CONFIRMATION |
+| XRPUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.2486% | -0.199% | -0.1252% | 0.521x | 0/5 | NO_CLEAR_OI_CONFIRMATION |
+| TAOUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.3798% | -0.3372% | 0.1778% | 0.7x | 2/3 | NEW_POSITION_BUILDING_AGGREGATE |
+| CATIUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | 0.2297% | -1.3342% | 1.4755% | 0.642x | 2/3 | NEW_POSITION_BUILDING_AGGREGATE |
+| DOGEUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.1227% | 0.041% | 0.0333% | 2.903x | 1/4 | NEW_POSITION_BUILDING_AGGREGATE |
+| ATUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.7874% | -0.9823% | 0.2366% | 6.444x | 0/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| IDUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.2576% | -0.8197% | 0.2353% | 3.801x | 2/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| ICNTUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.546% | 0.2093% | 0.2075% | 2.334x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| PIEVERSEUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.1518% | -0.9026% | -0.9533% | 0.63x | 1/4 | NO_CLEAR_OI_CONFIRMATION |
+| DYMUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.4556% | 0.0% | 7.0511% | 2.246x | 1/4 | NO_CLEAR_OI_CONFIRMATION |
+| RECALLUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.4461% | 0.1924% | 0.4542% | 10.638x | 0/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| PUMPUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.032% | 0.032% | 0.0601% | 1.527x | 2/3 | NEW_POSITION_BUILDING_AGGREGATE |
+| CHIPUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.1486% | -0.4936% | 1.3367% | 0.627x | 2/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| EVAAUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.104% | -0.7846% | -0.87% | 2.234x | 1/1 | NO_CLEAR_OI_CONFIRMATION |
+| FRAXUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.0987% | -0.1916% | -0.1488% | 0.418x | 1/2 | NO_CLEAR_OI_CONFIRMATION |
+| ZILUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.2959% | -1.2695% | -2.061% | 17.578x | 1/2 | NO_CLEAR_OI_CONFIRMATION |
+| 龙虾USDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.3636% | 0.9731% | 0.96% | 9.556x | 2/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| NOTUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.2033% | 0.2033% | 0.1584% | 7.808x | 1/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| ORCAUSDT | SHORT | 2 / 7 | NO_STRONG_IGNITION | 0.0% | -0.282% | -0.464% | 3.793x | 1/1 | NO_CLEAR_OI_CONFIRMATION |
+| FILUSDT | SHORT | 2 / 7 | NO_STRONG_IGNITION | -0.0686% | 0.0229% | -0.226% | 21.942x | 2/3 | POSSIBLE_POSITION_CLOSING_OR_SHORT_COVERING |
 
 Scoring checks: aligned 5m/15m price acceleration, rising 15m OI, 5m turnover surge versus the prior 20m, directional candle pressure with real candle bodies, 20m breakout, 60m breakout, and higher-high/lower-low structure. Scores are evidence counts, not probabilities. A high score is a research watch candidate, not a buy/sell instruction. Rising aggregate OI means total outstanding positions increased; it does not reveal whether longs or shorts initiated them.
 
@@ -200,112 +200,111 @@ Each eligible symbol is checked up to five separate times. Every check uses the 
 
 | Symbol | Checks recorded | Latest colour | Same-colour count | Qualified |
 |---|---:|---|---:|---|
-| 0GUSDT | 26 | RED | 16 | No |
+| 0GUSDT | 27 | RED | 17 | No |
 | 1000000MOGUSDT | 28 | GREEN | 2 | No |
-| 1000BONKUSDT | 86 | GREEN | 6 | No |
-| 1000SATSUSDT | 62 | GREEN | 3 | No |
+| 1000BONKUSDT | 86 | GREEN | 5 | No |
+| 1000SATSUSDT | 61 | GREEN | 3 | No |
 | 1000XECUSDT | 21 | GREEN | 9 | No |
-| 1MBABYDOGEUSDT | 12 | GREEN | 4 | No |
+| 1MBABYDOGEUSDT | 11 | GREEN | 4 | No |
 | 1MCHEEMSUSDT | 13 | RED | 13 | No |
-| 2ZUSDT | 9 | RED | 5 | No |
-| AAVEUSDT | 86 | RED | 27 | No |
+| 2ZUSDT | 10 | RED | 5 | No |
+| AAVEUSDT | 86 | GREEN | 28 | No |
 | ACEUSDT | 16 | GREEN | 16 | No |
-| ACTUSDT | 37 | GREEN | 20 | No |
+| ACTUSDT | 36 | GREEN | 20 | No |
 | ACUUSDT | 1 | RED | 12 | No |
-| ADAUSDT | 86 | RED | 19 | No |
-| AEONUSDT | 47 | GREEN | 8 | No |
-| AEROUSDT | 87 | GREEN | 11 | No |
-| AEVOUSDT | 25 | RED | 2 | No |
+| ADAUSDT | 86 | GREEN | 19 | No |
+| AEONUSDT | 46 | GREEN | 8 | No |
+| AEROUSDT | 87 | RED | 8 | No |
+| AEVOUSDT | 26 | RED | 4 | No |
 | AGLDUSDT | 3 | RED | 9 | No |
 | AIOUSDT | 10 | GREEN | 10 | No |
 | AIXBTUSDT | 10 | GREEN | 6 | No |
-| AKEUSDT | 86 | RED | 18 | No |
+| AKEUSDT | 86 | RED | 17 | No |
 | AKTUSDT | 10 | GREEN | 11 | No |
-| ALGOUSDT | 86 | GREEN | 24 | No |
-| ALLOUSDT | 87 | GREEN | 5 | No |
+| ALGOUSDT | 86 | GREEN | 26 | No |
+| ALLOUSDT | 87 | GREEN | 6 | No |
 | ALTUSDT | 3 | RED | 8 | No |
-| AMDLUSDT | 64 | GREEN | 16 | No |
+| AMDLUSDT | 63 | GREEN | 16 | No |
 | ANIMEUSDT | 4 | GREEN | 5 | No |
-| APEUSDT | 37 | RED | 14 | No |
+| APEUSDT | 36 | RED | 14 | No |
 | API3USDT | 9 | RED | 10 | No |
-| APRUSDT | 73 | GREEN | 8 | No |
-| APTUSDT | 86 | GREEN | 15 | No |
-| ARBUSDT | 86 | RED | 26 | Yes |
+| APRUSDT | 73 | GREEN | 9 | No |
+| APTUSDT | 86 | GREEN | 14 | No |
+| ARBUSDT | 86 | GREEN | 23 | Yes |
 | ARCUSDT | 16 | GREEN | 6 | No |
-| ARIAUSDT | 47 | GREEN | 10 | No |
+| ARIAUSDT | 46 | GREEN | 10 | No |
 | ARKUSDT | 29 | RED | 6 | No |
 | ARPAUSDT | 15 | RED | 9 | No |
 | ARTYUSDT | 35 | GREEN | 2 | Yes |
-| ARUSDT | 78 | GREEN | 2 | No |
+| ARUSDT | 77 | GREEN | 2 | No |
 | ARXUSDT | 71 | GREEN | 8 | No |
 | ASTERUSDT | 86 | GREEN | 9 | No |
-| ATHUSDT | 9 | GREEN | 6 | No |
-| ATOMUSDT | 86 | GREEN | 14 | No |
-| ATUSDT | 68 | RED | 18 | No |
-| AUCTIONUSDT | 21 | GREEN | 1 | No |
+| ATHUSDT | 10 | GREEN | 5 | No |
+| ATOMUSDT | 86 | GREEN | 15 | No |
+| ATUSDT | 69 | RED | 16 | No |
+| AUCTIONUSDT | 22 | GREEN | 2 | No |
 | AUSDT | 10 | GREEN | 8 | No |
-| AVAXUSDT | 86 | GREEN | 25 | No |
+| AVAXUSDT | 86 | GREEN | 24 | No |
 | AVNTUSDT | 10 | GREEN | 12 | No |
 | AWEUSDT | 21 | GREEN | 8 | No |
-| AXISUSDT | 62 | RED | 8 | No |
+| AXISUSDT | 63 | RED | 9 | No |
 | AXLUSDT | 27 | GREEN | 14 | No |
-| AXSUSDT | 31 | GREEN | 3 | No |
+| AXSUSDT | 32 | GREEN | 2 | No |
 | AZTECUSDT | 18 | GREEN | 6 | No |
 | B2USDT | 49 | GREEN | 6 | No |
-| BABYUSDT | 49 | GREEN | 3 | No |
+| BABYUSDT | 49 | RED | 4 | No |
 | BANANAS31USDT | 9 | GREEN | 2 | No |
 | BANKUSDT | 65 | GREEN | 5 | No |
-| BANUSDT | 56 | GREEN | 1 | No |
-| BARDUSDT | 68 | RED | 6 | No |
-| BASEDUSDT | 63 | GREEN | 6 | No |
-| BATUSDT | 55 | GREEN | 4 | No |
+| BANUSDT | 57 | GREEN | 2 | No |
+| BARDUSDT | 69 | RED | 6 | No |
+| BASEDUSDT | 63 | GREEN | 8 | No |
+| BATUSDT | 56 | GREEN | 4 | No |
 | BBUSDT | 25 | GREEN | 10 | No |
-| BCHUSDT | 86 | GREEN | 30 | No |
-| BEAMUSDT | 76 | RED | 1 | No |
-| BEATUSDT | 76 | GREEN | 7 | No |
-| BERAUSDT | 56 | RED | 4 | No |
+| BCHUSDT | 86 | GREEN | 32 | No |
+| BEAMUSDT | 77 | RED | 2 | No |
+| BEATUSDT | 75 | GREEN | 7 | No |
+| BERAUSDT | 56 | RED | 3 | No |
 | BGBUSDT | 86 | GREEN | 10 | No |
 | BICOUSDT | 8 | RED | 7 | No |
 | BIGTIMEUSDT | 53 | RED | 3 | No |
 | BILLUSDT | 72 | GREEN | 5 | No |
 | BIOUSDT | 49 | GREEN | 15 | No |
-| BIRBUSDT | 81 | RED | 18 | No |
+| BIRBUSDT | 82 | RED | 20 | No |
 | BLESSUSDT | 86 | GREEN | 31 | No |
 | BLURUSDT | 23 | GREEN | 3 | No |
-| BNBUSDT | 86 | GREEN | 29 | No |
-| BOMEUSDT | 37 | GREEN | 6 | No |
-| BREVUSDT | 28 | RED | 7 | No |
-| BRUSDT | 72 | RED | 15 | No |
-| BSBUSDT | 78 | GREEN | 1 | No |
+| BNBUSDT | 86 | GREEN | 31 | No |
+| BOMEUSDT | 36 | GREEN | 6 | No |
+| BREVUSDT | 28 | RED | 5 | No |
+| BRUSDT | 71 | RED | 15 | No |
+| BSBUSDT | 77 | GREEN | 1 | No |
 | BSVUSDT | 47 | GREEN | 3 | No |
 | BTCUSDT | 86 | GREEN | 34 | No |
 | BTWUSDT | 86 | RED | 35 | Yes |
-| BUSDT | 12 | GREEN | 6 | No |
-| CAKEUSDT | 26 | RED | 4 | No |
-| CAPUSDT | 74 | GREEN | 20 | Yes |
-| CATIUSDT | 19 | RED | 32 | No |
-| CCUSDT | 30 | RED | 9 | No |
+| BUSDT | 11 | GREEN | 6 | No |
+| CAKEUSDT | 25 | RED | 4 | No |
+| CAPUSDT | 75 | GREEN | 19 | Yes |
+| CATIUSDT | 20 | RED | 33 | No |
+| CCUSDT | 31 | RED | 7 | No |
 | CELOUSDT | 10 | RED | 9 | No |
-| CFGUSDT | 83 | GREEN | 2 | No |
-| CFXUSDT | 76 | GREEN | 7 | No |
+| CFGUSDT | 84 | GREEN | 2 | No |
+| CFXUSDT | 76 | GREEN | 6 | No |
 | CHILLGUYUSDT | 7 | RED | 10 | No |
 | CHIPUSDT | 85 | GREEN | 21 | No |
-| CHZUSDT | 29 | GREEN | 3 | No |
+| CHZUSDT | 30 | GREEN | 3 | No |
 | CIBRUSDT | 10 | GREEN | 5 | No |
-| CKBUSDT | 86 | GREEN | 6 | No |
+| CKBUSDT | 86 | GREEN | 7 | No |
 | CLANKERUSDT | 4 | GREEN | 8 | No |
 | CLSUSDT | 37 | RED | 8 | No |
-| COAIUSDT | 22 | RED | 11 | No |
-| COMPUSDT | 79 | GREEN | 3 | No |
+| COAIUSDT | 21 | RED | 11 | No |
+| COMPUSDT | 80 | RED | 3 | No |
 | COOKIEUSDT | 14 | GREEN | 4 | No |
-| COWUSDT | 9 | GREEN | 6 | No |
-| CPUSDT | 55 | RED | 1 | No |
+| COWUSDT | 10 | RED | 5 | No |
+| CPUSDT | 54 | RED | 1 | No |
 | CROSSUSDT | 10 | RED | 17 | No |
 | CROUSDT | 53 | RED | 2 | No |
 | CRVUSDT | 86 | GREEN | 15 | No |
 | CTRUSDT | 17 | GREEN | 8 | No |
-| CTUSDT | 86 | RED | 6 | No |
-| CUSDT | 1 | RED | 14 | No |
+| CTUSDT | 86 | RED | 10 | No |
 | CVCUSDT | 10 | GREEN | 3 | No |
 | CYBERUSDT | 15 | RED | 7 | No |
 | CYSUSDT | 63 | GREEN | 10 | No |
@@ -313,50 +312,50 @@ Each eligible symbol is checked up to five separate times. Every check uses the 
 | DASHUSDT | 87 | GREEN | 5 | No |
 | DATAUSDT | 48 | GREEN | 6 | No |
 | DEEPUSDT | 20 | RED | 6 | No |
-| DEXEUSDT | 32 | GREEN | 7 | No |
+| DEXEUSDT | 31 | GREEN | 7 | No |
 | DGAIUSDT | 28 | GREEN | 7 | No |
-| DIAUSDT | 24 | RED | 16 | No |
-| DOGEUSDT | 86 | RED | 26 | No |
+| DIAUSDT | 25 | GREEN | 15 | No |
+| DOGEUSDT | 86 | GREEN | 25 | No |
 | DOGSUSDT | 25 | GREEN | 6 | No |
 | DOODUSDT | 21 | GREEN | 10 | No |
-| DOSUSDT | 41 | RED | 7 | No |
-| DOTUSDT | 86 | GREEN | 10 | No |
+| DOSUSDT | 40 | RED | 7 | No |
+| DOTUSDT | 86 | GREEN | 9 | No |
 | DRIFTUSDT | 10 | GREEN | 6 | No |
-| DYMUSDT | 46 | RED | 23 | No |
-| EDGEUSDT | 68 | RED | 7 | No |
-| EGLDUSDT | 68 | RED | 8 | No |
-| EIDOUSDT | 9 | GREEN | 5 | No |
-| EIGENUSDT | 73 | RED | 6 | No |
+| DYMUSDT | 47 | RED | 27 | No |
+| EDGEUSDT | 69 | RED | 6 | No |
+| EGLDUSDT | 69 | RED | 7 | No |
+| EIDOUSDT | 10 | GREEN | 6 | No |
+| EIGENUSDT | 73 | RED | 5 | No |
 | ELICEUSDT | 30 | GREEN | 3 | No |
-| ELSAUSDT | 58 | GREEN | 8 | Yes |
-| ENAUSDT | 86 | GREEN | 33 | No |
+| ELSAUSDT | 57 | GREEN | 8 | Yes |
+| ENAUSDT | 86 | GREEN | 35 | No |
 | ENSOUSDT | 20 | RED | 8 | No |
-| ENSUSDT | 70 | GREEN | 3 | No |
+| ENSUSDT | 69 | GREEN | 3 | No |
 | ERAUSDT | 48 | GREEN | 3 | No |
 | ESPUSDT | 39 | GREEN | 3 | No |
 | ETCUSDT | 86 | RED | 8 | No |
-| ETHFIUSDT | 87 | GREEN | 6 | No |
-| ETHUSDT | 86 | GREEN | 30 | No |
-| EULUSDT | 68 | RED | 5 | No |
+| ETHFIUSDT | 87 | GREEN | 5 | No |
+| ETHUSDT | 86 | GREEN | 31 | No |
+| EULUSDT | 67 | RED | 5 | No |
 | EURUSDUSDT | 17 | RED | 7 | No |
-| EVAAUSDT | 86 | GREEN | 27 | No |
+| EVAAUSDT | 86 | GREEN | 26 | No |
 | FARTCOINUSDT | 86 | GREEN | 16 | No |
 | FETUSDT | 86 | GREEN | 19 | No |
-| FFUSDT | 86 | GREEN | 3 | No |
+| FFUSDT | 87 | GREEN | 4 | No |
 | FIDAUSDT | 2 | GREEN | 12 | No |
-| FIGHTUSDT | 86 | GREEN | 25 | No |
-| FILUSDT | 86 | RED | 16 | No |
+| FIGHTUSDT | 86 | GREEN | 22 | No |
+| FILUSDT | 86 | RED | 15 | No |
 | FLOCKUSDT | 12 | GREEN | 3 | No |
-| FLOKIUSDT | 77 | RED | 8 | No |
+| FLOKIUSDT | 76 | RED | 8 | No |
 | FLUIDUSDT | 20 | GREEN | 3 | No |
 | FLUXUSDT | 20 | GREEN | 8 | No |
-| FOGOUSDT | 36 | RED | 6 | No |
-| FOLKSUSDT | 35 | GREEN | 3 | No |
+| FOGOUSDT | 37 | RED | 8 | No |
+| FOLKSUSDT | 34 | GREEN | 3 | No |
 | FORMUSDT | 39 | GREEN | 6 | No |
-| FRAXUSDT | 59 | GREEN | 26 | No |
+| FRAXUSDT | 60 | GREEN | 24 | No |
 | FUSDT | 10 | GREEN | 9 | No |
-| GALAUSDT | 87 | GREEN | 1 | No |
-| GASUSDT | 2 | GREEN | 24 | No |
+| GALAUSDT | 87 | GREEN | 2 | No |
+| GASUSDT | 1 | GREEN | 24 | No |
 | GBPUSDUSDT | 1 | RED | 4 | No |
 | GENIUSUSDT | 40 | GREEN | 6 | No |
 | GIGGLEUSDT | 29 | RED | 9 | No |
@@ -364,29 +363,29 @@ Each eligible symbol is checked up to five separate times. Every check uses the 
 | GMXUSDT | 10 | GREEN | 5 | No |
 | GPSUSDT | 50 | GREEN | 3 | No |
 | GRAMUSDT | 86 | RED | 8 | No |
-| GRASSUSDT | 87 | GREEN | 10 | No |
-| GRIFFAINUSDT | 43 | GREEN | 12 | No |
-| GRTUSDT | 30 | GREEN | 11 | No |
+| GRASSUSDT | 87 | GREEN | 11 | No |
+| GRIFFAINUSDT | 44 | GREEN | 13 | No |
+| GRTUSDT | 31 | RED | 9 | No |
 | GRVTUSDT | 57 | RED | 11 | No |
-| GUSDT | 45 | GREEN | 7 | No |
-| GWEIUSDT | 80 | RED | 20 | No |
-| HAEDALUSDT | 30 | GREEN | 9 | No |
+| GUSDT | 46 | GREEN | 7 | No |
+| GWEIUSDT | 81 | RED | 19 | No |
+| HAEDALUSDT | 29 | GREEN | 9 | No |
 | HBARUSDT | 86 | GREEN | 13 | No |
 | HOLOUSDT | 2 | RED | 8 | No |
-| HOMEUSDT | 52 | GREEN | 29 | No |
+| HOMEUSDT | 52 | GREEN | 31 | No |
 | HOTUSDT | 10 | GREEN | 4 | No |
-| HUMAUSDT | 23 | GREEN | 15 | No |
-| HUSDT | 38 | GREEN | 11 | No |
-| HYPEUSDT | 86 | RED | 33 | No |
+| HUMAUSDT | 22 | GREEN | 15 | No |
+| HUSDT | 37 | GREEN | 11 | No |
+| HYPEUSDT | 86 | RED | 31 | No |
 | ICNTUSDT | 87 | RED | 29 | No |
 | ICPUSDT | 86 | RED | 9 | No |
-| IDOLUSDT | 86 | GREEN | 30 | No |
-| IDUSDT | 9 | RED | 19 | No |
+| IDOLUSDT | 86 | GREEN | 29 | No |
+| IDUSDT | 10 | RED | 19 | No |
 | ILVUSDT | 5 | GREEN | 1 | No |
 | IMXUSDT | 33 | RED | 9 | No |
 | INFYUSDT | 26 | RED | 7 | No |
 | INITUSDT | 86 | RED | 32 | Yes |
-| INJUSDT | 86 | GREEN | 22 | No |
+| INJUSDT | 86 | GREEN | 23 | No |
 | INUSDT | 35 | GREEN | 6 | No |
 | INXUSDT | 11 | RED | 4 | No |
 | IOSTUSDT | 20 | GREEN | 16 | No |
@@ -395,140 +394,140 @@ Each eligible symbol is checked up to five separate times. Every check uses the 
 | IOUSDT | 15 | RED | 7 | No |
 | IRYSUSDT | 59 | RED | 7 | No |
 | JASMYUSDT | 68 | GREEN | 0 | No |
-| JCTUSDT | 81 | GREEN | 7 | No |
+| JCTUSDT | 81 | GREEN | 9 | No |
 | JIOUSDT | 1 | GREEN | 6 | No |
-| JOEUSDT | 44 | RED | 5 | No |
+| JOEUSDT | 45 | RED | 5 | No |
 | JSTUSDT | 55 | GREEN | 11 | No |
-| JTOUSDT | 86 | RED | 15 | No |
-| JUPUSDT | 86 | GREEN | 11 | No |
-| KAIAUSDT | 74 | GREEN | 2 | No |
-| KAITOUSDT | 67 | GREEN | 13 | No |
-| KASUSDT | 86 | GREEN | 8 | No |
+| JTOUSDT | 86 | RED | 13 | No |
+| JUPUSDT | 86 | GREEN | 10 | No |
+| KAIAUSDT | 74 | RED | 3 | No |
+| KAITOUSDT | 66 | GREEN | 13 | No |
+| KASUSDT | 86 | GREEN | 9 | No |
 | KATUSDT | 26 | GREEN | 12 | No |
 | KAVAUSDT | 58 | GREEN | 5 | No |
 | KBFGUSDT | 10 | RED | 2 | No |
 | KERNELUSDT | 7 | GREEN | 3 | No |
-| KGENUSDT | 34 | GREEN | 3 | No |
+| KGENUSDT | 35 | GREEN | 3 | No |
 | KITEUSDT | 74 | RED | 4 | No |
 | KMNOUSDT | 20 | RED | 4 | No |
 | KUAISHOUUSDT | 10 | RED | 8 | No |
-| LABUSDT | 82 | GREEN | 8 | No |
+| LABUSDT | 81 | GREEN | 8 | No |
 | LAUSDT | 21 | GREEN | 13 | No |
 | LAYERUSDT | 15 | GREEN | 13 | No |
 | LDOUSDT | 86 | RED | 4 | No |
 | LINEAUSDT | 23 | RED | 7 | No |
-| LINKUSDT | 86 | RED | 26 | No |
-| LISTAUSDT | 61 | RED | 3 | No |
-| LITUSDT | 86 | RED | 15 | No |
+| LINKUSDT | 86 | GREEN | 26 | No |
+| LISTAUSDT | 62 | RED | 3 | No |
+| LITUSDT | 86 | RED | 11 | No |
 | LPTUSDT | 36 | RED | 2 | No |
 | LQTYUSDT | 4 | GREEN | 2 | No |
 | LSKUSDT | 74 | GREEN | 2 | No |
-| LTCUSDT | 86 | GREEN | 20 | No |
+| LTCUSDT | 86 | GREEN | 19 | No |
 | LUMIAUSDT | 49 | RED | 9 | No |
 | LUNAUSDT | 20 | GREEN | 9 | No |
-| LUNCUSDT | 22 | GREEN | 13 | No |
-| LYNUSDT | 16 | GREEN | 31 | No |
-| MAGICUSDT | 44 | RED | 6 | No |
-| MAGMAUSDT | 78 | RED | 8 | No |
+| LUNCUSDT | 21 | GREEN | 13 | No |
+| LYNUSDT | 15 | GREEN | 31 | No |
+| MAGICUSDT | 45 | GREEN | 4 | No |
+| MAGMAUSDT | 78 | RED | 9 | No |
 | MANTAUSDT | 10 | RED | 11 | No |
-| MANTRAUSDT | 74 | GREEN | 5 | No |
-| MARSCOINUSDT | 86 | RED | 4 | No |
+| MANTRAUSDT | 73 | GREEN | 5 | No |
+| MARSCOINUSDT | 86 | GREEN | 4 | No |
 | MASKUSDT | 2 | GREEN | 4 | No |
 | MAVUSDT | 10 | GREEN | 0 | No |
-| MEGAUSDT | 67 | RED | 9 | No |
-| MEMEUSDT | 70 | RED | 12 | No |
+| MEGAUSDT | 66 | RED | 9 | No |
+| MEMEUSDT | 69 | RED | 12 | No |
 | MERLUSDT | 15 | GREEN | 10 | No |
 | METISUSDT | 2 | GREEN | 6 | No |
 | METUSDT | 63 | GREEN | 15 | No |
-| MEUSDT | 33 | RED | 30 | No |
+| MEUSDT | 33 | GREEN | 29 | No |
 | MEWUSDT | 10 | RED | 10 | No |
 | MINAUSDT | 32 | RED | 6 | No |
 | MIRAUSDT | 48 | RED | 14 | No |
-| MMTUSDT | 86 | GREEN | 23 | No |
-| MOCAUSDT | 9 | GREEN | 3 | No |
-| MONUSDT | 87 | GREEN | 12 | No |
+| MMTUSDT | 86 | GREEN | 21 | No |
+| MOCAUSDT | 10 | GREEN | 3 | No |
+| MONUSDT | 87 | GREEN | 13 | No |
 | MOODENGUSDT | 25 | GREEN | 12 | No |
-| MORPHOUSDT | 87 | GREEN | 7 | No |
-| MOVEUSDT | 34 | GREEN | 29 | No |
-| MOVRUSDT | 18 | RED | 20 | No |
+| MORPHOUSDT | 87 | GREEN | 8 | No |
+| MOVEUSDT | 34 | RED | 30 | No |
+| MOVRUSDT | 17 | RED | 20 | No |
 | MUBARAKUSDT | 83 | RED | 6 | No |
 | MUSDT | 49 | RED | 9 | No |
-| MYXUSDT | 32 | GREEN | 5 | No |
-| NAORISUSDT | 57 | GREEN | 7 | No |
-| NEARUSDT | 86 | GREEN | 29 | No |
+| MYXUSDT | 31 | GREEN | 5 | No |
+| NAORISUSDT | 56 | GREEN | 7 | No |
+| NEARUSDT | 86 | GREEN | 31 | No |
 | NEIROCTOUSDT | 10 | RED | 13 | No |
-| NEMUSDT | 57 | RED | 3 | No |
+| NEMUSDT | 56 | RED | 3 | No |
 | NEOUSDT | 25 | GREEN | 6 | No |
-| NIGHTUSDT | 83 | GREEN | 8 | No |
+| NIGHTUSDT | 83 | RED | 9 | No |
 | NILUSDT | 13 | GREEN | 18 | No |
 | NMRUSDT | 36 | GREEN | 8 | No |
-| NOTUSDT | 58 | GREEN | 15 | No |
+| NOTUSDT | 59 | GREEN | 16 | No |
 | NTSKUSDT | 28 | GREEN | 7 | No |
-| OGNUSDT | 9 | GREEN | 2 | No |
+| OGNUSDT | 10 | GREEN | 2 | No |
 | OGUSDT | 15 | GREEN | 6 | No |
-| ONDOUSDT | 86 | RED | 23 | No |
-| ONEUSDT | 24 | GREEN | 32 | No |
-| ONGUSDT | 9 | RED | 15 | No |
+| ONDOUSDT | 86 | RED | 20 | No |
+| ONEUSDT | 23 | GREEN | 32 | No |
+| ONGUSDT | 8 | RED | 15 | No |
 | OPGUSDT | 85 | RED | 8 | No |
 | OPNUSDT | 2 | RED | 12 | No |
-| OPUSDT | 86 | RED | 26 | No |
-| ORCAUSDT | 14 | GREEN | 6 | No |
-| ORDERUSDT | 21 | GREEN | 1 | No |
-| ORDIUSDT | 72 | RED | 13 | No |
+| OPUSDT | 86 | GREEN | 25 | No |
+| ORCAUSDT | 15 | GREEN | 6 | No |
+| ORDERUSDT | 22 | RED | 1 | No |
+| ORDIUSDT | 71 | RED | 13 | No |
 | OUSDT | 86 | GREEN | 27 | Yes |
-| PARTIUSDT | 59 | GREEN | 0 | No |
+| PARTIUSDT | 58 | GREEN | 0 | No |
 | PBRUSDT | 22 | GREEN | 4 | No |
-| PENDLEUSDT | 84 | RED | 14 | No |
-| PENGUUSDT | 86 | GREEN | 20 | No |
-| PEOPLEUSDT | 47 | GREEN | 5 | No |
-| PEPEUSDT | 86 | RED | 33 | Yes |
-| PHAUSDT | 34 | GREEN | 6 | No |
-| PIEVERSEUSDT | 86 | RED | 32 | No |
-| PIPPINUSDT | 13 | RED | 14 | No |
-| PIUSDT | 86 | RED | 14 | No |
-| PIXELUSDT | 23 | RED | 20 | No |
-| PLUMEUSDT | 60 | RED | 9 | No |
+| PENDLEUSDT | 84 | GREEN | 14 | No |
+| PENGUUSDT | 86 | GREEN | 19 | No |
+| PEOPLEUSDT | 46 | GREEN | 5 | No |
+| PEPEUSDT | 86 | RED | 31 | Yes |
+| PHAUSDT | 35 | GREEN | 5 | No |
+| PIEVERSEUSDT | 86 | RED | 33 | No |
+| PIPPINUSDT | 12 | RED | 14 | No |
+| PIUSDT | 86 | RED | 16 | No |
+| PIXELUSDT | 24 | RED | 20 | No |
+| PLUMEUSDT | 59 | RED | 9 | No |
 | PNUTUSDT | 16 | RED | 28 | No |
 | POLUSDT | 83 | GREEN | 9 | No |
 | POLYXUSDT | 20 | RED | 13 | No |
-| PONSUSDT | 86 | GREEN | 26 | No |
-| POPCATUSDT | 7 | RED | 28 | No |
+| PONSUSDT | 86 | GREEN | 28 | No |
+| POPCATUSDT | 6 | RED | 28 | No |
 | POWERUSDT | 90 | GREEN | 27 | No |
-| POWRUSDT | 19 | GREEN | 11 | No |
-| PRLUSDT | 21 | RED | 3 | No |
-| PROMUSDT | 84 | GREEN | 5 | No |
-| PROSUSDT | 69 | GREEN | 6 | No |
+| POWRUSDT | 20 | GREEN | 10 | No |
+| PRLUSDT | 22 | RED | 3 | No |
+| PROMUSDT | 84 | RED | 6 | No |
+| PROSUSDT | 68 | GREEN | 6 | No |
 | PROVEUSDT | 17 | GREEN | 1 | No |
-| PUMPUSDT | 86 | GREEN | 25 | No |
-| PYTHUSDT | 86 | GREEN | 7 | No |
-| QNTUSDT | 86 | GREEN | 11 | No |
-| QUSDT | 61 | GREEN | 12 | No |
-| RAREUSDT | 22 | RED | 4 | No |
-| RAVEUSDT | 71 | RED | 12 | No |
+| PUMPUSDT | 86 | GREEN | 24 | No |
+| PYTHUSDT | 86 | RED | 8 | No |
+| QNTUSDT | 86 | GREEN | 10 | No |
+| QUSDT | 60 | GREEN | 12 | No |
+| RAREUSDT | 21 | RED | 4 | No |
+| RAVEUSDT | 70 | RED | 12 | No |
 | RAYUSDT | 87 | RED | 8 | No |
-| RECALLUSDT | 26 | GREEN | 9 | No |
+| RECALLUSDT | 27 | GREEN | 9 | No |
 | REDUSDT | 35 | RED | 3 | No |
-| RENDERUSDT | 86 | RED | 11 | No |
-| RESOLVUSDT | 63 | GREEN | 2 | No |
+| RENDERUSDT | 86 | RED | 12 | No |
+| RESOLVUSDT | 64 | GREEN | 3 | No |
 | REUSDT | 51 | RED | 1 | No |
 | REZUSDT | 25 | GREEN | 15 | No |
-| RIVERUSDT | 86 | RED | 30 | No |
-| ROBOUSDT | 49 | RED | 8 | No |
-| RUNEUSDT | 87 | GREEN | 10 | No |
-| RVNUSDT | 34 | GREEN | 4 | No |
-| SAHARAUSDT | 32 | RED | 10 | No |
-| SANDUSDT | 86 | GREEN | 12 | No |
+| RIVERUSDT | 86 | RED | 32 | No |
+| ROBOUSDT | 50 | RED | 8 | No |
+| RUNEUSDT | 87 | GREEN | 9 | No |
+| RVNUSDT | 35 | GREEN | 5 | No |
+| SAHARAUSDT | 32 | GREEN | 9 | No |
+| SANDUSDT | 86 | RED | 12 | No |
 | SANTOSUSDT | 2 | GREEN | 3 | No |
-| SAPIENUSDT | 78 | GREEN | 9 | No |
+| SAPIENUSDT | 79 | GREEN | 11 | No |
 | SEIUSDT | 86 | GREEN | 3 | No |
-| SENTUSDT | 79 | RED | 11 | No |
-| SHELLUSDT | 54 | RED | 7 | No |
-| SHIBUSDT | 86 | RED | 17 | No |
-| SIRENUSDT | 70 | RED | 5 | No |
+| SENTUSDT | 80 | RED | 10 | No |
+| SHELLUSDT | 55 | RED | 7 | No |
+| SHIBUSDT | 86 | RED | 15 | No |
+| SIRENUSDT | 70 | GREEN | 4 | No |
 | SKLUSDT | 2 | GREEN | 5 | No |
 | SKRUSDT | 25 | RED | 6 | No |
-| SKYAIUSDT | 88 | RED | 38 | No |
-| SKYUSDT | 79 | GREEN | 8 | No |
+| SKYAIUSDT | 88 | RED | 37 | No |
+| SKYUSDT | 80 | GREEN | 8 | No |
 | SLXUSDT | 12 | GREEN | 10 | No |
 | SNXUSDT | 5 | GREEN | 7 | No |
 | SOLUSDT | 86 | GREEN | 30 | No |
@@ -536,109 +535,109 @@ Each eligible symbol is checked up to five separate times. Every check uses the 
 | SONICUSDT | 17 | GREEN | 6 | No |
 | SOONUSDT | 48 | GREEN | 5 | No |
 | SOPHUSDT | 7 | RED | 8 | No |
-| SPACEUSDT | 40 | RED | 4 | No |
-| SPKUSDT | 56 | GREEN | 8 | No |
-| SPXUSDT | 34 | GREEN | 3 | No |
+| SPACEUSDT | 39 | RED | 4 | No |
+| SPKUSDT | 55 | GREEN | 8 | No |
+| SPXUSDT | 35 | GREEN | 3 | No |
 | SQDUSDT | 21 | RED | 5 | No |
-| SSVUSDT | 19 | GREEN | 8 | No |
-| STABLEUSDT | 18 | GREEN | 17 | No |
-| STONKUSDT | 75 | RED | 5 | No |
+| SSVUSDT | 18 | GREEN | 8 | No |
+| STABLEUSDT | 17 | GREEN | 17 | No |
+| STONKUSDT | 74 | RED | 5 | No |
 | STOUSDT | 10 | GREEN | 9 | No |
-| STRKUSDT | 86 | RED | 31 | Yes |
-| STXUSDT | 86 | GREEN | 6 | No |
-| SUIUSDT | 86 | RED | 27 | No |
-| SUPERUSDT | 14 | GREEN | 13 | No |
-| SUSDT | 25 | GREEN | 21 | No |
-| SUSHIUSDT | 27 | RED | 8 | No |
+| STRKUSDT | 86 | RED | 29 | Yes |
+| STXUSDT | 86 | RED | 8 | No |
+| SUIUSDT | 86 | GREEN | 27 | No |
+| SUPERUSDT | 15 | GREEN | 14 | No |
+| SUSDT | 24 | GREEN | 21 | No |
+| SUSHIUSDT | 26 | RED | 8 | No |
 | SYNUSDT | 61 | GREEN | 11 | No |
 | SYRUPUSDT | 36 | GREEN | 3 | No |
-| TAGUSDT | 72 | GREEN | 5 | No |
+| TAGUSDT | 71 | GREEN | 5 | No |
 | TAIKOUSDT | 34 | GREEN | 6 | No |
-| TAOUSDT | 86 | GREEN | 29 | No |
+| TAOUSDT | 86 | GREEN | 30 | No |
 | THETAUSDT | 28 | GREEN | 9 | No |
 | THEUSDT | 6 | RED | 14 | No |
-| TIAUSDT | 86 | RED | 11 | No |
+| TIAUSDT | 86 | RED | 10 | No |
 | TLMUSDT | 27 | RED | 9 | No |
-| TNSRUSDT | 33 | GREEN | 9 | No |
+| TNSRUSDT | 34 | GREEN | 8 | No |
 | TOSHIUSDT | 15 | RED | 3 | No |
-| TOWNSUSDT | 36 | GREEN | 1 | No |
-| TRBUSDT | 70 | RED | 7 | No |
+| TOWNSUSDT | 37 | GREEN | 1 | No |
+| TRBUSDT | 69 | RED | 7 | No |
 | TREEUSDT | 6 | GREEN | 20 | No |
 | TRIAUSDT | 20 | RED | 7 | No |
 | TRUMPUSDT | 86 | GREEN | 21 | No |
-| TRUSTUSDT | 73 | RED | 16 | No |
-| TRXUSDT | 86 | RED | 8 | No |
+| TRUSTUSDT | 74 | RED | 13 | No |
+| TRXUSDT | 86 | RED | 6 | No |
 | TSTOCKUSDT | 2 | RED | 3 | No |
-| TUSDT | 9 | RED | 12 | No |
-| TUTUSDT | 17 | RED | 5 | No |
+| TUSDT | 10 | GREEN | 10 | No |
+| TUTUSDT | 16 | RED | 5 | No |
 | UAIUSDT | 68 | GREEN | 2 | No |
-| UBUSDT | 58 | GREEN | 13 | No |
+| UBUSDT | 57 | GREEN | 13 | No |
 | UMAUSDT | 21 | RED | 9 | No |
-| UNITASUSDT | 84 | GREEN | 8 | No |
+| UNITASUSDT | 85 | GREEN | 8 | No |
 | UNIUSDT | 86 | GREEN | 28 | No |
-| USDBRLUSDT | 17 | RED | 4 | No |
+| USDBRLUSDT | 16 | RED | 4 | No |
 | USDJPYUSDT | 18 | RED | 3 | No |
-| USELESSUSDT | 86 | GREEN | 21 | No |
+| USELESSUSDT | 86 | RED | 21 | No |
 | USUALUSDT | 25 | RED | 7 | No |
 | USUSDT | 9 | GREEN | 7 | No |
 | VANAUSDT | 76 | GREEN | 5 | No |
-| VELVETUSDT | 35 | RED | 10 | No |
+| VELVETUSDT | 34 | RED | 10 | No |
 | VETUSDT | 57 | RED | 11 | No |
-| VIRTUALUSDT | 86 | GREEN | 4 | No |
+| VIRTUALUSDT | 86 | RED | 6 | No |
 | VTHOUSDT | 30 | RED | 7 | No |
-| VVVUSDT | 86 | RED | 15 | No |
+| VVVUSDT | 86 | RED | 16 | No |
 | WAXPUSDT | 11 | RED | 5 | No |
 | WCTUSDT | 5 | GREEN | 6 | No |
-| WETUSDT | 47 | GREEN | 4 | No |
+| WETUSDT | 48 | GREEN | 5 | No |
 | WIFUSDT | 86 | GREEN | 10 | No |
-| WLDUSDT | 86 | RED | 22 | No |
+| WLDUSDT | 86 | RED | 21 | No |
 | WLFIUSDT | 86 | RED | 4 | No |
 | WOOUSDT | 51 | RED | 18 | No |
-| WUSDT | 70 | GREEN | 29 | No |
-| XANUSDT | 45 | GREEN | 5 | No |
+| WUSDT | 70 | GREEN | 30 | No |
+| XANUSDT | 44 | GREEN | 5 | No |
 | XLMUSDT | 86 | RED | 25 | No |
 | XMRUSDT | 86 | RED | 24 | No |
 | XPINUSDT | 21 | GREEN | 12 | No |
-| XPLUSDT | 86 | GREEN | 14 | No |
-| XRPUSDT | 86 | GREEN | 26 | No |
+| XPLUSDT | 86 | GREEN | 16 | No |
+| XRPUSDT | 86 | GREEN | 27 | No |
 | XTZUSDT | 36 | RED | 18 | No |
 | XVGUSDT | 25 | RED | 5 | No |
 | YBUSDT | 5 | RED | 31 | No |
 | ZAMAUSDT | 62 | GREEN | 21 | No |
-| ZBTUSDT | 33 | RED | 2 | No |
-| ZECUSDT | 86 | GREEN | 35 | No |
-| ZENUSDT | 71 | GREEN | 6 | No |
+| ZBTUSDT | 34 | RED | 2 | No |
+| ZECUSDT | 86 | GREEN | 36 | No |
+| ZENUSDT | 70 | GREEN | 6 | No |
 | ZESTUSDT | 43 | RED | 10 | No |
-| ZETAUSDT | 90 | RED | 5 | No |
-| ZILUSDT | 49 | GREEN | 13 | No |
-| ZKCUSDT | 24 | GREEN | 3 | No |
+| ZETAUSDT | 91 | RED | 5 | No |
+| ZILUSDT | 50 | GREEN | 13 | No |
+| ZKCUSDT | 25 | RED | 4 | No |
 | ZKPUSDT | 13 | RED | 2 | No |
-| ZKUSDT | 87 | RED | 9 | No |
+| ZKUSDT | 87 | RED | 11 | No |
 | ZORAUSDT | 11 | RED | 2 | No |
-| ZROUSDT | 86 | RED | 13 | No |
+| ZROUSDT | 86 | GREEN | 13 | No |
 | 牛来USDT | 83 | RED | 6 | No |
-| 龙虾USDT | 83 | RED | 14 | Yes |
+| 龙虾USDT | 83 | GREEN | 14 | Yes |
 
 ## Bitget futures-turnover activity-group coverage
 
 | Group | Watchlist candidates | Observation rows |
 |---|---:|---:|
-| Under $1m 24h futures turnover | 50 | 4617 |
+| Under $1m 24h futures turnover | 50 | 4620 |
 | $1m–$10m 24h futures turnover | 50 | 5000 |
 | $10m–$100m 24h futures turnover | 12 | 1200 |
-| $100m+ 24h futures turnover | 2 | 296 |
+| $100m+ 24h futures turnover | 2 | 295 |
 
 ## Profit-versus-loss summary (hypothetical book-walk outcomes)
 
-- Positive outcomes: 4117; negative outcomes: 17539; flat: 0
-- Win rate among scored outcomes: 19.0%
-- Gross positive outcomes: 8054.907538 USDT
-- Gross negative outcomes: 44872.480436 USDT
-- Total estimated net after trading fees: -36817.572898 USDT
+- Positive outcomes: 4128; negative outcomes: 17430; flat: 0
+- Win rate among scored outcomes: 19.1%
+- Gross positive outcomes: 8018.672410 USDT
+- Gross negative outcomes: 44637.918472 USDT
+- Total estimated net after trading fees: -36619.246062 USDT
 - Profit factor (gross gains / gross losses): 0.180
-- Average winning outcome: 1.956499 USDT
-- Average losing outcome: -2.558440 USDT
-- Mean estimated net result: -30.42 bps
+- Average winning outcome: 1.942508 USDT
+- Average losing outcome: -2.560982 USDT
+- Mean estimated net result: -30.39 bps
 
 These estimates walk the visible entry book and a later visible exit book, deducting the authenticated account-specific Bitget taker fee when available, otherwise instrument metadata; missing fees are not assumed to be zero. They are not executable fills and may omit queue position, latency, hidden liquidity, book changes between snapshots and funding. The same signal is evaluated at multiple sizes and horizons, so these rows are correlated and must not be treated as independent trades. A completed simulation is not proof of profitability.
 
@@ -648,9 +647,9 @@ These estimates walk the visible entry book and a later visible exit book, deduc
 
 | Strategy | Outcomes | Positive | Negative | Mean estimated net (bps) |
 |---|---:|---:|---:|---:|
-| breakdown | 3933 | 794 | 3139 | -25.60 |
-| breakout | 3039 | 422 | 2617 | -36.20 |
-| ema_volume | 14684 | 2901 | 11783 | -30.51 |
+| breakdown | 3888 | 802 | 3086 | -25.58 |
+| breakout | 3072 | 425 | 2647 | -36.33 |
+| ema_volume | 14598 | 2901 | 11697 | -30.42 |
 
 ## Legacy Trader discussion records
 
