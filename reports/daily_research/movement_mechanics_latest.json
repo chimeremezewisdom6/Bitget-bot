@@ -1,23 +1,23 @@
 {
   "events": {
     "observations": 2907,
-    "with_forward_outcome": 2874,
+    "with_forward_outcome": 2888,
     "median_forward_10m_directional_return_pct": -0.072306,
-    "positive_forward_rate_pct": 44.85,
+    "positive_forward_rate_pct": 44.77,
     "taker_aligned": {
-      "count": 1387,
-      "median_forward_return_pct": -0.07384,
-      "positive_forward_rate_pct": 45.28
+      "count": 1395,
+      "median_forward_return_pct": -0.070771,
+      "positive_forward_rate_pct": 45.3
     },
     "opposing_book_depth_withdrawal_15pct": {
-      "count": 853,
-      "median_forward_return_pct": -0.07384,
-      "positive_forward_rate_pct": 44.2
+      "count": 855,
+      "median_forward_return_pct": -0.08058,
+      "positive_forward_rate_pct": 43.98
     },
     "open_interest_increased": {
-      "count": 972,
-      "median_forward_return_pct": -0.100757,
-      "positive_forward_rate_pct": 45.06
+      "count": 974,
+      "median_forward_return_pct": -0.107032,
+      "positive_forward_rate_pct": 44.87
     },
     "aligned_liquidations_present": {
       "count": 0,
@@ -25,30 +25,30 @@
       "positive_forward_rate_pct": null
     },
     "two_or_more_fuels": {
-      "count": 889,
-      "median_forward_return_pct": -0.098522,
-      "positive_forward_rate_pct": 44.54
+      "count": 891,
+      "median_forward_return_pct": -0.100402,
+      "positive_forward_rate_pct": 44.44
     }
   },
   "controls": {
-    "observations": 9647,
-    "with_forward_outcome": 9538,
+    "observations": 9643,
+    "with_forward_outcome": 9584,
     "median_forward_10m_directional_return_pct": 0.0,
-    "positive_forward_rate_pct": 48.02,
+    "positive_forward_rate_pct": 48.06,
     "taker_aligned": {
-      "count": 4528,
-      "median_forward_return_pct": -0.0,
-      "positive_forward_rate_pct": 49.32
+      "count": 4554,
+      "median_forward_return_pct": 0.0,
+      "positive_forward_rate_pct": 49.43
     },
     "opposing_book_depth_withdrawal_15pct": {
-      "count": 1997,
+      "count": 2012,
       "median_forward_return_pct": -0.0,
-      "positive_forward_rate_pct": 47.42
+      "positive_forward_rate_pct": 47.56
     },
     "open_interest_increased": {
-      "count": 960,
+      "count": 970,
       "median_forward_return_pct": 0.0,
-      "positive_forward_rate_pct": 48.33
+      "positive_forward_rate_pct": 48.25
     },
     "aligned_liquidations_present": {
       "count": 0,
@@ -56,78 +56,12 @@
       "positive_forward_rate_pct": null
     },
     "two_or_more_fuels": {
-      "count": 1385,
-      "median_forward_return_pct": -0.0,
-      "positive_forward_rate_pct": 49.1
+      "count": 1396,
+      "median_forward_return_pct": 0.0,
+      "positive_forward_rate_pct": 49.28
     }
   },
   "event_rows": [
-    {
-      "symbol": "IDOLUSDT",
-      "timestamp_ms": 1798361456724,
-      "direction": "LONG",
-      "move_5m_pct": 1.5628157628831296,
-      "turnover_5m_usdt": 65535.08683,
-      "taker_imbalance": 0.3830361289761369,
-      "taker_fill_count": 100,
-      "fill_sample_span_seconds": 6.057,
-      "fill_newest_age_seconds": -2.414,
-      "spread_bps": 17.054212718507088,
-      "opposing_depth_change_pct": 9.02274816506765,
-      "oi_change_pct_since_previous_sample": 0.04008463564111331,
-      "aligned_liquidation_usdt": 0.0,
-      "features": {
-        "taker_aligned": true,
-        "opposing_book_depth_withdrawal_15pct": false,
-        "open_interest_increased": false,
-        "aligned_liquidations_present": false
-      },
-      "forward_10m_return_pct": 0.4775485839357829
-    },
-    {
-      "symbol": "IDOLUSDT",
-      "timestamp_ms": 1798361755881,
-      "direction": "LONG",
-      "move_5m_pct": 1.6714200437752957,
-      "turnover_5m_usdt": 61167.206479,
-      "taker_imbalance": -0.8999333877618975,
-      "taker_fill_count": 100,
-      "fill_sample_span_seconds": 30.2,
-      "fill_newest_age_seconds": 2.473,
-      "spread_bps": 18.815917606087606,
-      "opposing_depth_change_pct": -10.644601614603,
-      "oi_change_pct_since_previous_sample": 0.0794504729718426,
-      "aligned_liquidation_usdt": 0.0,
-      "features": {
-        "taker_aligned": false,
-        "opposing_book_depth_withdrawal_15pct": false,
-        "open_interest_increased": false,
-        "aligned_liquidations_present": false
-      },
-      "forward_10m_return_pct": -1.7091786809315668
-    },
-    {
-      "symbol": "IDOLUSDT",
-      "timestamp_ms": 1798362955246,
-      "direction": "LONG",
-      "move_5m_pct": 1.0123064708217555,
-      "turnover_5m_usdt": 3272.79072,
-      "taker_imbalance": 0.33873862655714043,
-      "taker_fill_count": 100,
-      "fill_sample_span_seconds": 390.93,
-      "fill_newest_age_seconds": -1.975,
-      "spread_bps": 10.136184543953366,
-      "opposing_depth_change_pct": -3.1638264162823337,
-      "oi_change_pct_since_previous_sample": -0.022405716734363867,
-      "aligned_liquidation_usdt": 0.0,
-      "features": {
-        "taker_aligned": true,
-        "opposing_book_depth_withdrawal_15pct": false,
-        "open_interest_increased": false,
-        "aligned_liquidations_present": false
-      },
-      "forward_10m_return_pct": -0.6189821182943533
-    },
     {
       "symbol": "IDOLUSDT",
       "timestamp_ms": 1798363542193,
@@ -1556,7 +1490,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": 0.5584569472483203
     },
     {
       "symbol": "PIEVERSEUSDT",
@@ -1578,7 +1512,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": 0.08823638615211848
     },
     {
       "symbol": "POWERUSDT",
@@ -2898,7 +2832,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.037537537537546406
     },
     {
       "symbol": "PIXELUSDT",
@@ -2916,6 +2850,28 @@
       "aligned_liquidation_usdt": 0.0,
       "features": {
         "taker_aligned": true,
+        "opposing_book_depth_withdrawal_15pct": false,
+        "open_interest_increased": false,
+        "aligned_liquidations_present": false
+      },
+      "forward_10m_return_pct": -0.037537537537546406
+    },
+    {
+      "symbol": "PIXELUSDT",
+      "timestamp_ms": 1798380062644,
+      "direction": "SHORT",
+      "move_5m_pct": -0.708426547352714,
+      "turnover_5m_usdt": 416.112351,
+      "taker_imbalance": 0.6109281275057395,
+      "taker_fill_count": 100,
+      "fill_sample_span_seconds": 1466.753,
+      "fill_newest_age_seconds": 148.539,
+      "spread_bps": 26.35046113307006,
+      "opposing_depth_change_pct": 25.55588538897833,
+      "oi_change_pct_since_previous_sample": 0.0842061805611749,
+      "aligned_liquidation_usdt": 0.0,
+      "features": {
+        "taker_aligned": false,
         "opposing_book_depth_withdrawal_15pct": false,
         "open_interest_increased": false,
         "aligned_liquidations_present": false
@@ -4150,6 +4106,28 @@
         "taker_aligned": false,
         "opposing_book_depth_withdrawal_15pct": false,
         "open_interest_increased": true,
+        "aligned_liquidations_present": false
+      },
+      "forward_10m_return_pct": -0.15050526768436434
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "timestamp_ms": 1798380062644,
+      "direction": "SHORT",
+      "move_5m_pct": -0.5763073639274308,
+      "turnover_5m_usdt": 34331.348719,
+      "taker_imbalance": 0.2700709940221871,
+      "taker_fill_count": 100,
+      "fill_sample_span_seconds": 23.731,
+      "fill_newest_age_seconds": 4.989,
+      "spread_bps": 10.723860589811895,
+      "opposing_depth_change_pct": -14.535892985726417,
+      "oi_change_pct_since_previous_sample": -1.612297743233393,
+      "aligned_liquidation_usdt": 0.0,
+      "features": {
+        "taker_aligned": false,
+        "opposing_book_depth_withdrawal_15pct": false,
+        "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
       "forward_10m_return_pct": null
@@ -5692,7 +5670,7 @@
         "open_interest_increased": true,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.8695652173913104
     },
     {
       "symbol": "DYMUSDT",
@@ -5714,7 +5692,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.8695652173913104
     },
     {
       "symbol": "FETUSDT",
@@ -7408,7 +7386,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.317334391114632
     },
     {
       "symbol": "MAGMAUSDT",
@@ -8929,6 +8907,28 @@
       "forward_10m_return_pct": 0.4689042448173808
     },
     {
+      "symbol": "MAGMAUSDT",
+      "timestamp_ms": 1798380062644,
+      "direction": "SHORT",
+      "move_5m_pct": -0.9636834121531157,
+      "turnover_5m_usdt": 294404.85332,
+      "taker_imbalance": 0.9181549940820288,
+      "taker_fill_count": 100,
+      "fill_sample_span_seconds": 6.481,
+      "fill_newest_age_seconds": -0.591,
+      "spread_bps": 10.137304152915736,
+      "opposing_depth_change_pct": 109.9961645518137,
+      "oi_change_pct_since_previous_sample": 1.0511669094350085,
+      "aligned_liquidation_usdt": 0.0,
+      "features": {
+        "taker_aligned": false,
+        "opposing_book_depth_withdrawal_15pct": false,
+        "open_interest_increased": true,
+        "aligned_liquidations_present": false
+      },
+      "forward_10m_return_pct": null
+    },
+    {
       "symbol": "BLESSUSDT",
       "timestamp_ms": 1798345259740,
       "direction": "LONG",
@@ -10202,7 +10202,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.5357290035440498
     },
     {
       "symbol": "BLESSUSDT",
@@ -10224,7 +10224,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.5357290035440498
     },
     {
       "symbol": "PROMUSDT",
@@ -11064,72 +11064,6 @@
     }
   ],
   "control_rows": [
-    {
-      "symbol": "PIEVERSEUSDT",
-      "timestamp_ms": 1798321566613,
-      "direction": "LONG",
-      "move_5m_pct": 0.07794425968767893,
-      "turnover_5m_usdt": 3385.3251299999997,
-      "taker_imbalance": -0.5002709109889851,
-      "taker_fill_count": 100,
-      "fill_sample_span_seconds": 486.101,
-      "fill_newest_age_seconds": -0.803,
-      "spread_bps": 3.9079486093468447,
-      "opposing_depth_change_pct": -10.292286808735241,
-      "oi_change_pct_since_previous_sample": 0.009406274978029927,
-      "aligned_liquidation_usdt": 0.0,
-      "features": {
-        "taker_aligned": false,
-        "opposing_book_depth_withdrawal_15pct": false,
-        "open_interest_increased": false,
-        "aligned_liquidations_present": false
-      },
-      "forward_10m_return_pct": -0.19798225157968696
-    },
-    {
-      "symbol": "PIEVERSEUSDT",
-      "timestamp_ms": 1798321865884,
-      "direction": "SHORT",
-      "move_5m_pct": -0.017834205102396083,
-      "turnover_5m_usdt": 6221.5039,
-      "taker_imbalance": -0.5879179172531638,
-      "taker_fill_count": 100,
-      "fill_sample_span_seconds": 527.003,
-      "fill_newest_age_seconds": 2.133,
-      "spread_bps": 4.879415193053022,
-      "opposing_depth_change_pct": 0.23057731941822368,
-      "oi_change_pct_since_previous_sample": -0.027034589149865784,
-      "aligned_liquidation_usdt": 0.0,
-      "features": {
-        "taker_aligned": true,
-        "opposing_book_depth_withdrawal_15pct": false,
-        "open_interest_increased": false,
-        "aligned_liquidations_present": false
-      },
-      "forward_10m_return_pct": -0.0
-    },
-    {
-      "symbol": "PIEVERSEUSDT",
-      "timestamp_ms": 1798322147551,
-      "direction": "SHORT",
-      "move_5m_pct": -0.0022619214570585022,
-      "turnover_5m_usdt": 6711.50878,
-      "taker_imbalance": -0.5060546359056557,
-      "taker_fill_count": 100,
-      "fill_sample_span_seconds": 707.115,
-      "fill_newest_age_seconds": 48.528,
-      "spread_bps": 4.983147899830124,
-      "opposing_depth_change_pct": -12.763132816622335,
-      "oi_change_pct_since_previous_sample": -0.0055785737383406975,
-      "aligned_liquidation_usdt": 0.0,
-      "features": {
-        "taker_aligned": true,
-        "opposing_book_depth_withdrawal_15pct": false,
-        "open_interest_increased": false,
-        "aligned_liquidations_present": false
-      },
-      "forward_10m_return_pct": -0.6073396487608962
-    },
     {
       "symbol": "PIEVERSEUSDT",
       "timestamp_ms": 1798323355928,
@@ -15176,7 +15110,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.36835125976131255
     },
     {
       "symbol": "POWERUSDT",
@@ -15194,6 +15128,28 @@
       "aligned_liquidation_usdt": 0.0,
       "features": {
         "taker_aligned": true,
+        "opposing_book_depth_withdrawal_15pct": false,
+        "open_interest_increased": false,
+        "aligned_liquidations_present": false
+      },
+      "forward_10m_return_pct": -0.36835125976131255
+    },
+    {
+      "symbol": "POWERUSDT",
+      "timestamp_ms": 1798380062644,
+      "direction": "SHORT",
+      "move_5m_pct": -0.03695764653706135,
+      "turnover_5m_usdt": 593.57525,
+      "taker_imbalance": 0.16975238876953952,
+      "taker_fill_count": 100,
+      "fill_sample_span_seconds": 487.327,
+      "fill_newest_age_seconds": 1.973,
+      "spread_bps": 5.913660555883851,
+      "opposing_depth_change_pct": 15.904379980749583,
+      "oi_change_pct_since_previous_sample": -0.1593548450042337,
+      "aligned_liquidation_usdt": 0.0,
+      "features": {
+        "taker_aligned": false,
         "opposing_book_depth_withdrawal_15pct": false,
         "open_interest_increased": false,
         "aligned_liquidations_present": false
@@ -16848,7 +16804,7 @@
         "open_interest_increased": true,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.12897678417884695
     },
     {
       "symbol": "DYMUSDT",
@@ -17721,6 +17677,28 @@
       "spread_bps": 21.929824561402615,
       "opposing_depth_change_pct": -9.441309522675677,
       "oi_change_pct_since_previous_sample": 3.0219562056190696,
+      "aligned_liquidation_usdt": 0.0,
+      "features": {
+        "taker_aligned": false,
+        "opposing_book_depth_withdrawal_15pct": false,
+        "open_interest_increased": true,
+        "aligned_liquidations_present": false
+      },
+      "forward_10m_return_pct": -0.5452562704471031
+    },
+    {
+      "symbol": "DYMUSDT",
+      "timestamp_ms": 1798380062644,
+      "direction": "LONG",
+      "move_5m_pct": 0.1097694840834107,
+      "turnover_5m_usdt": 26394.850649999997,
+      "taker_imbalance": -0.9952185784104751,
+      "taker_fill_count": 100,
+      "fill_sample_span_seconds": 3.812,
+      "fill_newest_age_seconds": -1.703,
+      "spread_bps": 32.84072249589547,
+      "opposing_depth_change_pct": 12.809140654049433,
+      "oi_change_pct_since_previous_sample": 5.829674674890262,
       "aligned_liquidation_usdt": 0.0,
       "features": {
         "taker_aligned": false,
@@ -19114,6 +19092,28 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
+      "forward_10m_return_pct": 0.3766105054509361
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "timestamp_ms": 1798380062644,
+      "direction": "LONG",
+      "move_5m_pct": 0.11952191235060639,
+      "turnover_5m_usdt": 92775.96127,
+      "taker_imbalance": 0.1081534149724222,
+      "taker_fill_count": 100,
+      "fill_sample_span_seconds": 55.724,
+      "fill_newest_age_seconds": 6.576,
+      "spread_bps": 5.970743357548808,
+      "opposing_depth_change_pct": -16.435155965063643,
+      "oi_change_pct_since_previous_sample": -1.7044060065544597,
+      "aligned_liquidation_usdt": 0.0,
+      "features": {
+        "taker_aligned": true,
+        "opposing_book_depth_withdrawal_15pct": true,
+        "open_interest_increased": false,
+        "aligned_liquidations_present": false
+      },
       "forward_10m_return_pct": null
     },
     {
@@ -19620,7 +19620,7 @@
         "open_interest_increased": true,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.7910614525139636
     },
     {
       "symbol": "MAGMAUSDT",
@@ -19642,7 +19642,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.7910614525139636
     },
     {
       "symbol": "BLESSUSDT",
@@ -20940,7 +20940,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.5332460181958321
     },
     {
       "symbol": "CFGUSDT",
@@ -21798,7 +21798,7 @@
         "open_interest_increased": false,
         "aligned_liquidations_present": false
       },
-      "forward_10m_return_pct": null
+      "forward_10m_return_pct": -0.03320604349991152
     },
     {
       "symbol": "COWUSDT",
@@ -22067,11 +22067,11 @@
   ],
   "symbols": 75,
   "snapshots": 20640,
-  "first_snapshot_utc": "2026-12-26T03:40:49.618000+00:00",
-  "last_snapshot_utc": "2026-12-27T13:51:58.984000+00:00",
+  "first_snapshot_utc": "2026-12-26T03:46:08.051000+00:00",
+  "last_snapshot_utc": "2026-12-27T14:01:02.644000+00:00",
   "latest_collection": {
-    "timestamp_ms": 1798379518984,
-    "timestamp_utc": "2026-12-27T13:51:58.984000+00:00",
+    "timestamp_ms": 1798380062644,
+    "timestamp_utc": "2026-12-27T14:01:02.644000+00:00",
     "symbols_requested": 50,
     "symbols_with_book": 50,
     "symbols_with_fills": 50,
