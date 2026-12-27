@@ -1,9 +1,9 @@
 # Bitget movement mechanics: live microstructure event study
 
-Generated UTC: 2026-12-27T17:56:03.254000+00:00
+Generated UTC: 2026-12-27T18:00:56.045000+00:00
 This is a forward-collected observational study. Historical order-book depth and recent public fills are not backfilled by these endpoints.
 Universe: top 50 eligible online USDT perpetuals by current 24h turnover; existing candle scanner covers its wider universe.
-Latest cycle: {"liquidation_records_in_collection_interval": 0, "liquidation_records_seen_in_recent_global_page": 100, "symbols_requested": 50, "symbols_with_book": 50, "symbols_with_fills": 50, "symbols_with_oi": 50, "timestamp_ms": 1798394163254, "timestamp_utc": "2026-12-27T17:56:03.254000+00:00", "trading_enabled": false}
+Latest cycle: {"liquidation_records_in_collection_interval": 0, "liquidation_records_seen_in_recent_global_page": 100, "symbols_requested": 50, "symbols_with_book": 50, "symbols_with_fills": 50, "symbols_with_oi": 50, "timestamp_ms": 1798394456045, "timestamp_utc": "2026-12-27T18:00:56.045000+00:00", "trading_enabled": false}
 
 ## What is being measured
 - Aggressive-flow proxy: Bitget-reported buy/sell side of the latest public fills, weighted by price × size. The side is a proxy; do not label it proven aggressor flow without exchange-side semantic validation.
@@ -15,24 +15,24 @@ Latest cycle: {"liquidation_records_in_collection_interval": 0, "liquidation_rec
 ## Event versus control cohorts
 Event = absolute 5m candle return >= 0.50%; control = absolute 5m candle return <= 0.15%.
 Events: {
-  "observations": 2938,
-  "with_forward_outcome": 2915,
-  "median_forward_10m_directional_return_pct": -0.085911,
-  "positive_forward_rate_pct": 44.53,
+  "observations": 2946,
+  "with_forward_outcome": 2914,
+  "median_forward_10m_directional_return_pct": -0.083706,
+  "positive_forward_rate_pct": 44.61,
   "taker_aligned": {
-    "count": 1406,
+    "count": 1404,
     "median_forward_return_pct": -0.094282,
-    "positive_forward_rate_pct": 44.24
+    "positive_forward_rate_pct": 44.23
   },
   "opposing_book_depth_withdrawal_15pct": {
-    "count": 852,
-    "median_forward_return_pct": -0.103748,
-    "positive_forward_rate_pct": 43.43
+    "count": 849,
+    "median_forward_return_pct": -0.102881,
+    "positive_forward_rate_pct": 43.46
   },
   "open_interest_increased": {
-    "count": 937,
+    "count": 933,
     "median_forward_return_pct": -0.127694,
-    "positive_forward_rate_pct": 44.08
+    "positive_forward_rate_pct": 44.05
   },
   "aligned_liquidations_present": {
     "count": 0,
@@ -40,30 +40,30 @@ Events: {
     "positive_forward_rate_pct": null
   },
   "two_or_more_fuels": {
-    "count": 871,
-    "median_forward_return_pct": -0.124224,
-    "positive_forward_rate_pct": 43.51
+    "count": 867,
+    "median_forward_return_pct": -0.1207,
+    "positive_forward_rate_pct": 43.6
   }
 }
 Controls: {
-  "observations": 9711,
-  "with_forward_outcome": 9636,
+  "observations": 9695,
+  "with_forward_outcome": 9626,
   "median_forward_10m_directional_return_pct": 0.0,
-  "positive_forward_rate_pct": 48.15,
+  "positive_forward_rate_pct": 48.19,
   "taker_aligned": {
-    "count": 4572,
-    "median_forward_return_pct": 0.0,
-    "positive_forward_rate_pct": 49.69
+    "count": 4563,
+    "median_forward_return_pct": -0.0,
+    "positive_forward_rate_pct": 49.7
   },
   "opposing_book_depth_withdrawal_15pct": {
     "count": 2013,
     "median_forward_return_pct": 0.0,
-    "positive_forward_rate_pct": 47.44
+    "positive_forward_rate_pct": 47.49
   },
   "open_interest_increased": {
-    "count": 992,
+    "count": 991,
     "median_forward_return_pct": 0.0,
-    "positive_forward_rate_pct": 47.78
+    "positive_forward_rate_pct": 47.93
   },
   "aligned_liquidations_present": {
     "count": 0,
@@ -71,9 +71,9 @@ Controls: {
     "positive_forward_rate_pct": null
   },
   "two_or_more_fuels": {
-    "count": 1422,
+    "count": 1421,
     "median_forward_return_pct": 0.0,
-    "positive_forward_rate_pct": 49.16
+    "positive_forward_rate_pct": 49.26
   }
 }
 
