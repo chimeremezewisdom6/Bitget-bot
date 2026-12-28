@@ -2,13 +2,13 @@
 
 - Session started UTC: 2026-12-27T23:30:36.441043+00:00
 - Session ended UTC: not recorded
-- Collector cycles: 55
-- Distinct symbols observed: 216
+- Collector cycles: 56
+- Distinct symbols observed: 217
 - Current Bitget turnover-watchlist contracts: 117
 - Market observation rows: 20000
-- Candidate signals eligible for entry evaluation: 2367
-- Watch-only RSI conditions (no entry): 5015
-- Two-snapshot order-book shadow outcomes: 22618
+- Candidate signals eligible for entry evaluation: 2364
+- Watch-only RSI conditions (no entry): 5024
+- Two-snapshot order-book shadow outcomes: 22612
 - Legacy ticker-reference outcomes: 0
 - Outcomes unavailable: 0
 - Collection error records: 40
@@ -18,7 +18,7 @@
 ## Previous 24-hour trend-start candle-colour backtest
 
 - Symbols with completed historical backtests: 824
-- Breakout-based trend starts found: 12693 (LONG: 6324; SHORT: 6369)
+- Breakout-based trend starts found: 12692 (LONG: 6322; SHORT: 6370)
 - Average direction-matching candle share in first hour: 22.7%
 - Complete exports: [all 216 coin summaries](trend_coin_summary.csv) and [all trend events with 5/10/15/20/30/60-minute candle/continuation detail](trend_event_details.csv). These files are regenerated whenever this report runs.
 
@@ -27,67 +27,67 @@ A trend start is defined as a fully closed 1m candle closing above the previous 
 ## Early-trend candle windows (separate experiment)
 
 - Symbols with early-window backtests: 824
-- Complete trend events with early-window measurements: 12693
+- Complete trend events with early-window measurements: 12692
 
 For each detected trend, this compares the first 5, 10, 15, 20, 30 and 60 candles. The continuation column is the direction-adjusted price change from that window's closing price to the end of the first hour. Positive means price continued in the trend direction; negative means it reversed. The 60-minute row has no candles remaining after its close, so its continuation-to-hour-end is not scored and is excluded from that metric. These are descriptive historical samples, not proof that early candle colour predicts future returns.
 
 | First minutes | Events with window data | Avg direction-matching candles % | Positive continuation (scored events) | Avg continuation after window % |
 |---:|---:|---:|---:|---:|
-| 5 | 12693 | 38.2% | 5689/12693 (44.8%) | -0.0303% |
-| 10 | 12693 | 29.9% | 5739/12693 (45.2%) | -0.0228% |
-| 15 | 12693 | 27.1% | 5749/12693 (45.3%) | -0.0222% |
-| 20 | 12693 | 25.5% | 5770/12693 (45.5%) | -0.0174% |
-| 30 | 12693 | 24.1% | 5777/12693 (45.5%) | -0.0008% |
-| 60 | 12693 | 22.7% | — | — |
+| 5 | 12692 | 38.2% | 5687/12692 (44.8%) | -0.0304% |
+| 10 | 12692 | 29.9% | 5737/12692 (45.2%) | -0.0231% |
+| 15 | 12692 | 27.1% | 5746/12692 (45.3%) | -0.0227% |
+| 20 | 12692 | 25.5% | 5769/12692 (45.5%) | -0.0179% |
+| 30 | 12692 | 24.1% | 5778/12692 (45.5%) | -0.0008% |
+| 60 | 12692 | 22.7% | — | — |
 
 ## Current trend-ignition radar (latest Bitget scan per coin)
 
-- Coins with usable candle/OI analysis: 201
-- LONG/SHORT ignition candidates (score at least 4/7): 24
+- Coins with usable candle/OI analysis: 203
+- LONG/SHORT ignition candidates (score at least 4/7): 33
 - This radar ranks developing movement using 1m price/candle structure and volume, plus Bitget 5m historical aggregate open interest. OI is not long/short-specific.
 
 | Coin | Side | Score / 7 | Stage | Price 5m | Price 15m | OI 15m | Volume x | 5m candle colour | Positioning context |
 |---|---|---:|---|---:|---:|---:|---:|---|---|
-| ALGOUSDT | LONG | 7 / 7 | IGNITION_CANDIDATE | 0.4984% | 0.4493% | 1.3287% | 14.353x | 4/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| BLESSUSDT | LONG | 6 / 7 | IGNITION_CANDIDATE | 1.2429% | 1.7237% | 1.1544% | 1.023x | 4/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| BANUSDT | LONG | 6 / 7 | IGNITION_CANDIDATE | 0.1663% | 0.7996% | 0.5953% | 1.841x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| BARDUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.2466% | 0.7435% | 0.5912% | 2.808x | 2/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| 牛来USDT | LONG | 8 / 7 | IGNITION_CANDIDATE | 0.4223% | 0.9909% | 0.9681% | 18.938x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| MMTUSDT | LONG | 7 / 7 | IGNITION_CANDIDATE | 0.5185% | 1.0424% | 0.834% | 0.286x | 4/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| CAPUSDT | SHORT | 7 / 7 | IGNITION_CANDIDATE | -0.4688% | -1.0937% | -0.467% | 9.105x | 0/4 | NO_CLEAR_OI_CONFIRMATION |
+| CATIUSDT | LONG | 6 / 7 | IGNITION_CANDIDATE | 1.7397% | 1.9701% | 2.3788% | 2.655x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| HOLOUSDT | LONG | 6 / 7 | IGNITION_CANDIDATE | 0.9022% | 2.1113% | 2.644% | 2.632x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| ORDERUSDT | SHORT | 6 / 7 | IGNITION_CANDIDATE | -1.4582% | -1.4029% | -5.5246% | 7.181x | 0/4 | NO_CLEAR_OI_CONFIRMATION |
+| JTOUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.4326% | 0.6815% | 0.7031% | 4.129x | 4/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| BANKUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 1.0065% | 1.7379% | 2.247% | 0.307x | 3/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| SYNUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.5624% | 0.4279% | 0.3566% | 48.114x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| RENDERUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.3112% | 0.3112% | 0.2059% | 118.244x | 3/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| BIGTIMEUSDT | SHORT | 5 / 7 | IGNITION_CANDIDATE | -0.3108% | -0.8828% | 0.5085% | 0.51x | 1/4 | NEW_POSITION_BUILDING_AGGREGATE |
+| FIGHTUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.2895% | 1.8086% | 1.9368% | 2.554x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| GWEIUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.4227% | 0.849% | 0.9311% | 1.009x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| POWERUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.4879% | 0.6179% | 0.6288% | 2.915x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| FFUSDT | SHORT | 5 / 7 | IGNITION_CANDIDATE | -1.3655% | -1.9919% | -2.5028% | 0.606x | 0/5 | NO_CLEAR_OI_CONFIRMATION |
 | MUBARAKUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.1589% | 0.1986% | 0.2949% | 4.887x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| MAGMAUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.7946% | 2.0302% | -0.8973% | 3.806x | 4/1 | POSSIBLE_POSITION_CLOSING_OR_SHORT_COVERING |
-| UNIUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.3319% | 0.6436% | 0.5539% | 2.864x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| PIPPINUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 2.3832% | 2.7751% | 2.9403% | 28.161x | 2/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| FIGHTUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.7137% | 1.6951% | 1.4623% | 2.736x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| GWEIUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.8526% | 0.6075% | 0.4579% | 2.812x | 3/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| 龙虾USDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.3587% | 1.0515% | 0.999% | 0.031x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| MEUSDT | LONG | 5 / 7 | IGNITION_CANDIDATE | 0.5648% | 0.7426% | 0.6395% | 0.695x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| MMTUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.4464% | 0.5212% | 0.1327% | 11.969x | 3/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| CFGUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.5507% | 1.1425% | 1.07% | 9.976x | 2/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| KMNOUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.4714% | 0.9473% | 2.6093% | 8.882x | 1/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| BIGTIMEUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | 0.0% | -0.42% | 1.2894% | 1.58x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| PIEVERSEUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.7025% | -0.9941% | -1.0306% | 0.649x | 1/4 | NO_CLEAR_OI_CONFIRMATION |
-| MOVEUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.0993% | 0.3234% | 0.5263% | 8.676x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| PIXELUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.1962% | 0.7498% | 0.6703% | 15.631x | 1/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| PROMUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.3754% | 0.5723% | 0.4929% | 0.351x | 3/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| HBARUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.1311% | 0.3944% | 0.3732% | 5.829x | 2/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| HOLOUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 1.0541% | 0.9678% | 0.9814% | 0.122x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| AKEUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.3099% | 0.8211% | 0.8073% | 1.665x | 1/3 | NEW_POSITION_BUILDING_AGGREGATE |
-| CHIPUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.4705% | 1.1047% | 0.1218% | 1.318x | 1/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| KASUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.1304% | 0.5238% | 0.4803% | 0.056x | 1/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| WLFIUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.157% | 0.3155% | 0.4247% | 2.157x | 0/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| QNTUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.1299% | 0.2254% | 0.2268% | 2.146x | 1/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| SAPIENUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.2693% | -0.2205% | -0.2025% | 0.026x | 1/2 | NO_CLEAR_OI_CONFIRMATION |
-| PENDLEUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.397% | 0.6021% | 0.353% | 0.659x | 3/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| MONUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.2299% | 0.4608% | 0.3461% | 6.577x | 1/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| TNSRUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | 0.0% | 0.4115% | 0.9162% | 7.215x | 1/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| 牛来USDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.3106% | 1.0814% | 1.1415% | 1.591x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| WETUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.111% | 0.3059% | -0.6759% | 3.134x | 2/0 | POSSIBLE_POSITION_CLOSING_OR_SHORT_COVERING |
-| LPTUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -1.1628% | -1.0189% | -2.0452% | 1.78x | 0/3 | NO_CLEAR_OI_CONFIRMATION |
-| ORDIUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.322% | 0.322% | 0.0255% | 86.522x | 1/0 | NEW_POSITION_BUILDING_AGGREGATE |
-| OPGUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.2849% | -0.2849% | -0.2858% | 26.69x | 1/1 | NO_CLEAR_OI_CONFIRMATION |
-| PEPEUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.1126% | 0.3009% | 0.532% | 0.028x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
-| BTWUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.8821% | -2.3257% | -1.8783% | 1.903x | 2/3 | NO_CLEAR_OI_CONFIRMATION |
-| PUMPUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.3383% | 0.5547% | 0.5621% | 0.858x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
-| RIVERUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.1633% | 0.2311% | 0.3082% | 1.953x | 1/4 | NEW_POSITION_BUILDING_AGGREGATE |
+| LDOUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.2792% | 0.56% | 0.1508% | 3.742x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| CKBUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.2423% | 0.4045% | 0.651% | 3.391x | 1/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| KITEUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.7428% | 0.8052% | 0.9264% | 168.898x | 1/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| COWUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.5329% | 0.4437% | 0.6279% | 3.419x | 3/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| UBUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.3473% | 0.431% | 0.1725% | 0.864x | 2/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| WUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.1974% | 0.1315% | 0.3653% | 3.617x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| EGLDUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.7235% | 0.7235% | 0.5324% | 1.066x | 4/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| PUMPUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.5823% | -0.2767% | -0.2171% | 1.58x | 0/5 | NO_CLEAR_OI_CONFIRMATION |
+| RIVERUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | 0.699% | 0.744% | 1.0135% | 1.759x | 2/3 | NEW_POSITION_BUILDING_AGGREGATE |
+| ALGOUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.1848% | 0.5367% | 1.5781% | 0.281x | 2/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| LINKUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.1308% | -0.1699% | -0.1907% | 2.77x | 2/3 | NO_CLEAR_OI_CONFIRMATION |
+| THEUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.3581% | -0.4917% | 1.6867% | 4.201x | 2/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| PIXELUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.4309% | -0.2355% | 0.369% | 29.24x | 1/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| PROMUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.2299% | 0.3558% | 0.2488% | 0.545x | 2/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| EVAAUSDT | SHORT | 4 / 7 | IGNITION_CANDIDATE | -0.1978% | -0.1759% | 0.1819% | 1.649x | 1/4 | NEW_POSITION_BUILDING_AGGREGATE |
+| FOGOUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.2558% | 0.427% | 0.6762% | 1.529x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| BANUSDT | LONG | 4 / 7 | IGNITION_CANDIDATE | 0.7932% | 1.3917% | 2.0054% | 2.354x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| ARUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.4936% | 0.4936% | 0.8385% | 0.94x | 3/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| TIAUSDT | SHORT | 3 / 7 | EARLY_PRESSURE | -0.2559% | -0.0427% | 0.3731% | 3.31x | 0/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| ZETAUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.5062% | 0.3215% | 0.5082% | 0.566x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| BARDUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.246% | 0.4932% | 0.5139% | 1.178x | 2/0 | NEW_POSITION_BUILDING_AGGREGATE |
+| NIGHTUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.1796% | 0.2311% | 0.1309% | 0.354x | 3/2 | NEW_POSITION_BUILDING_AGGREGATE |
+| RECALLUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.1896% | 0.253% | 0.1205% | 0.022x | 2/1 | NEW_POSITION_BUILDING_AGGREGATE |
+| LSKUSDT | LONG | 3 / 7 | EARLY_PRESSURE | 0.0872% | 0.1745% | 1.0269% | 3.156x | 1/1 | NEW_POSITION_BUILDING_AGGREGATE |
 
 Scoring checks: aligned 5m/15m price acceleration, rising 15m OI, 5m turnover surge versus the prior 20m, directional candle pressure with real candle bodies, 20m breakout, 60m breakout, and higher-high/lower-low structure. Scores are evidence counts, not probabilities. A high score is a research watch candidate, not a buy/sell instruction. Rising aggregate OI means total outstanding positions increased; it does not reveal whether longs or shorts initiated them.
 
@@ -221,7 +221,7 @@ Each eligible symbol is checked up to five separate times. Every check uses the 
 | AIOUSDT | 10 | GREEN | 10 | No |
 | AIXBTUSDT | 10 | GREEN | 6 | No |
 | AKEUSDT | 86 | GREEN | 31 | No |
-| AKTUSDT | 10 | GREEN | 11 | No |
+| AKTUSDT | 11 | GREEN | 11 | No |
 | ALGOUSDT | 86 | GREEN | 28 | No |
 | ALLOUSDT | 86 | GREEN | 14 | No |
 | ALTUSDT | 13 | RED | 8 | No |
@@ -418,7 +418,7 @@ Each eligible symbol is checked up to five separate times. Every check uses the 
 | LDOUSDT | 86 | GREEN | 11 | No |
 | LINEAUSDT | 23 | RED | 7 | No |
 | LINKUSDT | 86 | RED | 29 | No |
-| LISTAUSDT | 61 | RED | 3 | No |
+| LISTAUSDT | 60 | RED | 3 | No |
 | LITUSDT | 86 | GREEN | 25 | No |
 | LPTUSDT | 46 | GREEN | 15 | No |
 | LQTYUSDT | 4 | GREEN | 2 | No |
@@ -622,22 +622,22 @@ Each eligible symbol is checked up to five separate times. Every check uses the 
 
 | Group | Watchlist candidates | Observation rows |
 |---|---:|---:|
-| Under $1m 24h futures turnover | 50 | 4820 |
+| Under $1m 24h futures turnover | 50 | 4824 |
 | $1m–$10m 24h futures turnover | 50 | 5000 |
-| $10m–$100m 24h futures turnover | 15 | 1365 |
+| $10m–$100m 24h futures turnover | 15 | 1368 |
 | $100m+ 24h futures turnover | 2 | 200 |
 
 ## Profit-versus-loss summary (hypothetical book-walk outcomes)
 
-- Positive outcomes: 5074; negative outcomes: 17544; flat: 0
-- Win rate among scored outcomes: 22.4%
-- Gross positive outcomes: 13753.974870 USDT
-- Gross negative outcomes: 55957.944612 USDT
-- Total estimated net after trading fees: -42203.969742 USDT
-- Profit factor (gross gains / gross losses): 0.246
-- Average winning outcome: 2.710677 USDT
-- Average losing outcome: -3.189577 USDT
-- Mean estimated net result: -33.48 bps
+- Positive outcomes: 5078; negative outcomes: 17534; flat: 0
+- Win rate among scored outcomes: 22.5%
+- Gross positive outcomes: 13868.806210 USDT
+- Gross negative outcomes: 55932.909444 USDT
+- Total estimated net after trading fees: -42064.103233 USDT
+- Profit factor (gross gains / gross losses): 0.248
+- Average winning outcome: 2.731155 USDT
+- Average losing outcome: -3.189969 USDT
+- Mean estimated net result: -33.37 bps
 
 These estimates walk the visible entry book and a later visible exit book, deducting the authenticated account-specific Bitget taker fee when available, otherwise instrument metadata; missing fees are not assumed to be zero. They are not executable fills and may omit queue position, latency, hidden liquidity, book changes between snapshots and funding. The same signal is evaluated at multiple sizes and horizons, so these rows are correlated and must not be treated as independent trades. A completed simulation is not proof of profitability.
 
@@ -647,9 +647,9 @@ These estimates walk the visible entry book and a later visible exit book, deduc
 
 | Strategy | Outcomes | Positive | Negative | Mean estimated net (bps) |
 |---|---:|---:|---:|---:|
-| breakdown | 3946 | 956 | 2990 | -28.93 |
-| breakout | 1992 | 299 | 1693 | -48.98 |
-| ema_volume | 16680 | 3819 | 12861 | -32.71 |
+| breakdown | 3930 | 950 | 2980 | -29.10 |
+| breakout | 2019 | 318 | 1701 | -47.86 |
+| ema_volume | 16663 | 3810 | 12853 | -32.63 |
 
 ## Legacy Trader discussion records
 
