@@ -1,14 +1,14 @@
 {
-  "heartbeat_utc": "2026-12-28T10:31:02.406378+00:00",
+  "heartbeat_utc": "2026-12-28T10:36:05.551641+00:00",
   "event": "workflow_dispatch",
   "action": "collect",
   "collection_outcome": "success",
-  "run_id": "52276211428",
+  "run_id": "52277020841",
   "run_attempt": "1",
   "workflow": "Bitget Unified Research Scanner",
   "session_active": true,
-  "collector_cycles": 133,
-  "last_collection_utc": "2026-12-28T10:30:54.270310+00:00",
+  "collector_cycles": 134,
+  "last_collection_utc": "2026-12-28T10:35:56.322120+00:00",
   "expected_interval_minutes": 5,
   "trading_enabled": false
 }
