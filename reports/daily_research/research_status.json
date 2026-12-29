@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-29T06:56:08.744280+00:00",
+  "updated_at_utc": "2026-12-29T07:01:25.385831+00:00",
   "mode": "BITGET_ONLY_READ_ONLY",
   "data_source": "Bitget USDT-FUTURES",
   "trading_enabled": false,
@@ -8,20 +8,20 @@
     "active": true,
     "started_at_utc": "2026-12-29T00:05:55.507611+00:00",
     "ends_at_utc": "2026-12-30T00:05:55.507609+00:00",
-    "last_collection_utc": "2026-12-29T06:56:00.430702+00:00",
-    "cycles": 71,
+    "last_collection_utc": "2026-12-29T07:01:15.977171+00:00",
+    "cycles": 72,
     "symbols_last_cycle": 200,
     "bitget_auth_status": "KEY_PERMISSION_readonly"
   },
   "coverage": {
     "distinct_symbols_observed": 216,
     "market_observation_rows": 20000,
-    "one_minute_candle_records": 873955,
+    "one_minute_candle_records": 885747,
     "long_trend_starts": 6076,
     "short_trend_starts": 6612,
     "early_window_trend_events": 12688,
     "trend_ignition_latest_symbols": 201,
-    "trend_ignition_candidates": 15,
+    "trend_ignition_candidates": 36,
     "trend_ignition_records": 1314
   },
   "candle_streak_experiment": {
@@ -29,19 +29,19 @@
     "qualified_40_plus": 15
   },
   "shadow_execution": {
-    "scored_orderbook_outcomes": 23368,
-    "wins": 6374,
-    "losses": 16994,
+    "scored_orderbook_outcomes": 23436,
+    "wins": 6397,
+    "losses": 17039,
     "flat": 0,
-    "estimated_net_usdt": -31702.32204359,
-    "mean_net_bps": -23.6981
+    "estimated_net_usdt": -32002.76946107,
+    "mean_net_bps": -23.8657
   },
   "health": {
-    "collection_error_records": 48,
+    "collection_error_records": 52,
     "latest_error": {
-      "at": "2026-12-29T06:51:04.140588+00:00",
-      "symbol": "ERAUSDT",
-      "error": "GET /api/v3/market/fills failed after retries: 400, message='Bad Request', url='https://api.bitget.com/api/v3/market/fills?category=USDT-FUTURES&symbol=ERAUSDT&limit=100'"
+      "at": "2026-12-29T07:00:58.168038+00:00",
+      "symbol": "EULUSDT",
+      "error": "GET /api/v3/market/fills failed after retries: 400, message='Bad Request', url='https://api.bitget.com/api/v3/market/fills?category=USDT-FUTURES&symbol=EULUSDT&limit=100'"
     },
     "status": "CHECK_ERRORS"
   },
