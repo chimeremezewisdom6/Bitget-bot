@@ -1,9 +1,9 @@
 # Bitget movement mechanics: live microstructure event study
 
-Generated UTC: 2026-12-30T15:51:20.447000+00:00
+Generated UTC: 2026-12-30T15:55:55.328000+00:00
 This is a forward-collected observational study. Historical order-book depth and recent public fills are not backfilled by these endpoints.
 Universe: top 50 eligible online USDT perpetuals by current 24h turnover; existing candle scanner covers its wider universe.
-Latest cycle: {"liquidation_records_in_collection_interval": 0, "liquidation_records_seen_in_recent_global_page": 100, "symbols_requested": 50, "symbols_with_book": 50, "symbols_with_fills": 50, "symbols_with_oi": 50, "timestamp_ms": 1798645880447, "timestamp_utc": "2026-12-30T15:51:20.447000+00:00", "trading_enabled": false}
+Latest cycle: {"liquidation_records_in_collection_interval": 0, "liquidation_records_seen_in_recent_global_page": 100, "symbols_requested": 50, "symbols_with_book": 50, "symbols_with_fills": 50, "symbols_with_oi": 50, "timestamp_ms": 1798646155328, "timestamp_utc": "2026-12-30T15:55:55.328000+00:00", "trading_enabled": false}
 
 ## What is being measured
 - Aggressive-flow proxy: Bitget-reported buy/sell side of the latest public fills, weighted by price × size. The side is a proxy; do not label it proven aggressor flow without exchange-side semantic validation.
@@ -15,55 +15,24 @@ Latest cycle: {"liquidation_records_in_collection_interval": 0, "liquidation_rec
 ## Event versus control cohorts
 Event = absolute 5m candle return >= 0.50%; control = absolute 5m candle return <= 0.15%.
 Events: {
-  "observations": 4724,
-  "with_forward_outcome": 4673,
-  "median_forward_10m_directional_return_pct": -0.04916,
-  "positive_forward_rate_pct": 47.68,
+  "observations": 4726,
+  "with_forward_outcome": 4682,
+  "median_forward_10m_directional_return_pct": -0.051797,
+  "positive_forward_rate_pct": 47.52,
   "taker_aligned": {
-    "count": 2189,
-    "median_forward_return_pct": -0.062035,
-    "positive_forward_rate_pct": 47.51
+    "count": 2193,
+    "median_forward_return_pct": -0.066205,
+    "positive_forward_rate_pct": 47.24
   },
   "opposing_book_depth_withdrawal_15pct": {
-    "count": 1449,
-    "median_forward_return_pct": -0.06812,
-    "positive_forward_rate_pct": 46.51
+    "count": 1450,
+    "median_forward_return_pct": -0.07316,
+    "positive_forward_rate_pct": 46.21
   },
   "open_interest_increased": {
     "count": 1523,
-    "median_forward_return_pct": -0.046584,
-    "positive_forward_rate_pct": 48.0
-  },
-  "aligned_liquidations_present": {
-    "count": 2,
-    "median_forward_return_pct": -3.78389,
-    "positive_forward_rate_pct": 50.0
-  },
-  "two_or_more_fuels": {
-    "count": 1452,
-    "median_forward_return_pct": -0.080464,
-    "positive_forward_rate_pct": 46.69
-  }
-}
-Controls: {
-  "observations": 8041,
-  "with_forward_outcome": 7991,
-  "median_forward_10m_directional_return_pct": -0.0,
-  "positive_forward_rate_pct": 47.79,
-  "taker_aligned": {
-    "count": 3791,
-    "median_forward_return_pct": -0.0,
-    "positive_forward_rate_pct": 49.01
-  },
-  "opposing_book_depth_withdrawal_15pct": {
-    "count": 1889,
-    "median_forward_return_pct": -0.025025,
-    "positive_forward_rate_pct": 45.37
-  },
-  "open_interest_increased": {
-    "count": 912,
-    "median_forward_return_pct": -0.0,
-    "positive_forward_rate_pct": 49.89
+    "median_forward_return_pct": -0.047538,
+    "positive_forward_rate_pct": 47.93
   },
   "aligned_liquidations_present": {
     "count": 0,
@@ -71,9 +40,40 @@ Controls: {
     "positive_forward_rate_pct": null
   },
   "two_or_more_fuels": {
-    "count": 1356,
-    "median_forward_return_pct": -0.009515,
-    "positive_forward_rate_pct": 48.01
+    "count": 1452,
+    "median_forward_return_pct": -0.088463,
+    "positive_forward_rate_pct": 46.35
+  }
+}
+Controls: {
+  "observations": 8036,
+  "with_forward_outcome": 7974,
+  "median_forward_10m_directional_return_pct": -0.0,
+  "positive_forward_rate_pct": 47.81,
+  "taker_aligned": {
+    "count": 3785,
+    "median_forward_return_pct": -0.0,
+    "positive_forward_rate_pct": 49.01
+  },
+  "opposing_book_depth_withdrawal_15pct": {
+    "count": 1883,
+    "median_forward_return_pct": -0.025527,
+    "positive_forward_rate_pct": 45.3
+  },
+  "open_interest_increased": {
+    "count": 910,
+    "median_forward_return_pct": 0.000321,
+    "positive_forward_rate_pct": 50.0
+  },
+  "aligned_liquidations_present": {
+    "count": 0,
+    "median_forward_return_pct": null,
+    "positive_forward_rate_pct": null
+  },
+  "two_or_more_fuels": {
+    "count": 1350,
+    "median_forward_return_pct": -0.010382,
+    "positive_forward_rate_pct": 47.93
   }
 }
 
