@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-31T13:46:05.119698+00:00",
+  "updated_at_utc": "2026-12-31T13:51:00.267579+00:00",
   "mode": "BITGET_ONLY_READ_ONLY",
   "data_source": "Bitget USDT-FUTURES",
   "trading_enabled": false,
@@ -8,33 +8,33 @@
     "active": true,
     "started_at_utc": "2026-12-31T01:10:45.381351+00:00",
     "ends_at_utc": "2027-01-01T01:10:45.381348+00:00",
-    "last_collection_utc": "2026-12-31T13:45:54.857891+00:00",
-    "cycles": 152,
+    "last_collection_utc": "2026-12-31T13:50:50.565205+00:00",
+    "cycles": 153,
     "symbols_last_cycle": 200,
     "bitget_auth_status": "KEY_PERMISSION_readonly"
   },
   "coverage": {
     "distinct_symbols_observed": 214,
     "market_observation_rows": 20000,
-    "one_minute_candle_records": 1840233,
+    "one_minute_candle_records": 1852297,
     "long_trend_starts": 6280,
     "short_trend_starts": 6394,
     "early_window_trend_events": 12674,
     "trend_ignition_latest_symbols": 202,
-    "trend_ignition_candidates": 19,
-    "trend_ignition_records": 1310
+    "trend_ignition_candidates": 20,
+    "trend_ignition_records": 1311
   },
   "candle_streak_experiment": {
     "checks": 20000,
     "qualified_40_plus": 14
   },
   "shadow_execution": {
-    "scored_orderbook_outcomes": 23409,
-    "wins": 5688,
-    "losses": 17721,
+    "scored_orderbook_outcomes": 23355,
+    "wins": 5653,
+    "losses": 17702,
     "flat": 0,
-    "estimated_net_usdt": -44297.59108322,
-    "mean_net_bps": -33.6307
+    "estimated_net_usdt": -44335.13933632,
+    "mean_net_bps": -33.7431
   },
   "health": {
     "collection_error_records": 52,
