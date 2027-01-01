@@ -1,9 +1,9 @@
 # Bitget movement mechanics: live microstructure event study
 
-Generated UTC: 2027-01-01T22:55:39.403000+00:00
+Generated UTC: 2027-01-01T23:00:55.816000+00:00
 This is a forward-collected observational study. Historical order-book depth and recent public fills are not backfilled by these endpoints.
 Universe: top 50 eligible online USDT perpetuals by current 24h turnover; existing candle scanner covers its wider universe.
-Latest cycle: {"liquidation_records_in_collection_interval": 0, "liquidation_records_seen_in_recent_global_page": 100, "symbols_requested": 50, "symbols_with_book": 50, "symbols_with_fills": 50, "symbols_with_oi": 50, "timestamp_ms": 1798844139403, "timestamp_utc": "2027-01-01T22:55:39.403000+00:00", "trading_enabled": false}
+Latest cycle: {"liquidation_records_in_collection_interval": 0, "liquidation_records_seen_in_recent_global_page": 100, "symbols_requested": 50, "symbols_with_book": 50, "symbols_with_fills": 50, "symbols_with_oi": 50, "timestamp_ms": 1798844455816, "timestamp_utc": "2027-01-01T23:00:55.816000+00:00", "trading_enabled": false}
 
 ## What is being measured
 - Aggressive-flow proxy: Bitget-reported buy/sell side of the latest public fills, weighted by price × size. The side is a proxy; do not label it proven aggressor flow without exchange-side semantic validation.
@@ -15,22 +15,22 @@ Latest cycle: {"liquidation_records_in_collection_interval": 0, "liquidation_rec
 ## Event versus control cohorts
 Event = absolute 5m candle return >= 0.50%; control = absolute 5m candle return <= 0.15%.
 Events: {
-  "observations": 4671,
-  "with_forward_outcome": 4625,
-  "median_forward_10m_directional_return_pct": -0.092991,
-  "positive_forward_rate_pct": 45.19,
+  "observations": 4660,
+  "with_forward_outcome": 4616,
+  "median_forward_10m_directional_return_pct": -0.093963,
+  "positive_forward_rate_pct": 45.17,
   "taker_aligned": {
-    "count": 2263,
-    "median_forward_return_pct": -0.082454,
+    "count": 2256,
+    "median_forward_return_pct": -0.083439,
     "positive_forward_rate_pct": 45.21
   },
   "opposing_book_depth_withdrawal_15pct": {
-    "count": 1579,
-    "median_forward_return_pct": -0.141777,
-    "positive_forward_rate_pct": 43.38
+    "count": 1574,
+    "median_forward_return_pct": -0.14141,
+    "positive_forward_rate_pct": 43.46
   },
   "open_interest_increased": {
-    "count": 1555,
+    "count": 1553,
     "median_forward_return_pct": -0.076472,
     "positive_forward_rate_pct": 46.75
   },
@@ -40,30 +40,30 @@ Events: {
     "positive_forward_rate_pct": null
   },
   "two_or_more_fuels": {
-    "count": 1549,
-    "median_forward_return_pct": -0.11158,
-    "positive_forward_rate_pct": 45.0
+    "count": 1546,
+    "median_forward_return_pct": -0.112485,
+    "positive_forward_rate_pct": 45.02
   }
 }
 Controls: {
-  "observations": 7834,
-  "with_forward_outcome": 7750,
+  "observations": 7840,
+  "with_forward_outcome": 7748,
   "median_forward_10m_directional_return_pct": 0.0,
-  "positive_forward_rate_pct": 47.79,
+  "positive_forward_rate_pct": 47.81,
   "taker_aligned": {
-    "count": 3662,
+    "count": 3663,
     "median_forward_return_pct": 0.0,
-    "positive_forward_rate_pct": 49.75
+    "positive_forward_rate_pct": 49.77
   },
   "opposing_book_depth_withdrawal_15pct": {
-    "count": 1812,
-    "median_forward_return_pct": 0.0,
-    "positive_forward_rate_pct": 47.57
+    "count": 1809,
+    "median_forward_return_pct": -0.0,
+    "positive_forward_rate_pct": 47.48
   },
   "open_interest_increased": {
-    "count": 817,
-    "median_forward_return_pct": -0.037074,
-    "positive_forward_rate_pct": 45.41
+    "count": 818,
+    "median_forward_return_pct": -0.036767,
+    "positive_forward_rate_pct": 45.48
   },
   "aligned_liquidations_present": {
     "count": 0,
@@ -71,9 +71,9 @@ Controls: {
     "positive_forward_rate_pct": null
   },
   "two_or_more_fuels": {
-    "count": 1209,
+    "count": 1211,
     "median_forward_return_pct": -0.0,
-    "positive_forward_rate_pct": 49.21
+    "positive_forward_rate_pct": 49.22
   }
 }
 
